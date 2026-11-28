@@ -2,19 +2,24 @@
   "id": "t1-e2",
   "season": 1,
   "number": 2,
-  "title": "El encuentro con ECO",
-  "synopsis": "CUE conoce a un DJ que puede mover la energía de la ciudad con sus frecuencias.",
+  "title": "La verdad oculta",
+  "synopsis": "En el refugio, CUE descubre las frecuencias. PLAY conoce a ECO antes de la primera prueba.",
   "status": "vista-previa",
-  "cover": null,
+  "cover": {
+    "jpeg": "media/fotogramas/t2-20.jpg",
+    "width": 320,
+    "height": 180
+  },
   "pages": [
     {
-      "id": "guion-1",
+      "id": "plano-20",
+      "sourceSeconds": 100,
       "image": {
-        "height": 578,
-        "width": 1024,
-        "jpeg": "media/vinetas/02-01.jpg"
+        "jpeg": "media/fotogramas/t2-20.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-01",
+      "alt": "ECO recibe a CUE en su estudio.",
       "panels": [
         {
           "id": "02-01",
@@ -22,12 +27,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE llega al lugar del encuentro original con ECO; reutilizar ambiente del episodio.",
+          "description": "ECO recibe a CUE en su estudio.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Quién eres?",
-              "speaker": "CUE",
+              "speaker": "ECO",
+              "text": "No escuches solamente la música. Presta atención a lo que hay detrás del sonido.",
               "status": "propuesto"
             }
           ]
@@ -36,13 +41,14 @@
       "audio": []
     },
     {
-      "id": "02-02",
+      "id": "plano-25",
+      "sourceSeconds": 125,
       "image": {
-        "height": 401,
-        "width": 1024,
-        "jpeg": "media/vinetas/02-02.jpg"
+        "jpeg": "media/fotogramas/t2-25.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-02",
+      "alt": "ECO le muestra los monitores a CUE.",
       "panels": [
         {
           "id": "02-02",
@@ -50,12 +56,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO, de pie, más alto, lentes oscuros y barba canosa completa.",
+          "description": "ECO le muestra los monitores a CUE.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "Alguien que aprendió a escuchar lo que otros no oyen.",
-              "speaker": "ECO",
+              "speaker": "CUE",
+              "text": "¿A qué te refieres?",
               "status": "propuesto"
             }
           ]
@@ -64,13 +70,14 @@
       "audio": []
     },
     {
-      "id": "guion-2",
+      "id": "plano-32",
+      "sourceSeconds": 160,
       "image": {
-        "height": 530,
-        "width": 1024,
-        "jpeg": "media/vinetas/02-03.jpg"
+        "jpeg": "media/fotogramas/t2-32.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-03",
+      "alt": "ECO se coloca frente a la consola.",
       "panels": [
         {
           "id": "02-03",
@@ -78,12 +85,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Primer plano de brazo mecánico; cable sale y termina en ficha plug jack visible.",
+          "description": "ECO se coloca frente a la consola.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Qué es eso?",
-              "speaker": "CUE",
+              "speaker": "ECO",
+              "text": "A las frecuencias.",
               "status": "propuesto"
             }
           ]
@@ -92,13 +99,14 @@
       "audio": []
     },
     {
-      "id": "02-04",
+      "id": "plano-47",
+      "sourceSeconds": 235,
       "image": {
-        "height": 505,
-        "width": 1024,
-        "jpeg": "media/vinetas/02-04.jpg"
+        "jpeg": "media/fotogramas/t2-47.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-04",
+      "alt": "CUE se acerca al equipo.",
       "panels": [
         {
           "id": "02-04",
@@ -106,12 +114,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO manifiesta energía ámbar. El cable conecta con el entorno según la escena original.",
+          "description": "CUE se acerca al equipo.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "La frecuencia correcta puede cambiar lo que percibes.",
-              "speaker": "ECO",
+              "kind": "narration",
+              "text": "CUE se acerca al equipo.",
               "status": "propuesto"
             }
           ]
@@ -120,13 +127,14 @@
       "audio": []
     },
     {
-      "id": "02-05",
+      "id": "plano-54",
+      "sourceSeconds": 270,
       "image": {
-        "height": 489,
-        "width": 1024,
-        "jpeg": "media/vinetas/02-05.jpg"
+        "jpeg": "media/fotogramas/t2-54.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-05",
+      "alt": "Una frecuencia responde a CUE.",
       "panels": [
         {
           "id": "02-05",
@@ -134,12 +142,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE observa la alteración de la percepción, sin cambiar su diseño físico.",
+          "description": "Una frecuencia responde a CUE.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Cómo haces eso?",
-              "speaker": "CUE",
+              "speaker": "ECO",
+              "text": "No lo fuerces. Concéntrate.",
               "status": "propuesto"
             }
           ]
@@ -148,13 +156,14 @@
       "audio": []
     },
     {
-      "id": "02-06",
+      "id": "plano-56",
+      "sourceSeconds": 280,
       "image": {
-        "jpeg": "media/escenas/02-06.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t2-56.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-06",
+      "alt": "Los elementos se manifiestan alrededor de CUE.",
       "panels": [
         {
           "id": "02-06",
@@ -162,12 +171,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO señala los auriculares de CUE.",
+          "description": "Los elementos se manifiestan alrededor de CUE.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "La música no es solo lo que escuchas. También es lo que eres capaz de sentir.",
-              "speaker": "ECO",
+              "kind": "narration",
+              "text": "Los elementos se manifiestan alrededor de CUE.",
               "status": "propuesto"
             }
           ]
@@ -176,13 +184,14 @@
       "audio": []
     },
     {
-      "id": "02-07",
+      "id": "plano-59",
+      "sourceSeconds": 295,
       "image": {
-        "jpeg": "media/escenas/02-07.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t2-59.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-07",
+      "alt": "ECO observa la reacción de su discípulo.",
       "panels": [
         {
           "id": "02-07",
@@ -190,12 +199,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE intenta concentrarse; transición visual controlada.",
+          "description": "ECO observa la reacción de su discípulo.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "Escucha. No intentes forzarlo.",
-              "speaker": "ECO",
+              "speaker": "CUE",
+              "text": "Quiero aprender.",
               "status": "propuesto"
             }
           ]
@@ -204,13 +213,14 @@
       "audio": []
     },
     {
-      "id": "02-08",
+      "id": "plano-66",
+      "sourceSeconds": 330,
       "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/02-08.jpg"
+        "jpeg": "media/fotogramas/t2-66.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-08",
+      "alt": "PLAY encuentra a CUE y ECO.",
       "panels": [
         {
           "id": "02-08",
@@ -218,12 +228,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY llega al refugio, pelo largo negro y chaqueta sin capucha.",
+          "description": "PLAY encuentra a CUE y ECO.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿CUE? ¿Qué está pasando aquí?",
-              "speaker": "PLAY",
+              "speaker": "CUE",
+              "text": "ECO, él es PLAY.",
               "status": "propuesto"
             }
           ]
@@ -232,13 +242,14 @@
       "audio": []
     },
     {
-      "id": "02-09",
+      "id": "plano-74",
+      "sourceSeconds": 370,
       "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/02-09.jpg"
+        "jpeg": "media/fotogramas/t2-74.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-09",
+      "alt": "PLAY y ECO se dan la mano.",
       "panels": [
         {
           "id": "02-09",
@@ -246,18 +257,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO y PLAY se miran y se saludan con la mano. CUE conserva peinado y ropa.",
+          "description": "PLAY y ECO se dan la mano.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "Soy PLAY.",
               "speaker": "PLAY",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "ECO.",
-              "speaker": "ECO",
+              "text": "Mucho gusto.",
               "status": "propuesto"
             }
           ]
@@ -266,13 +271,14 @@
       "audio": []
     },
     {
-      "id": "02-10",
+      "id": "plano-77",
+      "sourceSeconds": 385,
       "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/02-10.jpg"
+        "jpeg": "media/fotogramas/t2-77.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-10",
+      "alt": "ECO prepara una prueba.",
       "panels": [
         {
           "id": "02-10",
@@ -280,11 +286,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Apagón tras el apretón de manos, si coincide con montaje publicado.",
+          "description": "ECO prepara una prueba.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "TZZT.",
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Muéstrame lo que puedes hacer.",
               "status": "propuesto"
             }
           ]
@@ -293,13 +300,14 @@
       "audio": []
     },
     {
-      "id": "02-11",
+      "id": "plano-81",
+      "sourceSeconds": 405,
       "image": {
-        "jpeg": "media/escenas/02-11.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t2-81.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 02-11",
+      "alt": "La frecuencia de ECO ilumina el lugar.",
       "panels": [
         {
           "id": "02-11",
@@ -307,12 +315,39 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO se prepara para iniciar entrenamiento de CUE; cierre enlaza con E3.",
+          "description": "La frecuencia de ECO ilumina el lugar.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "Todavía tienes mucho que aprender.",
-              "speaker": "ECO",
+              "kind": "narration",
+              "text": "La frecuencia de ECO ilumina el lugar.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-84",
+      "sourceSeconds": 420,
+      "image": {
+        "jpeg": "media/fotogramas/t2-84.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "CUE levanta la mirada.",
+      "panels": [
+        {
+          "id": "02-12",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE levanta la mirada.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "CUE levanta la mirada.",
               "status": "propuesto"
             }
           ]
@@ -320,5 +355,6 @@
       ],
       "audio": []
     }
-  ]
+  ],
+  "video": "https://youtu.be/U-oqqQNndBo"
 }

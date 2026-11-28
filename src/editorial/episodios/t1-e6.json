@@ -2,19 +2,15 @@
   "id": "t1-e6",
   "season": 1,
   "number": 6,
-  "title": "Nacimiento de NO SIGNAL",
-  "synopsis": "La historia vuelve a la persecución inicial. Cuando CUE escapa, Ilse pone en marcha otro plan.",
+  "title": "Final de temporada",
+  "synopsis": "CUE y ECO enfrentan a CROSS FADER mientras PLAY está herido. Título y montaje pendientes de aprobación.",
   "status": "vista-previa",
   "cover": null,
   "pages": [
     {
-      "id": "persecucion",
-      "image": {
-        "jpeg": "media/escenas/apertura-1.jpg",
-        "width": 1024,
-        "height": 354
-      },
-      "alt": "La torre de OMNIA sobre Austral bajo la lluvia.",
+      "id": "secuencia-1",
+      "alt": "ECO protege a PLAY. CUE se enfrenta a CROSS FADER.",
+      "image": null,
       "panels": [
         {
           "id": "06-01",
@@ -22,26 +18,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Reutilizar imagen exacta de 01-01, sin regenerarla.",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "Austral.",
-              "status": "propuesto"
-            }
-          ]
+          "description": "ECO protege a PLAY. CUE se enfrenta a CROSS FADER.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "06-02",
-      "image": {
-        "jpeg": "media/escenas/apertura-2.jpg",
-        "width": 423,
-        "height": 446
-      },
-      "alt": "Los agentes corren por la calle tras CUE.",
+      "id": "secuencia-2",
+      "alt": "CROSS FADER interfiere con la frecuencia de CUE.",
+      "image": null,
       "panels": [
         {
           "id": "06-02",
@@ -49,12 +35,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Reutilizar 01-02, misma dirección y agentes.",
+          "description": "CROSS FADER interfiere con la frecuencia de CUE.",
           "lines": [
             {
+              "speaker": "CROSS FADER",
               "kind": "dialogue",
-              "text": "¡Deténgase!",
-              "speaker": "Agente",
+              "text": "Tú crees que controlas la música, mocoso. Pero soy yo quien decide qué se escucha… y qué se silencia.",
               "status": "propuesto"
             }
           ]
@@ -63,13 +49,9 @@
       "audio": []
     },
     {
-      "id": "06-03",
-      "image": {
-        "jpeg": "media/escenas/apertura-3.jpg",
-        "width": 609,
-        "height": 469
-      },
-      "alt": "CUE sigue corriendo bajo la lluvia.",
+      "id": "secuencia-3",
+      "alt": "CUE reconoce la manera en que le hablaba FADER.",
+      "image": null,
       "panels": [
         {
           "id": "06-03",
@@ -77,20 +59,23 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Reutilizar 01-03 y continuar desde el corte.",
-          "lines": []
+          "description": "CUE reconoce la manera en que le hablaba FADER.",
+          "lines": [
+            {
+              "speaker": "CUE",
+              "kind": "dialogue",
+              "text": "¿Mocoso…?",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
     },
     {
-      "id": "guion-1",
-      "image": {
-        "height": 479,
-        "width": 1024,
-        "jpeg": "media/vinetas/06-04.jpg"
-      },
-      "alt": "Escena 06-04",
+      "id": "secuencia-4",
+      "alt": "ECO se pone al lado de CUE.",
+      "image": null,
       "panels": [
         {
           "id": "06-04",
@@ -98,13 +83,13 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Ilse observa monitor; referencia visual al registro de la energía de E5.",
+          "description": "ECO se pone al lado de CUE.",
           "lines": [
             {
+              "speaker": "ECO",
               "kind": "dialogue",
-              "text": "Es él, tráiganmelo.",
-              "speaker": "ILSE",
-              "status": "literal"
+              "text": "Es hora de que terminemos con esto, QUIÚ.",
+              "status": "propuesto"
             }
           ]
         }
@@ -112,13 +97,9 @@
       "audio": []
     },
     {
-      "id": "guion-2",
-      "image": {
-        "height": 532,
-        "width": 1024,
-        "jpeg": "media/vinetas/06-05.jpg"
-      },
-      "alt": "Escena 06-05",
+      "id": "secuencia-5",
+      "alt": "ECO concentra tierra en una esfera ámbar. CUE forma otra turquesa.",
+      "image": null,
       "panels": [
         {
           "id": "06-05",
@@ -126,11 +107,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE activa esfera terrestre turquesa sin ayuda de ECO; auriculares sobre orejas.",
+          "description": "ECO concentra tierra en una esfera ámbar. CUE forma otra turquesa.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "VMMM.",
+              "speaker": "CUE",
+              "kind": "dialogue",
+              "text": "Sí… Con las últimas fuerzas que nos quedan.",
               "status": "propuesto"
             }
           ]
@@ -139,13 +121,9 @@
       "audio": []
     },
     {
-      "id": "06-06",
-      "image": {
-        "height": 499,
-        "width": 1024,
-        "jpeg": "media/vinetas/06-06.jpg"
-      },
-      "alt": "Escena 06-06",
+      "id": "secuencia-6",
+      "alt": "Ambas esferas se fusionan. El impacto quiebra la máscara de CROSS FADER.",
+      "image": null,
       "panels": [
         {
           "id": "06-06",
@@ -153,20 +131,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE utiliza tierra para abrir una oportunidad de escape; no inventar otros elementos.",
+          "description": "Ambas esferas se fusionan. El impacto quiebra la máscara de CROSS FADER.",
           "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "06-07",
-      "image": {
-        "height": 493,
-        "width": 1024,
-        "jpeg": "media/vinetas/06-07.jpg"
-      },
-      "alt": "Escena 06-07",
+      "id": "secuencia-7",
+      "alt": "Debajo de la máscara está FADER. El combate termina con su muerte.",
+      "image": null,
       "panels": [
         {
           "id": "06-07",
@@ -174,423 +148,8 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Agentes pierden a CUE; lugar de refugio no definido, no mostrarlo.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Lo perdimos.",
-              "speaker": "Agente",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "guion-3",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-08.jpg"
-      },
-      "alt": "Escena 06-08",
-      "panels": [
-        {
-          "id": "06-08",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Ilse permanece tranquila, cambia de objetivo.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "No importa, se me ocurrió algo mejor.",
-              "speaker": "ILSE",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-09",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-09.jpg"
-      },
-      "alt": "Escena 06-09",
-      "panels": [
-        {
-          "id": "06-09",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "PLAY capturado y llevado a laboratorio. Mantener vestuario humano y auriculares al cuello.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "¿Qué quieren de mí?",
-              "speaker": "PLAY",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-10",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-10.jpg"
-      },
-      "alt": "Escena 06-10",
-      "panels": [
-        {
-          "id": "06-10",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Ilse se aproxima a PLAY.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Ustedes son amigos con CUE, ¿no?",
-              "speaker": "ILSE",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-11",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-11.jpg"
-      },
-      "alt": "Escena 06-11",
-      "panels": [
-        {
-          "id": "06-11",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "PLAY mira a Ilse, desconfiado.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "¿Qué tiene que ver CUE con esto?",
-              "speaker": "PLAY",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-12",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-12.jpg"
-      },
-      "alt": "Escena 06-12",
-      "panels": [
-        {
-          "id": "06-12",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Ilse intenta manipular su percepción de la amistad.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Verás... tenía pensado mejorarle la vida a CUE, pero parece que tomó otro camino.",
-              "speaker": "ILSE",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-13",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-13.jpg"
-      },
-      "alt": "Escena 06-13",
-      "panels": [
-        {
-          "id": "06-13",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "PLAY no comprende.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "¿Qué significa eso?",
-              "speaker": "PLAY",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "Déjame mostrarte.",
-              "speaker": "ILSE",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "guion-4",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-14.jpg"
-      },
-      "alt": "Escena 06-14",
-      "panels": [
-        {
-          "id": "06-14",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Fragmentos alterados de recuerdos de CUE y PLAY; distinguir distorsión de realidad, no fijar recuerdos falsos específicos sin aprobación.",
+          "description": "Debajo de la máscara está FADER. El combate termina con su muerte.",
           "lines": []
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-15",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-15.jpg"
-      },
-      "alt": "Escena 06-15",
-      "panels": [
-        {
-          "id": "06-15",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "PLAY reacciona con odio inducido.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Voy a terminar con eso.",
-              "speaker": "PLAY",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "guion-5",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-16.jpg"
-      },
-      "alt": "Escena 06-16",
-      "panels": [
-        {
-          "id": "06-16",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Transformación experimental. Usar diseño NO SIGNAL de visor oscuro, armadura negra y auriculares con rojo al cuello.",
-          "lines": [
-            {
-              "kind": "sfx",
-              "text": "TZZZZ.",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-17",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-17.jpg"
-      },
-      "alt": "Escena 06-17",
-      "panels": [
-        {
-          "id": "06-17",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Ilse mira al nuevo antagonista; él permanece mudo. Monitor detrás.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Ahora... ¿cómo debería llamarte?",
-              "speaker": "ILSE",
-              "status": "literal"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-18",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-18.jpg"
-      },
-      "alt": "Escena 06-18",
-      "panels": [
-        {
-          "id": "06-18",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Monitor detrás del antagonista revela NO SIGNAL (texto actualizado, pendiente de ratificar).",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "NO SIGNAL.",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-19",
-      "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/06-19.jpg"
-      },
-      "alt": "Escena 06-19",
-      "panels": [
-        {
-          "id": "06-19",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Plano frontal del visor negro reflectante. Ilse se refleja en el vidrio.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Serás... NO SIGNAL.",
-              "speaker": "ILSE",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-20",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/06-20.jpg"
-      },
-      "alt": "Escena 06-20",
-      "panels": [
-        {
-          "id": "06-20",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "NO SIGNAL se coloca lentamente los auriculares desde el cuello, sin hablar.",
-          "lines": []
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "06-21",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/06-21.jpg"
-      },
-      "alt": "Escena 06-21",
-      "panels": [
-        {
-          "id": "06-21",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Breve frecuencia roja sobre visor sincronizada con golpe electrónico. No iluminar ojos.",
-          "lines": [
-            {
-              "kind": "sfx",
-              "text": "VZZT.",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "guion-6",
-      "image": {
-        "jpeg": "media/imagenes/escena-6-7.jpg",
-        "width": 502,
-        "height": 502
-      },
-      "alt": "Escena 06-22",
-      "panels": [
-        {
-          "id": "06-22",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Negro absoluto. No epílogo ni combate adicional.",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "FIN DE LA TEMPORADA 1.",
-              "status": "propuesto"
-            }
-          ]
         }
       ],
       "audio": []

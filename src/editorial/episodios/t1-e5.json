@@ -2,19 +2,15 @@
   "id": "t1-e5",
   "season": 1,
   "number": 5,
-  "title": "ECO y CUE contra CROSS FADER",
-  "synopsis": "ECO y CUE pelean juntos contra CROSS FADER y sincronizan la energía terrestre.",
+  "title": "Frecuencias cruzadas",
+  "synopsis": "PADS sigue a Ilse hasta OMNIA. Mientras SCRATCH busca a su compañera, CROSS FADER recibe una orden sobre PLAY.",
   "status": "vista-previa",
   "cover": null,
   "pages": [
     {
-      "id": "guion-1",
-      "image": {
-        "jpeg": "media/escenas/04-17.jpg",
-        "width": 512,
-        "height": 512
-      },
-      "alt": "Escena 05-01",
+      "id": "secuencia-1",
+      "alt": "PADS ve salir a Ilse con CROSS FADER y dos guardias. Se esconde detrás del concreto.",
+      "image": null,
       "panels": [
         {
           "id": "05-01",
@@ -22,11 +18,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Continuar exactamente último choque de E4. CROSS FADER frente a ambos héroes, no entre ellos como aliado.",
+          "description": "PADS ve salir a Ilse con CROSS FADER y dos guardias. Se esconde detrás del concreto.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "KRAK.",
+              "speaker": "PADS",
+              "kind": "dialogue",
+              "text": "Será mejor que los siga. Algo no está bien.",
               "status": "propuesto"
             }
           ]
@@ -35,13 +32,9 @@
       "audio": []
     },
     {
-      "id": "05-02",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/05-02.jpg"
-      },
-      "alt": "Escena 05-02",
+      "id": "secuencia-2",
+      "alt": "Cae la noche. PADS sigue al grupo hasta la torre.",
+      "image": null,
       "panels": [
         {
           "id": "05-02",
@@ -49,27 +42,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO bloquea ataque con sus brazos mecánicos y cables plug.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "¡CUE, a un lado!",
-              "speaker": "ECO",
-              "status": "propuesto"
-            }
-          ]
+          "description": "Cae la noche. PADS sigue al grupo hasta la torre.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "05-03",
-      "image": {
-        "height": 575,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-03.jpg"
-      },
-      "alt": "Escena 05-03",
+      "id": "secuencia-3",
+      "alt": "En la entrada de mantenimiento, PADS conecta su controlador de dieciséis pads. La cerradura responde al ritmo.",
+      "image": null,
       "panels": [
         {
           "id": "05-03",
@@ -77,27 +59,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE ayuda a ECO a esquivar otro golpe, energía turquesa terrestre.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "¡Te cubro!",
-              "speaker": "CUE",
-              "status": "propuesto"
-            }
-          ]
+          "description": "En la entrada de mantenimiento, PADS conecta su controlador de dieciséis pads. La cerradura responde al ritmo.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "05-04",
-      "image": {
-        "jpeg": "media/escenas/05-04.jpg",
-        "width": 512,
-        "height": 512
-      },
-      "alt": "Escena 05-04",
+      "id": "secuencia-4",
+      "alt": "Las luces se encienden a lo largo del pasillo. PADS dobla a la derecha y espera a que pase el grupo.",
+      "image": null,
       "panels": [
         {
           "id": "05-04",
@@ -105,33 +76,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Azotea: PADS y SCRATCH observan la pelea; no participan en ataque final.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Están peleando juntos.",
-              "speaker": "PADS",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "…",
-              "speaker": "SCRATCH",
-              "status": "propuesto"
-            }
-          ]
+          "description": "Las luces se encienden a lo largo del pasillo. PADS dobla a la derecha y espera a que pase el grupo.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "guion-2",
-      "image": {
-        "height": 508,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-05.jpg"
-      },
-      "alt": "Escena 05-05",
+      "id": "secuencia-5",
+      "alt": "Oculta detrás de una columna del laboratorio, PADS escucha la orden de capturar a PLAY.",
+      "image": null,
       "panels": [
         {
           "id": "05-05",
@@ -139,11 +93,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER lleva la máscara de calavera agrietada y el módulo rojo en el pecho.",
+          "description": "Oculta detrás de una columna del laboratorio, PADS escucha la orden de capturar a PLAY.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "THUD.",
+              "speaker": "ILSE",
+              "kind": "dialogue",
+              "text": "Lo quiero con vida.",
               "status": "propuesto"
             }
           ]
@@ -152,13 +107,9 @@
       "audio": []
     },
     {
-      "id": "05-06",
-      "image": {
-        "height": 533,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-06.jpg"
-      },
-      "alt": "Escena 05-06",
+      "id": "secuencia-6",
+      "alt": "PADS es descubierta. Por orden de Ilse y OMNIA, es capturada y transformada.",
+      "image": null,
       "panels": [
         {
           "id": "05-06",
@@ -166,27 +117,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO y CUE se reagrupan, ambos frente al villano.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Recuerda lo que practicamos.",
-              "speaker": "ECO",
-              "status": "propuesto"
-            }
-          ]
+          "description": "PADS es descubierta. Por orden de Ilse y OMNIA, es capturada y transformada.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "guion-3",
-      "image": {
-        "height": 508,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-07.jpg"
-      },
-      "alt": "Escena 05-07",
+      "id": "secuencia-7",
+      "alt": "SCRATCH busca a PADS. Desde los techos sigue a CUE y ECO, convencido de que saben dónde está.",
+      "image": null,
       "panels": [
         {
           "id": "05-07",
@@ -194,27 +134,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO concentra esfera ámbar con tierra del suelo.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Encuentra el pulso.",
-              "speaker": "ECO",
-              "status": "propuesto"
-            }
-          ]
+          "description": "SCRATCH busca a PADS. Desde los techos sigue a CUE y ECO, convencido de que saben dónde está.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "05-08",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/05-08.jpg"
-      },
-      "alt": "Escena 05-08",
+      "id": "secuencia-8",
+      "alt": "CROSS FADER captura a PLAY para usarlo como carnada.",
+      "image": null,
       "panels": [
         {
           "id": "05-08",
@@ -222,27 +151,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE concentra esfera turquesa, todavía inestable.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "La tengo… pero no puedo mantenerla.",
-              "speaker": "CUE",
-              "status": "propuesto"
-            }
-          ]
+          "description": "CROSS FADER captura a PLAY para usarlo como carnada.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "05-09",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/05-09.jpg"
-      },
-      "alt": "Escena 05-09",
+      "id": "secuencia-9",
+      "alt": "PLAY está herido. ECO lo protege mientras CUE se prepara para enfrentar a CROSS FADER. Desde arriba, SCRATCH observa.",
+      "image": null,
       "panels": [
         {
           "id": "05-09",
@@ -250,27 +168,16 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO mantiene su propia esfera y guía la sincronización.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Sigue mi frecuencia.",
-              "speaker": "ECO",
-              "status": "propuesto"
-            }
-          ]
+          "description": "PLAY está herido. ECO lo protege mientras CUE se prepara para enfrentar a CROSS FADER. Desde arriba, SCRATCH observa.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "05-10",
-      "image": {
-        "height": 483,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-10.jpg"
-      },
-      "alt": "Escena 05-10",
+      "id": "secuencia-10",
+      "alt": "CROSS FADER alcanza su máxima frecuencia.",
+      "image": null,
       "panels": [
         {
           "id": "05-10",
@@ -278,124 +185,8 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Ambas esferas estables, colores diferenciados, fragmentos de tierra suspendidos.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Ahora.",
-              "speaker": "CUE",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "05-11",
-      "image": {
-        "height": 533,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-11.jpg"
-      },
-      "alt": "Escena 05-11",
-      "panels": [
-        {
-          "id": "05-11",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Ataque combinado terrestre de ECO y CUE, ámbar y turquesa fusionados, dirigido exclusivamente a CROSS FADER.",
-          "lines": [
-            {
-              "kind": "sfx",
-              "text": "KRAAAAM.",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "guion-4",
-      "image": {
-        "height": 489,
-        "width": 1024,
-        "jpeg": "media/vinetas/05-12.jpg"
-      },
-      "alt": "Escena 05-12",
-      "panels": [
-        {
-          "id": "05-12",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "CROSS FADER cae derrotado; muerte confirmada sin gore innecesario.",
+          "description": "CROSS FADER alcanza su máxima frecuencia.",
           "lines": []
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "05-13",
-      "image": {
-        "height": 431,
-        "width": 594,
-        "jpeg": "media/vinetas/05-13.jpg"
-      },
-      "alt": "Escena 05-13",
-      "panels": [
-        {
-          "id": "05-13",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "ECO y CUE permanecen juntos; ambos agotados. PADS y SCRATCH observan desde techo.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "text": "Lo conseguimos.",
-              "speaker": "CUE",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "Juntos.",
-              "speaker": "ECO",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "05-14",
-      "image": {
-        "jpeg": "media/escenas/05-14.jpg",
-        "width": 512,
-        "height": 512
-      },
-      "alt": "Escena 05-14",
-      "panels": [
-        {
-          "id": "05-14",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Breve señal ambigua en un monitor OMNIA; sin explicar absorción ni anunciar persecución.",
-          "lines": [
-            {
-              "kind": "sfx",
-              "text": "BIP.",
-              "status": "propuesto"
-            }
-          ]
         }
       ],
       "audio": []

@@ -2,23 +2,24 @@
   "id": "t1-e1",
   "season": 1,
   "number": 1,
-  "title": "El comienzo (AUSTRAL, la capital natal)",
-  "synopsis": "OMNIA persigue a CUE. Años atrás, ECO aparece en la puerta de su departamento para advertirle que lo están siguiendo. Los dos escapan al refugio de ECO en el bosque.",
+  "title": "El comienzo",
+  "synopsis": "OMNIA persigue a CUE. Años atrás, una visita nocturna de ECO lo obliga a abandonar su casa.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/imagenes/t1-e1-portada-v1.jpg",
-    "width": 700,
-    "height": 350
+    "jpeg": "media/fotogramas/t1-28.jpg",
+    "width": 320,
+    "height": 180
   },
   "pages": [
     {
-      "id": "persecucion",
+      "id": "plano-27",
+      "sourceSeconds": 135,
       "image": {
-        "jpeg": "media/escenas/apertura-3.jpg",
-        "width": 609,
-        "height": 469
+        "jpeg": "media/fotogramas/t1-27.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "OMNIA persigue a CUE por las calles de Austral.",
+      "alt": "Los soldados de OMNIA buscan a CUE entre la multitud.",
       "panels": [
         {
           "id": "01-01",
@@ -26,11 +27,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "OMNIA persigue a CUE por las calles de Austral.",
+          "description": "Los soldados de OMNIA buscan a CUE entre la multitud.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "Austral. OMNIA persigue a CUE.",
+              "kind": "dialogue",
+              "speaker": "Guardia",
+              "text": "¡No lo pierdan de vista!",
               "status": "propuesto"
             }
           ]
@@ -39,21 +41,50 @@
       "audio": []
     },
     {
-      "id": "pasado",
+      "id": "plano-28",
+      "sourceSeconds": 140,
       "image": {
-        "height": 363,
-        "width": 1024,
-        "jpeg": "media/vinetas/01-04.jpg"
+        "jpeg": "media/fotogramas/t1-28.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Vista de Austral años atrás.",
+      "alt": "CUE vuelve la mirada mientras escapa.",
       "panels": [
         {
-          "id": "01-04",
+          "id": "01-02",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PASADO. Plano general de ciudad y torre OMNIA.",
+          "description": "CUE vuelve la mirada mientras escapa.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "CUE vuelve la mirada mientras escapa.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-36",
+      "sourceSeconds": 180,
+      "image": {
+        "jpeg": "media/fotogramas/t1-36.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "AÑOS ATRÁS",
+      "panels": [
+        {
+          "id": "01-03",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "AÑOS ATRÁS",
           "lines": [
             {
               "kind": "narration",
@@ -66,13 +97,42 @@
       "audio": []
     },
     {
-      "id": "departamento",
+      "id": "plano-44",
+      "sourceSeconds": 220,
       "image": {
-        "height": 879,
-        "width": 1790,
-        "jpeg": "media/escenas/nochevisita0.jpg"
+        "jpeg": "media/fotogramas/t1-44.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "De noche, CUE mira la torre de OMNIA desde su departamento.",
+      "alt": "CUE observa la ciudad desde su departamento.",
+      "panels": [
+        {
+          "id": "01-04",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE observa la ciudad desde su departamento.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "CUE observa la ciudad desde su departamento.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-49",
+      "sourceSeconds": 245,
+      "image": {
+        "jpeg": "media/fotogramas/t1-49.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "De noche, alguien llama a la puerta.",
       "panels": [
         {
           "id": "01-05",
@@ -80,7 +140,7 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "De noche, CUE mira la torre de OMNIA desde su departamento.",
+          "description": "De noche, alguien llama a la puerta.",
           "lines": [
             {
               "kind": "sfx",
@@ -93,21 +153,22 @@
       "audio": []
     },
     {
-      "id": "eco-en-la-puerta",
+      "id": "plano-50",
+      "sourceSeconds": 250,
       "image": {
-        "jpeg": "media/escenas/nochepuertafinal.jpg",
-        "width": 1448,
-        "height": 1086
+        "jpeg": "media/fotogramas/t1-50.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "ECO visita a CUE de noche y le advierte que lo están siguiendo.",
+      "alt": "ECO espera en la puerta.",
       "panels": [
         {
-          "id": "01-12",
+          "id": "01-06",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO visita a CUE de noche y le advierte que lo están siguiendo.",
+          "description": "ECO espera en la puerta.",
           "lines": [
             {
               "kind": "dialogue",
@@ -121,26 +182,26 @@
       "audio": []
     },
     {
-      "id": "01-02",
+      "id": "plano-55",
+      "sourceSeconds": 275,
       "image": {
-        "jpeg": "media/escenas/soldadosfuga.jpg",
-        "width": 1448,
-        "height": 1086
+        "jpeg": "media/fotogramas/t1-55.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Tres soldados de OMNIA corren tras CUE y ECO mientras los dos escapan hacia el bosque.",
+      "alt": "CUE sale con ECO.",
       "panels": [
         {
-          "id": "01-02",
+          "id": "01-07",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Tres soldados de OMNIA corren tras CUE y ECO mientras los dos escapan hacia el bosque.",
+          "description": "CUE sale con ECO.",
           "lines": [
             {
-              "kind": "dialogue",
-              "speaker": "ECO",
-              "text": "¡Por acá!",
+              "kind": "narration",
+              "text": "CUE sale con ECO.",
               "status": "propuesto"
             }
           ]
@@ -149,25 +210,110 @@
       "audio": []
     },
     {
-      "id": "01-03",
+      "id": "plano-61",
+      "sourceSeconds": 305,
       "image": {
-        "jpeg": "media/escenas/rescate-1.jpg",
-        "width": 1536,
-        "height": 506
+        "jpeg": "media/fotogramas/t1-61.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "ECO lleva a CUE a su refugio en el bosque.",
+      "alt": "Los dos huyen de los soldados de OMNIA.",
       "panels": [
         {
-          "id": "01-03",
+          "id": "01-08",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO lleva a CUE a su refugio en el bosque.",
+          "description": "Los dos huyen de los soldados de OMNIA.",
           "lines": [
             {
               "kind": "narration",
-              "text": "El refugio de ECO, en el bosque.",
+              "text": "Los dos huyen de los soldados de OMNIA.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-63",
+      "sourceSeconds": 315,
+      "image": {
+        "jpeg": "media/fotogramas/t1-63.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "CUE y ECO llegan al bosque.",
+      "panels": [
+        {
+          "id": "01-09",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE y ECO llegan al bosque.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "CUE y ECO llegan al bosque.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-67",
+      "sourceSeconds": 335,
+      "image": {
+        "jpeg": "media/fotogramas/t1-67.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "El refugio de ECO.",
+      "panels": [
+        {
+          "id": "01-10",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "El refugio de ECO.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "El refugio de ECO.",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-74",
+      "sourceSeconds": 370,
+      "image": {
+        "jpeg": "media/fotogramas/t1-74.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "ECO guía a CUE hasta el estudio.",
+      "panels": [
+        {
+          "id": "01-11",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO guía a CUE hasta el estudio.",
+          "lines": [
+            {
+              "kind": "narration",
+              "text": "ECO guía a CUE hasta el estudio.",
               "status": "propuesto"
             }
           ]
@@ -175,5 +321,6 @@
       ],
       "audio": []
     }
-  ]
+  ],
+  "video": "https://youtu.be/dYooVwWD1AU"
 }

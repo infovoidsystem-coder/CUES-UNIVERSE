@@ -2,19 +2,24 @@
   "id": "t1-e4",
   "season": 1,
   "number": 4,
-  "title": "La deuda del pasado",
-  "synopsis": "SCRATCH hiere a ECO. Mientras se recupera, ECO comparte parte de su pasado y le enseña a CUE a formar una esfera terrestre.",
+  "title": "El primer elemento",
+  "synopsis": "El ataque de SCRATCH lleva a ECO al taller de PLAY. Mientras CUE aprende a trabajar la tierra, Ilse pone en marcha su plan para FADER.",
   "status": "vista-previa",
-  "cover": null,
+  "cover": {
+    "jpeg": "media/fotogramas/t4-20.jpg",
+    "width": 320,
+    "height": 180
+  },
   "pages": [
     {
-      "id": "04-01",
+      "id": "plano-20",
+      "sourceSeconds": 100,
       "image": {
-        "height": 529,
-        "width": 1024,
-        "jpeg": "media/vinetas/03-12.jpg"
+        "jpeg": "media/fotogramas/t4-20.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-01",
+      "alt": "SCRATCH lanza sus vinilos.",
       "panels": [
         {
           "id": "04-01",
@@ -22,12 +27,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Repetir último encuadre de E3. SCRATCH mantiene auriculares al cuello.",
+          "description": "SCRATCH lanza sus vinilos.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "¿Pensaste que iba a olvidarlo?",
-              "speaker": "SCRATCH",
+              "kind": "narration",
+              "text": "SCRATCH lanza sus vinilos.",
               "status": "propuesto"
             }
           ]
@@ -36,13 +40,14 @@
       "audio": []
     },
     {
-      "id": "guion-1",
+      "id": "plano-21",
+      "sourceSeconds": 105,
       "image": {
-        "height": 496,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-02.jpg"
+        "jpeg": "media/fotogramas/t4-21.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-02",
+      "alt": "ECO intercepta los discos.",
       "panels": [
         {
           "id": "04-02",
@@ -50,12 +55,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "SCRATCH confronta a ECO, fuego/aire según material original; PADS no ataca.",
+          "description": "ECO intercepta los discos.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "¡Mis padres murieron por tu culpa!",
-              "speaker": "SCRATCH",
+              "kind": "narration",
+              "text": "ECO intercepta los discos.",
               "status": "propuesto"
             }
           ]
@@ -64,13 +68,14 @@
       "audio": []
     },
     {
-      "id": "04-03",
+      "id": "plano-23",
+      "sourceSeconds": 115,
       "image": {
-        "height": 507,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-03.jpg"
+        "jpeg": "media/fotogramas/t4-23.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-03",
+      "alt": "SCRATCH descarga fuego.",
       "panels": [
         {
           "id": "04-03",
@@ -78,12 +83,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO intenta contenerlo con cables plug y energía ámbar.",
+          "description": "SCRATCH descarga fuego.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "No sabes todo lo que ocurrió aquella noche.",
-              "speaker": "ECO",
+              "speaker": "CUE",
+              "text": "¡Detente! ¡Lo vas a matar!",
               "status": "propuesto"
             }
           ]
@@ -92,13 +97,14 @@
       "audio": []
     },
     {
-      "id": "04-04",
+      "id": "plano-25",
+      "sourceSeconds": 125,
       "image": {
-        "jpeg": "media/escenas/04-04.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t4-25.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-04",
+      "alt": "PADS interviene para frenar a SCRATCH.",
       "panels": [
         {
           "id": "04-04",
@@ -106,13 +112,13 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE mira a SCRATCH y ECO, desconcertado por la alusión a la memoria.",
+          "description": "PADS interviene para frenar a SCRATCH.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Nuestros recuerdos?",
-              "speaker": "CUE",
-              "status": "literal"
+              "speaker": "PADS",
+              "text": "¡Scratch, basta!",
+              "status": "propuesto"
             }
           ]
         }
@@ -120,13 +126,14 @@
       "audio": []
     },
     {
-      "id": "04-05",
+      "id": "plano-27",
+      "sourceSeconds": 135,
       "image": {
-        "jpeg": "media/escenas/04-05.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t4-27.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-05",
+      "alt": "Ilse llega al estudio de FADER.",
       "panels": [
         {
           "id": "04-05",
@@ -134,12 +141,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "SCRATCH mira a ECO y vuelve a atacarlo; CUE se interpone para proteger a su mentor.",
+          "description": "Ilse llega al estudio de FADER.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¡Basta!",
-              "speaker": "CUE",
+              "speaker": "ILSE",
+              "text": "Tenemos que hablar de uno de tus operadores.",
               "status": "propuesto"
             }
           ]
@@ -148,13 +155,14 @@
       "audio": []
     },
     {
-      "id": "guion-2",
+      "id": "plano-29",
+      "sourceSeconds": 145,
       "image": {
-        "height": 532,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-06.jpg"
+        "jpeg": "media/fotogramas/t4-29.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-06",
+      "alt": "FADER escucha a Ilse.",
       "panels": [
         {
           "id": "04-06",
@@ -162,12 +170,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO queda herido. PADS exige detener el ataque.",
+          "description": "FADER escucha a Ilse.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¡SCRATCH, detente!",
-              "speaker": "PADS",
+              "speaker": "FADER",
+              "text": "¿De quién?",
               "status": "propuesto"
             }
           ]
@@ -176,13 +184,14 @@
       "audio": []
     },
     {
-      "id": "04-07",
+      "id": "plano-32",
+      "sourceSeconds": 160,
       "image": {
-        "height": 459,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-07.jpg"
+        "jpeg": "media/fotogramas/t4-32.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-07",
+      "alt": "Ilse señala la imagen en el monitor.",
       "panels": [
         {
           "id": "04-07",
@@ -190,12 +199,13 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS y SCRATCH se retiran; ella mira preocupada a ECO y CUE.",
+          "description": "Ilse señala la imagen en el monitor.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "No le creas todo, es un traidor.",
-              "status": "literal"
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "De CUE.",
+              "status": "propuesto"
             }
           ]
         }
@@ -203,13 +213,14 @@
       "audio": []
     },
     {
-      "id": "guion-3",
+      "id": "plano-38",
+      "sourceSeconds": 190,
       "image": {
-        "height": 506,
-        "width": 506,
-        "jpeg": "media/vinetas/04-08.jpg"
+        "jpeg": "media/fotogramas/t4-38.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-08",
+      "alt": "CUE sostiene a ECO herido.",
       "panels": [
         {
           "id": "04-08",
@@ -217,12 +228,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY utiliza dispositivo experimental de regeneración sobre ECO.",
+          "description": "CUE sostiene a ECO herido.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "No lo muevas. Voy a intentar estabilizarlo.",
-              "speaker": "PLAY",
+              "speaker": "CUE",
+              "text": "PLAY, necesito tu ayuda.",
               "status": "propuesto"
             }
           ]
@@ -231,13 +242,14 @@
       "audio": []
     },
     {
-      "id": "guion-4",
+      "id": "plano-41",
+      "sourceSeconds": 205,
       "image": {
-        "height": 469,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-09.jpg"
+        "jpeg": "media/fotogramas/t4-41.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-09",
+      "alt": "PLAY atiende a ECO en su taller.",
       "panels": [
         {
           "id": "04-09",
@@ -245,18 +257,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Día siguiente, base de ECO. ECO en recuperación.",
+          "description": "PLAY atiende a ECO en su taller.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Qué pasó aquella noche?",
-              "speaker": "CUE",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "Hay cosas que todavía no puedo explicarte.",
-              "speaker": "ECO",
+              "speaker": "PLAY",
+              "text": "Tráelo aquí. Voy a intentar estabilizarlo.",
               "status": "propuesto"
             }
           ]
@@ -265,13 +271,14 @@
       "audio": []
     },
     {
-      "id": "guion-5",
+      "id": "plano-44",
+      "sourceSeconds": 220,
       "image": {
-        "height": 550,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-10.jpg"
+        "jpeg": "media/fotogramas/t4-44.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-10",
+      "alt": "PLAY se acerca a ECO durante su recuperación.",
       "panels": [
         {
           "id": "04-10",
@@ -279,17 +286,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS llama a la puerta.",
+          "description": "PLAY se acerca a ECO durante su recuperación.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "TOC TOC.",
-              "status": "propuesto"
-            },
-            {
               "kind": "dialogue",
-              "text": "Vine a disculparme por SCRATCH.",
-              "speaker": "PADS",
+              "speaker": "ECO",
+              "text": "Yo lo hago, gracias.",
               "status": "propuesto"
             }
           ]
@@ -298,13 +300,14 @@
       "audio": []
     },
     {
-      "id": "04-11",
+      "id": "plano-48",
+      "sourceSeconds": 240,
       "image": {
-        "height": 479,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-11.jpg"
+        "jpeg": "media/fotogramas/t4-48.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-11",
+      "alt": "ECO habla a solas con CUE.",
       "panels": [
         {
           "id": "04-11",
@@ -312,18 +315,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE pregunta a PADS por su historia; ella recuerda una antigua amiga sin mostrar rostro ni nombrarla.",
+          "description": "ECO habla a solas con CUE.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¿Y tú? ¿Cómo aprendiste a hacer eso?",
-              "speaker": "CUE",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "Antes compartía mis técnicas con una amiga. Las cosas cambiaron.",
-              "speaker": "PADS",
+              "speaker": "ECO",
+              "text": "Aquella noche intenté protegerlo… pero él nunca lo entendió.",
               "status": "propuesto"
             }
           ]
@@ -332,13 +329,14 @@
       "audio": []
     },
     {
-      "id": "04-12",
+      "id": "plano-51",
+      "sourceSeconds": 255,
       "image": {
-        "height": 495,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-12.jpg"
+        "jpeg": "media/fotogramas/t4-51.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-12",
+      "alt": "PADS aparece en la puerta.",
       "panels": [
         {
           "id": "04-12",
@@ -346,18 +344,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS y ECO hablan del fuego de SCRATCH; no anticipar entrenamiento de T2.",
+          "description": "PADS aparece en la puerta.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "Su dominio del fuego podría ayudarte algún día.",
-              "speaker": "PADS",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "Lo sé. Yo lo entrené.",
-              "speaker": "ECO",
+              "kind": "narration",
+              "text": "PADS aparece en la puerta.",
               "status": "propuesto"
             }
           ]
@@ -366,13 +357,14 @@
       "audio": []
     },
     {
-      "id": "guion-6",
+      "id": "plano-54",
+      "sourceSeconds": 270,
       "image": {
-        "height": 469,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-13.jpg"
+        "jpeg": "media/fotogramas/t4-54.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-13",
+      "alt": "PADS visita a ECO.",
       "panels": [
         {
           "id": "04-13",
@@ -380,18 +372,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO enseña esfera de tierra ámbar; CUE intenta una turquesa que se desestabiliza.",
+          "description": "PADS visita a ECO.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "Siente el suelo. Mantén la frecuencia.",
-              "speaker": "ECO",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "text": "No consigo sostenerla.",
-              "speaker": "CUE",
+              "speaker": "PADS",
+              "text": "Vine a disculparme por lo que ocurrió con Scratch.",
               "status": "propuesto"
             }
           ]
@@ -400,13 +386,14 @@
       "audio": []
     },
     {
-      "id": "04-14",
+      "id": "plano-58",
+      "sourceSeconds": 290,
       "image": {
-        "jpeg": "media/escenas/04-14.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t4-58.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-14",
+      "alt": "Ilse regresa junto a FADER.",
       "panels": [
         {
           "id": "04-14",
@@ -414,12 +401,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Laboratorio OMNIA. FADER frente a Ilse; usar diseño humano aprobado.",
+          "description": "Ilse regresa junto a FADER.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "Tengo un propósito para ti.",
-              "speaker": "ILSE",
+              "kind": "narration",
+              "text": "Ilse regresa junto a FADER.",
               "status": "propuesto"
             }
           ]
@@ -428,13 +414,14 @@
       "audio": []
     },
     {
-      "id": "guion-7",
+      "id": "plano-60",
+      "sourceSeconds": 300,
       "image": {
-        "height": 485,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-15.jpg"
+        "jpeg": "media/fotogramas/t4-60.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-15",
+      "alt": "Las frecuencias rojas envuelven a FADER.",
       "panels": [
         {
           "id": "04-15",
@@ -442,11 +429,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER lleva la máscara de calavera agrietada y el módulo rojo en el pecho.",
+          "description": "Las frecuencias rojas envuelven a FADER.",
           "lines": [
             {
-              "kind": "sfx",
-              "text": "KRRR.",
+              "kind": "narration",
+              "text": "Las frecuencias rojas envuelven a FADER.",
               "status": "propuesto"
             }
           ]
@@ -455,13 +442,14 @@
       "audio": []
     },
     {
-      "id": "04-16",
+      "id": "plano-61",
+      "sourceSeconds": 305,
       "image": {
-        "height": 531,
-        "width": 1024,
-        "jpeg": "media/vinetas/04-16.jpg"
+        "jpeg": "media/fotogramas/t4-61.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-16",
+      "alt": "ECO y CUE entrenan en el bosque.",
       "panels": [
         {
           "id": "04-16",
@@ -469,12 +457,11 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER aparece como amenaza. ECO y CUE se colocan juntos frente a él.",
+          "description": "ECO y CUE entrenan en el bosque.",
           "lines": [
             {
-              "kind": "dialogue",
-              "text": "CUE, mantente alerta.",
-              "speaker": "ECO",
+              "kind": "narration",
+              "text": "ECO y CUE entrenan en el bosque.",
               "status": "propuesto"
             }
           ]
@@ -483,13 +470,14 @@
       "audio": []
     },
     {
-      "id": "04-17",
+      "id": "plano-65",
+      "sourceSeconds": 325,
       "image": {
-        "jpeg": "media/escenas/04-17.jpg",
-        "width": 512,
-        "height": 512
+        "jpeg": "media/fotogramas/t4-65.jpg",
+        "width": 320,
+        "height": 180
       },
-      "alt": "Escena 04-17",
+      "alt": "ECO concentra la energía terrestre.",
       "panels": [
         {
           "id": "04-17",
@@ -497,17 +485,99 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Primer choque. CROSS FADER ataca; ECO responde y CUE lo cubre.",
+          "description": "ECO concentra la energía terrestre.",
           "lines": [
             {
               "kind": "dialogue",
-              "text": "¡ECO!",
-              "speaker": "CUE",
+              "speaker": "ECO",
+              "text": "No se trata de cuánta fuerza puedas liberar, sino de cómo controlas esa fuerza.",
               "status": "propuesto"
-            },
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-70",
+      "sourceSeconds": 350,
+      "image": {
+        "jpeg": "media/fotogramas/t4-70.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "CUE dirige su energía hacia el árbol.",
+      "panels": [
+        {
+          "id": "04-18",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE dirige su energía hacia el árbol.",
+          "lines": [
             {
-              "kind": "sfx",
-              "text": "KRAK.",
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿También puedo reconstruir lo que destruí?",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-73",
+      "sourceSeconds": 365,
+      "image": {
+        "jpeg": "media/fotogramas/t4-73.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "ECO observa el resultado.",
+      "panels": [
+        {
+          "id": "04-19",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO observa el resultado.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "A eso me refiero…",
+              "status": "propuesto"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-75",
+      "sourceSeconds": 375,
+      "image": {
+        "jpeg": "media/fotogramas/t4-75.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "alt": "CROSS FADER emerge ante Ilse.",
+      "panels": [
+        {
+          "id": "04-20",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER emerge ante Ilse.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Ahora eres… Cross Fader.",
               "status": "propuesto"
             }
           ]
@@ -515,5 +585,6 @@
       ],
       "audio": []
     }
-  ]
+  ],
+  "video": "https://youtu.be/_01Y0mg6LJg"
 }
