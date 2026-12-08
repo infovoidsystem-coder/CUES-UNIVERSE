@@ -6,18 +6,18 @@
   "synopsis": "El ataque de SCRATCH lleva a ECO al taller de PLAY. Mientras CUE aprende a trabajar la tierra, Ilse pone en marcha su plan para FADER.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t4-20.jpg",
-    "width": 320,
-    "height": 180
+    "jpeg": "media/fotogramas/t4-20-hd.jpg",
+    "width": 1920,
+    "height": 1080
   },
   "pages": [
     {
       "id": "plano-20",
       "sourceSeconds": 100,
       "image": {
-        "jpeg": "media/fotogramas/t4-20.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-20-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "SCRATCH lanza sus vinilos.",
       "panels": [
@@ -43,9 +43,9 @@
       "id": "plano-21",
       "sourceSeconds": 105,
       "image": {
-        "jpeg": "media/fotogramas/t4-21.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-21-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO intercepta los discos.",
       "panels": [
@@ -71,9 +71,9 @@
       "id": "plano-23",
       "sourceSeconds": 115,
       "image": {
-        "jpeg": "media/fotogramas/t4-23.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-23-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "SCRATCH descarga fuego.",
       "panels": [
@@ -100,9 +100,9 @@
       "id": "plano-25",
       "sourceSeconds": 125,
       "image": {
-        "jpeg": "media/fotogramas/t4-25.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-25-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PADS interviene para frenar a SCRATCH.",
       "panels": [
@@ -129,9 +129,9 @@
       "id": "plano-27",
       "sourceSeconds": 135,
       "image": {
-        "jpeg": "media/fotogramas/t4-27.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-27-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Ilse llega al estudio de FADER.",
       "panels": [
@@ -158,9 +158,9 @@
       "id": "plano-29",
       "sourceSeconds": 145,
       "image": {
-        "jpeg": "media/fotogramas/t4-29.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-29-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "FADER escucha a Ilse.",
       "panels": [
@@ -187,9 +187,9 @@
       "id": "plano-32",
       "sourceSeconds": 160,
       "image": {
-        "jpeg": "media/fotogramas/t4-32.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-32-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Ilse señala la imagen en el monitor.",
       "panels": [
@@ -216,9 +216,9 @@
       "id": "plano-38",
       "sourceSeconds": 190,
       "image": {
-        "jpeg": "media/fotogramas/t4-38.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-38-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE sostiene a ECO herido.",
       "panels": [
@@ -245,9 +245,9 @@
       "id": "plano-41",
       "sourceSeconds": 205,
       "image": {
-        "jpeg": "media/fotogramas/t4-41.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-41-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PLAY atiende a ECO en su taller.",
       "panels": [
@@ -274,9 +274,9 @@
       "id": "plano-44",
       "sourceSeconds": 220,
       "image": {
-        "jpeg": "media/fotogramas/t4-44.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-44-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PLAY se acerca a ECO durante su recuperación.",
       "panels": [
@@ -303,9 +303,9 @@
       "id": "plano-48",
       "sourceSeconds": 240,
       "image": {
-        "jpeg": "media/fotogramas/t4-48.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-48-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO habla a solas con CUE.",
       "panels": [
@@ -332,9 +332,9 @@
       "id": "plano-51",
       "sourceSeconds": 255,
       "image": {
-        "jpeg": "media/fotogramas/t4-51.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-51-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PADS aparece en la puerta.",
       "panels": [
@@ -360,9 +360,9 @@
       "id": "plano-54",
       "sourceSeconds": 270,
       "image": {
-        "jpeg": "media/fotogramas/t4-54.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-54-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PADS visita a ECO.",
       "panels": [
@@ -389,9 +389,9 @@
       "id": "plano-58",
       "sourceSeconds": 290,
       "image": {
-        "jpeg": "media/fotogramas/t4-58.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-58-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Ilse regresa junto a FADER.",
       "panels": [
@@ -417,9 +417,9 @@
       "id": "plano-60",
       "sourceSeconds": 300,
       "image": {
-        "jpeg": "media/fotogramas/t4-60.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-60-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Las frecuencias rojas envuelven a FADER.",
       "panels": [
@@ -445,9 +445,9 @@
       "id": "plano-61",
       "sourceSeconds": 305,
       "image": {
-        "jpeg": "media/fotogramas/t4-61.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-61-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO y CUE entrenan en el bosque.",
       "panels": [
@@ -473,9 +473,9 @@
       "id": "plano-65",
       "sourceSeconds": 325,
       "image": {
-        "jpeg": "media/fotogramas/t4-65.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-65-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO concentra la energía terrestre.",
       "panels": [
@@ -502,9 +502,9 @@
       "id": "plano-70",
       "sourceSeconds": 350,
       "image": {
-        "jpeg": "media/fotogramas/t4-70.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-70-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE dirige su energía hacia el árbol.",
       "panels": [
@@ -531,9 +531,9 @@
       "id": "plano-73",
       "sourceSeconds": 365,
       "image": {
-        "jpeg": "media/fotogramas/t4-73.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-73-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO observa el resultado.",
       "panels": [
@@ -560,9 +560,9 @@
       "id": "plano-75",
       "sourceSeconds": 375,
       "image": {
-        "jpeg": "media/fotogramas/t4-75.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t4-75-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CROSS FADER emerge ante Ilse.",
       "panels": [

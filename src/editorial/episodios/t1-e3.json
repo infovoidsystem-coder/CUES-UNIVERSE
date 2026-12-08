@@ -6,18 +6,18 @@
   "synopsis": "La prueba lleva a CUE a su límite. En Austral lo esperan el trabajo con FADER, su amigo PLAY y un encuentro con SCRATCH y PADS.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t3-20.jpg",
-    "width": 320,
-    "height": 180
+    "jpeg": "media/fotogramas/t3-20-hd.jpg",
+    "width": 1920,
+    "height": 1080
   },
   "pages": [
     {
       "id": "plano-20",
       "sourceSeconds": 100,
       "image": {
-        "jpeg": "media/fotogramas/t3-20.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-20-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE retoma la prueba de ECO.",
       "panels": [
@@ -43,9 +43,9 @@
       "id": "plano-24",
       "sourceSeconds": 120,
       "image": {
-        "jpeg": "media/fotogramas/t3-24.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-24-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE concentra su energía turquesa.",
       "panels": [
@@ -71,9 +71,9 @@
       "id": "plano-27",
       "sourceSeconds": 135,
       "image": {
-        "jpeg": "media/fotogramas/t3-27.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-27-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO bloquea el ataque.",
       "panels": [
@@ -99,9 +99,9 @@
       "id": "plano-31",
       "sourceSeconds": 155,
       "image": {
-        "jpeg": "media/fotogramas/t3-31.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-31-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE intenta incorporarse.",
       "panels": [
@@ -128,9 +128,9 @@
       "id": "plano-33",
       "sourceSeconds": 165,
       "image": {
-        "jpeg": "media/fotogramas/t3-33.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-33-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO le explica cómo cambia su percepción.",
       "panels": [
@@ -157,9 +157,9 @@
       "id": "plano-40",
       "sourceSeconds": 200,
       "image": {
-        "jpeg": "media/fotogramas/t3-40.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-40-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE se prepara para salir.",
       "panels": [
@@ -185,9 +185,9 @@
       "id": "plano-45",
       "sourceSeconds": 225,
       "image": {
-        "jpeg": "media/fotogramas/t3-45.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-45-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "FADER supervisa el trabajo de CUE.",
       "panels": [
@@ -214,9 +214,9 @@
       "id": "plano-50",
       "sourceSeconds": 250,
       "image": {
-        "jpeg": "media/fotogramas/t3-50.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-50-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE trabaja frente a la consola.",
       "panels": [
@@ -243,9 +243,9 @@
       "id": "plano-55",
       "sourceSeconds": 275,
       "image": {
-        "jpeg": "media/fotogramas/t3-55.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-55-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE se reúne con PLAY en el taller.",
       "panels": [
@@ -272,9 +272,9 @@
       "id": "plano-58",
       "sourceSeconds": 290,
       "image": {
-        "jpeg": "media/fotogramas/t3-58.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-58-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PLAY muestra su proyecto.",
       "panels": [
@@ -301,9 +301,9 @@
       "id": "plano-67",
       "sourceSeconds": 335,
       "image": {
-        "jpeg": "media/fotogramas/t3-67.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-67-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE se encuentra con PADS y SCRATCH.",
       "panels": [
@@ -329,9 +329,9 @@
       "id": "plano-76",
       "sourceSeconds": 380,
       "image": {
-        "jpeg": "media/fotogramas/t3-76.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-76-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "SCRATCH confronta a ECO.",
       "panels": [
@@ -358,9 +358,9 @@
       "id": "plano-79",
       "sourceSeconds": 395,
       "image": {
-        "jpeg": "media/fotogramas/t3-79.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-79-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PADS intenta calmar a SCRATCH.",
       "panels": [
@@ -385,11 +385,11 @@
     },
     {
       "id": "plano-84",
-      "sourceSeconds": 420,
+      "sourceSeconds": 418,
       "image": {
-        "jpeg": "media/fotogramas/t3-84.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t3-84-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "SCRATCH concentra fuego.",
       "panels": [

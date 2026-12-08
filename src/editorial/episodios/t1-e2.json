@@ -6,18 +6,18 @@
   "synopsis": "En el refugio, CUE descubre las frecuencias. PLAY conoce a ECO antes de la primera prueba.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t2-20.jpg",
-    "width": 320,
-    "height": 180
+    "jpeg": "media/fotogramas/t2-20-hd.jpg",
+    "width": 1920,
+    "height": 1080
   },
   "pages": [
     {
       "id": "plano-20",
       "sourceSeconds": 100,
       "image": {
-        "jpeg": "media/fotogramas/t2-20.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-20-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO recibe a CUE en su estudio.",
       "panels": [
@@ -44,9 +44,9 @@
       "id": "plano-25",
       "sourceSeconds": 125,
       "image": {
-        "jpeg": "media/fotogramas/t2-25.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-25-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO le muestra los monitores a CUE.",
       "panels": [
@@ -73,9 +73,9 @@
       "id": "plano-32",
       "sourceSeconds": 160,
       "image": {
-        "jpeg": "media/fotogramas/t2-32.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-32-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO se coloca frente a la consola.",
       "panels": [
@@ -102,9 +102,9 @@
       "id": "plano-47",
       "sourceSeconds": 235,
       "image": {
-        "jpeg": "media/fotogramas/t2-47.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-47-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE se acerca al equipo.",
       "panels": [
@@ -130,9 +130,9 @@
       "id": "plano-54",
       "sourceSeconds": 270,
       "image": {
-        "jpeg": "media/fotogramas/t2-54.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-54-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Una frecuencia responde a CUE.",
       "panels": [
@@ -159,9 +159,9 @@
       "id": "plano-56",
       "sourceSeconds": 280,
       "image": {
-        "jpeg": "media/fotogramas/t2-56.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-56-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Los elementos se manifiestan alrededor de CUE.",
       "panels": [
@@ -187,9 +187,9 @@
       "id": "plano-59",
       "sourceSeconds": 295,
       "image": {
-        "jpeg": "media/fotogramas/t2-59.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-59-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO observa la reacción de su discípulo.",
       "panels": [
@@ -216,9 +216,9 @@
       "id": "plano-66",
       "sourceSeconds": 330,
       "image": {
-        "jpeg": "media/fotogramas/t2-66.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-66-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PLAY encuentra a CUE y ECO.",
       "panels": [
@@ -245,9 +245,9 @@
       "id": "plano-74",
       "sourceSeconds": 370,
       "image": {
-        "jpeg": "media/fotogramas/t2-74.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-74-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "PLAY y ECO se dan la mano.",
       "panels": [
@@ -274,9 +274,9 @@
       "id": "plano-77",
       "sourceSeconds": 385,
       "image": {
-        "jpeg": "media/fotogramas/t2-77.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-77-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO prepara una prueba.",
       "panels": [
@@ -303,9 +303,9 @@
       "id": "plano-81",
       "sourceSeconds": 405,
       "image": {
-        "jpeg": "media/fotogramas/t2-81.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-81-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "La frecuencia de ECO ilumina el lugar.",
       "panels": [
@@ -331,9 +331,9 @@
       "id": "plano-84",
       "sourceSeconds": 420,
       "image": {
-        "jpeg": "media/fotogramas/t2-84.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t2-84-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE levanta la mirada.",
       "panels": [

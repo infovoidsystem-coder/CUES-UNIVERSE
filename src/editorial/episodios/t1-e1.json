@@ -6,18 +6,18 @@
   "synopsis": "OMNIA persigue a CUE. Años atrás, una visita nocturna de ECO lo obliga a abandonar su casa.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t1-28.jpg",
-    "width": 320,
-    "height": 180
+    "jpeg": "media/fotogramas/t1-28-hd.jpg",
+    "width": 1920,
+    "height": 1080
   },
   "pages": [
     {
       "id": "plano-27",
       "sourceSeconds": 135,
       "image": {
-        "jpeg": "media/fotogramas/t1-27.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-27-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Los soldados de OMNIA buscan a CUE entre la multitud.",
       "panels": [
@@ -44,9 +44,9 @@
       "id": "plano-28",
       "sourceSeconds": 140,
       "image": {
-        "jpeg": "media/fotogramas/t1-28.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-28-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE vuelve la mirada mientras escapa.",
       "panels": [
@@ -72,9 +72,9 @@
       "id": "plano-36",
       "sourceSeconds": 180,
       "image": {
-        "jpeg": "media/fotogramas/t1-36.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-36-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "AÑOS ATRÁS",
       "panels": [
@@ -100,9 +100,9 @@
       "id": "plano-44",
       "sourceSeconds": 220,
       "image": {
-        "jpeg": "media/fotogramas/t1-44.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-44-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE observa la ciudad desde su departamento.",
       "panels": [
@@ -128,9 +128,9 @@
       "id": "plano-49",
       "sourceSeconds": 245,
       "image": {
-        "jpeg": "media/fotogramas/t1-49.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-49-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "De noche, alguien llama a la puerta.",
       "panels": [
@@ -156,9 +156,9 @@
       "id": "plano-50",
       "sourceSeconds": 250,
       "image": {
-        "jpeg": "media/fotogramas/t1-50.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-50-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO espera en la puerta.",
       "panels": [
@@ -185,9 +185,9 @@
       "id": "plano-55",
       "sourceSeconds": 275,
       "image": {
-        "jpeg": "media/fotogramas/t1-55.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-55-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE sale con ECO.",
       "panels": [
@@ -213,9 +213,9 @@
       "id": "plano-61",
       "sourceSeconds": 305,
       "image": {
-        "jpeg": "media/fotogramas/t1-61.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-61-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "Los dos huyen de los soldados de OMNIA.",
       "panels": [
@@ -241,9 +241,9 @@
       "id": "plano-63",
       "sourceSeconds": 315,
       "image": {
-        "jpeg": "media/fotogramas/t1-63.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-63-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "CUE y ECO llegan al bosque.",
       "panels": [
@@ -269,9 +269,9 @@
       "id": "plano-67",
       "sourceSeconds": 335,
       "image": {
-        "jpeg": "media/fotogramas/t1-67.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-67-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "El refugio de ECO.",
       "panels": [
@@ -297,9 +297,9 @@
       "id": "plano-74",
       "sourceSeconds": 370,
       "image": {
-        "jpeg": "media/fotogramas/t1-74.jpg",
-        "width": 320,
-        "height": 180
+        "jpeg": "media/fotogramas/t1-74-hd.jpg",
+        "width": 1920,
+        "height": 1080
       },
       "alt": "ECO guía a CUE hasta el estudio.",
       "panels": [
