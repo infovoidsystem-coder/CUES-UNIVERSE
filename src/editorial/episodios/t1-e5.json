@@ -43,7 +43,14 @@
           "width": 90,
           "height": 15,
           "description": "Cae la noche. PADS sigue al grupo hasta la torre.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Uy… ya está oscureciendo. Pronto toda la ciudad estará bajo su control. Será mejor que me apresure.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -60,7 +67,14 @@
           "width": 90,
           "height": 15,
           "description": "En la entrada de mantenimiento, PADS conecta su controlador de dieciséis pads. La cerradura responde al ritmo.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Tiene que haber otra forma de entrar.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -96,6 +110,12 @@
           "description": "Oculta detrás de una columna del laboratorio, PADS escucha la orden de capturar a PLAY.",
           "lines": [
             {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Tráeme a PLAY.",
+              "status": "propuesto"
+            },
+            {
               "speaker": "ILSE",
               "kind": "dialogue",
               "text": "Lo quiero con vida.",
@@ -118,7 +138,20 @@
           "width": 90,
           "height": 15,
           "description": "PADS es descubierta. Por orden de Ilse y OMNIA, es capturada y transformada.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "¿Qué le están haciendo a esta ciudad?",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Vas a ayudarnos.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -135,7 +168,14 @@
           "width": 90,
           "height": 15,
           "description": "SCRATCH busca a PADS. Desde los techos sigue a CUE y ECO, convencido de que saben dónde está.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¿Dónde está PADS? ECO tiene que saber algo.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -152,7 +192,14 @@
           "width": 90,
           "height": 15,
           "description": "CROSS FADER captura a PLAY para usarlo como carnada.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "¿Qué quieres de mí?",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -169,7 +216,14 @@
           "width": 90,
           "height": 15,
           "description": "PLAY está herido. ECO lo protege mientras CUE se prepara para enfrentar a CROSS FADER. Desde arriba, SCRATCH observa.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "CUE, yo me quedo con PLAY.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []

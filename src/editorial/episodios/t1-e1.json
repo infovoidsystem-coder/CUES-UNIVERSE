@@ -175,6 +175,12 @@
               "speaker": "ECO",
               "text": "Te están siguiendo.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Quién me sigue?",
+              "status": "propuesto"
             }
           ]
         }
@@ -202,6 +208,12 @@
             {
               "kind": "narration",
               "text": "CUE sale con ECO.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "OMNIA. Vení conmigo.",
               "status": "propuesto"
             }
           ]
@@ -231,6 +243,12 @@
               "kind": "narration",
               "text": "Los dos huyen de los soldados de OMNIA.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Adónde vamos?",
+              "status": "propuesto"
             }
           ]
         }
@@ -258,6 +276,12 @@
             {
               "kind": "narration",
               "text": "CUE y ECO llegan al bosque.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "A mi refugio. Está en el bosque.",
               "status": "propuesto"
             }
           ]
@@ -314,6 +338,12 @@
             {
               "kind": "narration",
               "text": "ECO guía a CUE hasta el estudio.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Por qué me buscaste a mí?",
               "status": "propuesto"
             }
           ]

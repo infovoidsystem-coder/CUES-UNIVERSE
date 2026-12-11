@@ -147,6 +147,18 @@
               "speaker": "ECO",
               "text": "No es el mundo el que cambia. Es tu forma de percibirlo.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "OMNIA limita lo que puedes percibir. Las frecuencias pueden debilitar ese filtro.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Entonces, ¿lo que vemos no es toda la realidad?",
+              "status": "propuesto"
             }
           ]
         }
@@ -233,6 +245,18 @@
               "speaker": "CUE",
               "text": "Eso estoy haciendo.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "FADER",
+              "text": "Una cosa es operar una consola y otra muy distinta ser músico.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "La música no depende de un solo instrumento.",
+              "status": "propuesto"
             }
           ]
         }
@@ -291,6 +315,12 @@
               "speaker": "CUE",
               "text": "Siempre estás inventando algo.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "Y tú siempre estás buscando un sonido diferente.",
+              "status": "propuesto"
             }
           ]
         }
@@ -318,6 +348,12 @@
             {
               "kind": "narration",
               "text": "CUE se encuentra con PADS y SCRATCH.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¡Esta vez no vas a escapar!",
               "status": "propuesto"
             }
           ]
@@ -347,6 +383,12 @@
               "kind": "dialogue",
               "speaker": "SCRATCH",
               "text": "Prometiste que harías algo por mis padres. ¡Y desapareciste!",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "No todo ocurrió como tú crees.",
               "status": "propuesto"
             }
           ]

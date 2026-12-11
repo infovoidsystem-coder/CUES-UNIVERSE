@@ -19,7 +19,20 @@
           "width": 90,
           "height": 15,
           "description": "ECO protege a PLAY. CUE se enfrenta a CROSS FADER.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "PLAY, ¿me escuchas?",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Quédate cerca. Yo lo cubro.",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -132,7 +145,14 @@
           "width": 90,
           "height": 15,
           "description": "Ambas esferas se fusionan. El impacto quiebra la máscara de CROSS FADER.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¡Ahora, QUIÚ!",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []
@@ -149,7 +169,14 @@
           "width": 90,
           "height": 15,
           "description": "Debajo de la máscara está FADER. El combate termina con su muerte.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿FADER…?",
+              "status": "propuesto"
+            }
+          ]
         }
       ],
       "audio": []

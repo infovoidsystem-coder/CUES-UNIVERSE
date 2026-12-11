@@ -177,6 +177,12 @@
               "kind": "narration",
               "text": "Los elementos se manifiestan alrededor de CUE.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Qué es esto?",
+              "status": "propuesto"
             }
           ]
         }
@@ -264,6 +270,12 @@
               "speaker": "PLAY",
               "text": "Mucho gusto.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Igualmente.",
+              "status": "propuesto"
             }
           ]
         }
@@ -292,6 +304,12 @@
               "kind": "dialogue",
               "speaker": "ECO",
               "text": "Muéstrame lo que puedes hacer.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "De acuerdo.",
               "status": "propuesto"
             }
           ]

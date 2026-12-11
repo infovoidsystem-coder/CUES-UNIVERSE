@@ -90,6 +90,12 @@
               "speaker": "CUE",
               "text": "¡Detente! ¡Lo vas a matar!",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¡Él sabe lo que hizo!",
+              "status": "propuesto"
             }
           ]
         }
@@ -206,6 +212,12 @@
               "speaker": "ILSE",
               "text": "De CUE.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "FADER",
+              "text": "¿Qué pasa con ese mocoso?",
+              "status": "propuesto"
             }
           ]
         }
@@ -319,6 +331,18 @@
           "lines": [
             {
               "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Por qué Scratch te odia tanto?",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Fue mi primer discípulo.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
               "speaker": "ECO",
               "text": "Aquella noche intenté protegerlo… pero él nunca lo entendió.",
               "status": "propuesto"
@@ -379,6 +403,18 @@
               "speaker": "PADS",
               "text": "Vine a disculparme por lo que ocurrió con Scratch.",
               "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Él sabe que estás aquí?",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "No.",
+              "status": "propuesto"
             }
           ]
         }
@@ -406,6 +442,12 @@
             {
               "kind": "narration",
               "text": "Ilse regresa junto a FADER.",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Puedo ofrecerte una forma de cambiar las cosas.",
               "status": "propuesto"
             }
           ]
@@ -520,6 +562,12 @@
               "kind": "dialogue",
               "speaker": "CUE",
               "text": "¿También puedo reconstruir lo que destruí?",
+              "status": "propuesto"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Inténtalo.",
               "status": "propuesto"
             }
           ]
