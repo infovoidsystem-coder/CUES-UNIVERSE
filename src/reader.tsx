@@ -61,7 +61,7 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
     const target = pages[currentIndex.current]
     root.scrollTop = target.offsetTop
     const observePage = () => {
-      const marker = root.scrollTop + 1
+      const marker = root.scrollTop + Math.min(root.clientHeight * 0.35, 160)
       let active = 0
       for (const [i, el] of pages.entries()) if (el.offsetTop <= marker) active = i
       if (root.scrollTop > 0 && root.scrollHeight - root.clientHeight - root.scrollTop < 2) active = pages.length - 1
@@ -88,7 +88,7 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
     } catch { setNotice('La pantalla completa no está disponible en este dispositivo.') }
   }
   return <section className="reader" ref={reader} tabIndex={0} onKeyDown={event => {
-    if (event.target instanceof HTMLSelectElement || vertical) return
+    if (event.target instanceof HTMLSelectElement || vertical || event.repeat) return
     if (event.key === 'ArrowLeft') move(-1)
     if (event.key === 'ArrowRight') move(1)
   }}>
@@ -111,10 +111,12 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
     </header>
     <div className={'stream ' + (vertical ? 'vertical' : zoom === 1 ? 'horizontal fit-page' : 'horizontal')} ref={stream}
       onTouchStart={event => { touch.current = event.touches.length === 1 ? {x:event.touches[0].clientX,y:event.touches[0].clientY} : null }}
+      onTouchCancel={() => { touch.current = null }}
+      onTouchMove={event => { if (event.touches.length !== 1) touch.current = null }}
       onTouchEnd={event => {
         const start = touch.current
         touch.current = null
-        if (vertical || zoom > 1 || !start) return
+        if (vertical || zoom > 1 || !start || event.touches.length || window.visualViewport && window.visualViewport.scale > 1) return
         const dx = event.changedTouches[0].clientX - start.x
         const dy = event.changedTouches[0].clientY - start.y
         if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1)

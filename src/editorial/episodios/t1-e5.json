@@ -2,15 +2,24 @@
   "id": "t1-e5",
   "season": 1,
   "number": 5,
-  "title": "Frecuencias cruzadas",
-  "synopsis": "PADS sigue a Ilse hasta OMNIA. Mientras SCRATCH busca a su compañera, CROSS FADER recibe una orden sobre PLAY.",
+  "title": "El origen de la oscuridad",
+  "synopsis": "PADS sigue a Ilse hasta el laboratorio de OMNIA. Mientras SCRATCH la busca, PLAY cae en una trampa.",
   "status": "vista-previa",
-  "cover": null,
+  "cover": {
+    "webp": "media/fotogramas/e5-1050-original.webp",
+    "width": 1920,
+    "height": 1080
+  },
   "pages": [
     {
       "id": "secuencia-1",
-      "alt": "PADS ve salir a Ilse con CROSS FADER y dos guardias. Se esconde detrás del concreto.",
-      "image": null,
+      "sourceSeconds": 105,
+      "image": {
+        "webp": "media/fotogramas/e5-1050-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS se oculta al ver al grupo.",
       "panels": [
         {
           "id": "05-01",
@@ -18,13 +27,68 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS ve salir a Ilse con CROSS FADER y dos guardias. Se esconde detrás del concreto.",
+          "description": "PADS se oculta al ver al grupo.",
           "lines": [
             {
-              "speaker": "PADS",
               "kind": "dialogue",
-              "text": "Será mejor que los siga. Algo no está bien.",
-              "status": "propuesto"
+              "speaker": "PADS",
+              "text": "¿Quién es ese sujeto? ¿Qué estará tramando Ilse?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1110",
+      "sourceSeconds": 111,
+      "image": {
+        "webp": "media/fotogramas/e5-1110-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS sigue a Ilse y sus acompañantes.",
+      "panels": [
+        {
+          "id": "05-02",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS sigue a Ilse y sus acompañantes.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Será mejor que los siga. Algo no está bien."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1210",
+      "sourceSeconds": 121,
+      "image": {
+        "webp": "media/fotogramas/e5-1210-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Cae la noche en Austral.",
+      "panels": [
+        {
+          "id": "05-03",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Cae la noche en Austral.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Ya está oscureciendo. Será mejor que me apresure."
             }
           ]
         }
@@ -33,22 +97,98 @@
     },
     {
       "id": "secuencia-2",
-      "alt": "Cae la noche. PADS sigue al grupo hasta la torre.",
-      "image": null,
+      "sourceSeconds": 128,
+      "image": {
+        "webp": "media/fotogramas/e5-1280-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Un hilo de luz aparece sobre PADS.",
       "panels": [
         {
-          "id": "05-02",
+          "id": "05-04",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Cae la noche. PADS sigue al grupo hasta la torre.",
+          "description": "Un hilo de luz aparece sobre PADS.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Uy… ya está oscureciendo. Pronto toda la ciudad estará bajo su control. Será mejor que me apresure.",
-              "status": "propuesto"
+              "text": "Pronto toda la ciudad estará bajo su control. Conmigo ya no funciona."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1440",
+      "sourceSeconds": 144,
+      "image": {
+        "webp": "media/fotogramas/e5-1440-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS corre hacia la plaza.",
+      "panels": [
+        {
+          "id": "05-05",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS corre hacia la plaza.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1540",
+      "sourceSeconds": 154,
+      "image": {
+        "webp": "media/fotogramas/e5-1540-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "El grupo entra en OMNIA.",
+      "panels": [
+        {
+          "id": "05-06",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "El grupo entra en OMNIA.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1610",
+      "sourceSeconds": 161,
+      "image": {
+        "webp": "media/fotogramas/e5-1610-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS busca un acceso lateral.",
+      "panels": [
+        {
+          "id": "05-07",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS busca un acceso lateral.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Tiene que haber otra forma de entrar."
             }
           ]
         }
@@ -57,69 +197,92 @@
     },
     {
       "id": "secuencia-3",
-      "alt": "En la entrada de mantenimiento, PADS conecta su controlador de dieciséis pads. La cerradura responde al ritmo.",
-      "image": null,
+      "sourceSeconds": 171,
+      "image": {
+        "webp": "media/fotogramas/e5-1710-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS conecta el controlador a la puerta.",
       "panels": [
         {
-          "id": "05-03",
+          "id": "05-08",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "En la entrada de mantenimiento, PADS conecta su controlador de dieciséis pads. La cerradura responde al ritmo.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "speaker": "PADS",
-              "text": "Tiene que haber otra forma de entrar.",
-              "status": "propuesto"
-            }
-          ]
-        }
-      ],
-      "audio": []
-    },
-    {
-      "id": "secuencia-4",
-      "alt": "Las luces se encienden a lo largo del pasillo. PADS dobla a la derecha y espera a que pase el grupo.",
-      "image": null,
-      "panels": [
-        {
-          "id": "05-04",
-          "x": 5,
-          "y": 5,
-          "width": 90,
-          "height": 15,
-          "description": "Las luces se encienden a lo largo del pasillo. PADS dobla a la derecha y espera a que pase el grupo.",
+          "description": "PADS conecta el controlador a la puerta.",
           "lines": []
         }
       ],
       "audio": []
     },
     {
-      "id": "secuencia-5",
-      "alt": "Oculta detrás de una columna del laboratorio, PADS escucha la orden de capturar a PLAY.",
-      "image": null,
+      "id": "secuencia-4",
+      "sourceSeconds": 194,
+      "image": {
+        "webp": "media/fotogramas/e5-1940-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS sigue al grupo por el pasillo.",
       "panels": [
         {
-          "id": "05-05",
+          "id": "05-09",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Oculta detrás de una columna del laboratorio, PADS escucha la orden de capturar a PLAY.",
+          "description": "PADS sigue al grupo por el pasillo.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2020",
+      "sourceSeconds": 202,
+      "image": {
+        "webp": "media/fotogramas/e5-2020-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS observa el laboratorio a escondidas.",
+      "panels": [
+        {
+          "id": "05-10",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS observa el laboratorio a escondidas.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2120",
+      "sourceSeconds": 212,
+      "image": {
+        "webp": "media/fotogramas/e5-2120-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse da instrucciones al prototipo.",
+      "panels": [
+        {
+          "id": "05-11",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse da instrucciones al prototipo.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Tráeme a PLAY.",
-              "status": "propuesto"
-            },
-            {
-              "speaker": "ILSE",
-              "kind": "dialogue",
-              "text": "Lo quiero con vida.",
-              "status": "propuesto"
+              "text": "Tengo una nueva misión para ti, CROSS FADER. Necesito que captures a PLAY. Lo quiero con vida."
             }
           ]
         }
@@ -127,29 +290,360 @@
       "audio": []
     },
     {
-      "id": "secuencia-6",
-      "alt": "PADS es descubierta. Por orden de Ilse y OMNIA, es capturada y transformada.",
-      "image": null,
+      "id": "secuencia-5",
+      "sourceSeconds": 220,
+      "image": {
+        "webp": "media/fotogramas/e5-2200-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER pregunta por el encargo.",
       "panels": [
         {
-          "id": "05-06",
+          "id": "05-13",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS es descubierta. Por orden de Ilse y OMNIA, es capturada y transformada.",
+          "description": "CROSS FADER pregunta por el encargo.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "PADS",
-              "text": "¿Qué le están haciendo a esta ciudad?",
-              "status": "propuesto"
+              "speaker": "CROSS FADER",
+              "text": "¿Para qué lo necesitas?"
             },
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Vas a ayudarnos.",
-              "status": "propuesto"
+              "text": "Será nuestra carnada. CUE vendrá por él y entonces lo estaremos esperando."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2390",
+      "sourceSeconds": 239,
+      "image": {
+        "webp": "media/fotogramas/e5-2390-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS revisa los archivos del laboratorio.",
+      "panels": [
+        {
+          "id": "05-15",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS revisa los archivos del laboratorio.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2460",
+      "sourceSeconds": 246,
+      "image": {
+        "webp": "media/fotogramas/e5-2460-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS transfiere la información.",
+      "panels": [
+        {
+          "id": "05-16",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS transfiere la información.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Tengo que avisarle esto a CUE."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2510",
+      "sourceSeconds": 251,
+      "image": {
+        "webp": "media/fotogramas/e5-2510-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS encuentra un expediente.",
+      "panels": [
+        {
+          "id": "05-17",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS encuentra un expediente.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Los padres de SCRATCH… Así que estaban involucrados en todo esto."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2570",
+      "sourceSeconds": 257,
+      "image": {
+        "webp": "media/fotogramas/e5-2570-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS lee los datos sobre Austral.",
+      "panels": [
+        {
+          "id": "05-18",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS lee los datos sobre Austral.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "¿Entonces toda la ciudad es parte de un experimento?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2640",
+      "sourceSeconds": 264,
+      "image": {
+        "webp": "media/fotogramas/e5-2640-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS guarda el dispositivo.",
+      "panels": [
+        {
+          "id": "05-19",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS guarda el dispositivo.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "secuencia-6",
+      "sourceSeconds": 274,
+      "image": {
+        "webp": "media/fotogramas/e5-2740-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER sorprende a PADS.",
+      "panels": [
+        {
+          "id": "05-20",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER sorprende a PADS.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2840",
+      "sourceSeconds": 284,
+      "image": {
+        "webp": "media/fotogramas/e5-2840-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH pregunta en el bar.",
+      "panels": [
+        {
+          "id": "05-21",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH pregunta en el bar.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¿Has visto a PADS?"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "Barman",
+              "text": "Sí, pasó hace unas horas. Dijo que tenía algo importante que hacer."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2900",
+      "sourceSeconds": 290,
+      "image": {
+        "webp": "media/fotogramas/e5-2900-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH intenta localizarla.",
+      "panels": [
+        {
+          "id": "05-22",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH intenta localizarla.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¿Te dijo adónde iba?"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "Barman",
+              "text": "No, no me dijo."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3010",
+      "sourceSeconds": 301,
+      "image": {
+        "webp": "media/fotogramas/e5-3010-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER entrega a PADS.",
+      "panels": [
+        {
+          "id": "05-23",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER entrega a PADS.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CROSS FADER",
+              "text": "La encontré descargando información del laboratorio."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3050",
+      "sourceSeconds": 305,
+      "image": {
+        "webp": "media/fotogramas/e5-3050-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse evalúa la captura.",
+      "panels": [
+        {
+          "id": "05-24",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse evalúa la captura.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Vaya, nuestros planes acaban de mejorar."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3160",
+      "sourceSeconds": 316,
+      "image": {
+        "webp": "media/fotogramas/e5-3160-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse vuelve a dirigirse a CROSS FADER.",
+      "panels": [
+        {
+          "id": "05-25",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse vuelve a dirigirse a CROSS FADER.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Buen trabajo, CROSS FADER. Continúa con el plan."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3260",
+      "sourceSeconds": 326,
+      "image": {
+        "webp": "media/fotogramas/e5-3260-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "OMNIA inicia el procedimiento.",
+      "panels": [
+        {
+          "id": "05-26",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "OMNIA inicia el procedimiento.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "OMNIA",
+              "text": "Iniciando reprogramación neural. Ajustando parámetros."
             }
           ]
         }
@@ -158,46 +652,76 @@
     },
     {
       "id": "secuencia-7",
-      "alt": "SCRATCH busca a PADS. Desde los techos sigue a CUE y ECO, convencido de que saben dónde está.",
-      "image": null,
+      "sourceSeconds": 345,
+      "image": {
+        "webp": "media/fotogramas/e5-3450-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH observa a CUE y ECO desde arriba.",
       "panels": [
         {
-          "id": "05-07",
+          "id": "05-27",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "SCRATCH busca a PADS. Desde los techos sigue a CUE y ECO, convencido de que saben dónde está.",
+          "description": "SCRATCH observa a CUE y ECO desde arriba.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¿Dónde está PADS? ECO tiene que saber algo.",
-              "status": "propuesto"
+              "text": "Ellos deben saber dónde está PADS."
             }
           ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3520",
+      "sourceSeconds": 352,
+      "image": {
+        "webp": "media/fotogramas/e5-3520-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY compra repuestos.",
+      "panels": [
+        {
+          "id": "05-28",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY compra repuestos.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
       "id": "secuencia-8",
-      "alt": "CROSS FADER captura a PLAY para usarlo como carnada.",
-      "image": null,
+      "sourceSeconds": 359,
+      "image": {
+        "webp": "media/fotogramas/e5-3590-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER intercepta a PLAY.",
       "panels": [
         {
-          "id": "05-08",
+          "id": "05-29",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER captura a PLAY para usarlo como carnada.",
+          "description": "CROSS FADER intercepta a PLAY.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "PLAY",
-              "text": "¿Qué quieres de mí?",
-              "status": "propuesto"
+              "speaker": "CROSS FADER",
+              "text": "Tú vendrás conmigo."
             }
           ]
         }
@@ -205,23 +729,127 @@
       "audio": []
     },
     {
-      "id": "secuencia-9",
-      "alt": "PLAY está herido. ECO lo protege mientras CUE se prepara para enfrentar a CROSS FADER. Desde arriba, SCRATCH observa.",
-      "image": null,
+      "id": "toma-3650",
+      "sourceSeconds": 365,
+      "image": {
+        "webp": "media/fotogramas/e5-3650-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER se lleva a PLAY inconsciente.",
       "panels": [
         {
-          "id": "05-09",
+          "id": "05-30",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY está herido. ECO lo protege mientras CUE se prepara para enfrentar a CROSS FADER. Desde arriba, SCRATCH observa.",
+          "description": "CROSS FADER se lleva a PLAY inconsciente.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "secuencia-9",
+      "sourceSeconds": 379,
+      "image": {
+        "webp": "media/fotogramas/e5-3790-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY cae frente a CUE y ECO.",
+      "panels": [
+        {
+          "id": "05-31",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY cae frente a CUE y ECO.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3940",
+      "sourceSeconds": 394,
+      "image": {
+        "webp": "media/fotogramas/e5-3940-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE enfrenta a CROSS FADER.",
+      "panels": [
+        {
+          "id": "05-32",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE enfrenta a CROSS FADER.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Quién eres? ¿Qué quieres?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4000",
+      "sourceSeconds": 400,
+      "image": {
+        "webp": "media/fotogramas/e5-4000-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO frena a CUE.",
+      "panels": [
+        {
+          "id": "05-33",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO frena a CUE.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "CUE, yo me quedo con PLAY.",
-              "status": "propuesto"
+              "text": "¡Espera! Esto es obra de Ilse. Quédate detrás de mí."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4060",
+      "sourceSeconds": 406,
+      "image": {
+        "webp": "media/fotogramas/e5-4060-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER libera una onda.",
+      "panels": [
+        {
+          "id": "05-34",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER libera una onda.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CROSS FADER",
+              "text": "Eso no importa. Vamos a divertirnos."
             }
           ]
         }
@@ -230,16 +858,21 @@
     },
     {
       "id": "secuencia-10",
-      "alt": "CROSS FADER alcanza su máxima frecuencia.",
-      "image": null,
+      "sourceSeconds": 420,
+      "image": {
+        "webp": "media/fotogramas/e5-4200-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER eleva su frecuencia.",
       "panels": [
         {
-          "id": "05-10",
+          "id": "05-35",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER alcanza su máxima frecuencia.",
+          "description": "CROSS FADER eleva su frecuencia.",
           "lines": []
         }
       ],

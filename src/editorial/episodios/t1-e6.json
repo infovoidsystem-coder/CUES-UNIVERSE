@@ -2,15 +2,24 @@
   "id": "t1-e6",
   "season": 1,
   "number": 6,
-  "title": "Final de temporada",
-  "synopsis": "CUE y ECO enfrentan a CROSS FADER mientras PLAY está herido. Título y montaje pendientes de aprobación.",
+  "title": "El origen de la tormenta",
+  "synopsis": "La persecución lleva a CUE de vuelta a ECO. Afuera, Ilse tiene una misión para PADS.",
   "status": "vista-previa",
-  "cover": null,
+  "cover": {
+    "webp": "media/fotogramas/e6-1020-original.webp",
+    "width": 1920,
+    "height": 1080
+  },
   "pages": [
     {
-      "id": "secuencia-1",
-      "alt": "ECO protege a PLAY. CUE se enfrenta a CROSS FADER.",
-      "image": null,
+      "id": "toma-1020",
+      "sourceSeconds": 102,
+      "image": {
+        "webp": "media/fotogramas/e6-1020-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE huye de los soldados de OMNIA.",
       "panels": [
         {
           "id": "06-01",
@@ -18,19 +27,551 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO protege a PLAY. CUE se enfrenta a CROSS FADER.",
+          "description": "CUE huye de los soldados de OMNIA.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1190",
+      "sourceSeconds": 119,
+      "image": {
+        "webp": "media/fotogramas/e6-1190-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE atraviesa las azoteas.",
+      "panels": [
+        {
+          "id": "06-02",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE atraviesa las azoteas.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1360",
+      "sourceSeconds": 136,
+      "image": {
+        "webp": "media/fotogramas/e6-1360-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE escapa de los drones.",
+      "panels": [
+        {
+          "id": "06-03",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE escapa de los drones.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1490",
+      "sourceSeconds": 149,
+      "image": {
+        "webp": "media/fotogramas/e6-1490-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE cae entre los equipos.",
+      "panels": [
+        {
+          "id": "06-04",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE cae entre los equipos.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1550",
+      "sourceSeconds": 155,
+      "image": {
+        "webp": "media/fotogramas/e6-1550-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO ayuda a CUE a levantarse.",
+      "panels": [
+        {
+          "id": "06-05",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO ayuda a CUE a levantarse.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¿Jugando a las escondidas?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1650",
+      "sourceSeconds": 165,
+      "image": {
+        "webp": "media/fotogramas/e6-1650-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO pregunta por los auriculares.",
+      "panels": [
+        {
+          "id": "06-06",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO pregunta por los auriculares.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¿Dónde están tus auriculares?"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¡Mi mochila!"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1700",
+      "sourceSeconds": 170,
+      "image": {
+        "webp": "media/fotogramas/e6-1700-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO recupera la mochila.",
+      "panels": [
+        {
+          "id": "06-07",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO recupera la mochila.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¿Buscabas esto?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1750",
+      "sourceSeconds": 175,
+      "image": {
+        "webp": "media/fotogramas/e6-1750-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE agradece la ayuda.",
+      "panels": [
+        {
+          "id": "06-08",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE agradece la ayuda.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "PLAY, ¿me escuchas?",
-              "status": "propuesto"
-            },
+              "text": "Gracias, ECO. No sé qué haría sin ti."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1800",
+      "sourceSeconds": 180,
+      "image": {
+        "webp": "media/fotogramas/e6-1800-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO le contesta.",
+      "panels": [
+        {
+          "id": "06-09",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO le contesta.",
+          "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Quédate cerca. Yo lo cubro.",
-              "status": "propuesto"
+              "text": "Para empezar, dejar de llamar tanto la atención."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1900",
+      "sourceSeconds": 190,
+      "image": {
+        "webp": "media/fotogramas/e6-1900-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Los dos atraviesan el corredor.",
+      "panels": [
+        {
+          "id": "06-10",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Los dos atraviesan el corredor.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Por qué me persiguen con tanta insistencia esta vez?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1960",
+      "sourceSeconds": 196,
+      "image": {
+        "webp": "media/fotogramas/e6-1960-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO explica qué delata a CUE.",
+      "panels": [
+        {
+          "id": "06-11",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO explica qué delata a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Tus ojos, CUE. No es seguro que andes por Austral con esa apariencia."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2050",
+      "sourceSeconds": 205,
+      "image": {
+        "webp": "media/fotogramas/e6-2050-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO guía a CUE.",
+      "panels": [
+        {
+          "id": "06-12",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO guía a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Simula que sigues conectado a OMNIA. Así podrás pasar desapercibido."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2210",
+      "sourceSeconds": 221,
+      "image": {
+        "webp": "media/fotogramas/e6-2210-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse le da una orden a PADS.",
+      "panels": [
+        {
+          "id": "06-13",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse le da una orden a PADS.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Quiero que me traigas a CUE. CROSS FADER se encargará de distraerlo."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2270",
+      "sourceSeconds": 227,
+      "image": {
+        "webp": "media/fotogramas/e6-2270-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS activa sus auriculares.",
+      "panels": [
+        {
+          "id": "06-14",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS activa sus auriculares.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2380",
+      "sourceSeconds": 238,
+      "image": {
+        "webp": "media/fotogramas/e6-2380-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS aterriza.",
+      "panels": [
+        {
+          "id": "06-15",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS aterriza.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "secuencia-1",
+      "sourceSeconds": 252,
+      "image": {
+        "webp": "media/fotogramas/e6-2520-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE y CROSS FADER se enfrentan.",
+      "panels": [
+        {
+          "id": "06-16",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE y CROSS FADER se enfrentan.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2660",
+      "sourceSeconds": 266,
+      "image": {
+        "webp": "media/fotogramas/e6-2660-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE combate a CROSS FADER.",
+      "panels": [
+        {
+          "id": "06-17",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE combate a CROSS FADER.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2800",
+      "sourceSeconds": 280,
+      "image": {
+        "webp": "media/fotogramas/e6-2800-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO se prepara para intervenir.",
+      "panels": [
+        {
+          "id": "06-18",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO se prepara para intervenir.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2960",
+      "sourceSeconds": 296,
+      "image": {
+        "webp": "media/fotogramas/e6-2960-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY se incorpora.",
+      "panels": [
+        {
+          "id": "06-19",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY se incorpora.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "¿Por qué CUE obtuvo esa fuerza? ¿De dónde la sacó?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3070",
+      "sourceSeconds": 307,
+      "image": {
+        "webp": "media/fotogramas/e6-3070-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "OMNIA registra una nueva señal.",
+      "panels": [
+        {
+          "id": "06-20",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "OMNIA registra una nueva señal.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "OMNIA",
+              "text": "Energía oscura detectada. Origen emocional, envidia."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3110",
+      "sourceSeconds": 311,
+      "image": {
+        "webp": "media/fotogramas/e6-3110-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse recibe el aviso.",
+      "panels": [
+        {
+          "id": "06-21",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse recibe el aviso.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Interesante. Localiza su origen."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3170",
+      "sourceSeconds": 317,
+      "image": {
+        "webp": "media/fotogramas/e6-3170-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO enfrenta al prototipo.",
+      "panels": [
+        {
+          "id": "06-22",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO enfrenta al prototipo.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Ahora prueba con esto."
             }
           ]
         }
@@ -39,22 +580,527 @@
     },
     {
       "id": "secuencia-2",
-      "alt": "CROSS FADER interfiere con la frecuencia de CUE.",
-      "image": null,
+      "sourceSeconds": 328,
+      "image": {
+        "webp": "media/fotogramas/e6-3280-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER resiste el ataque.",
       "panels": [
         {
-          "id": "06-02",
+          "id": "06-23",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER interfiere con la frecuencia de CUE.",
+          "description": "CROSS FADER resiste el ataque.",
           "lines": [
             {
-              "speaker": "CROSS FADER",
               "kind": "dialogue",
-              "text": "Tú crees que controlas la música, mocoso. Pero soy yo quien decide qué se escucha… y qué se silencia.",
-              "status": "propuesto"
+              "speaker": "CROSS FADER",
+              "text": "Tienen que hacer más que eso para vencerme."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3350",
+      "sourceSeconds": 335,
+      "image": {
+        "webp": "media/fotogramas/e6-3350-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH observa desde lo alto.",
+      "panels": [
+        {
+          "id": "06-24",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH observa desde lo alto.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "Los iría a ayudar, pero no es mi batalla."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3450",
+      "sourceSeconds": 345,
+      "image": {
+        "webp": "media/fotogramas/e6-3450-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS ofrece su mano a CUE.",
+      "panels": [
+        {
+          "id": "06-25",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS ofrece su mano a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Vamos, CUE. Déjame ayudarte."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3490",
+      "sourceSeconds": 349,
+      "image": {
+        "webp": "media/fotogramas/e6-3490-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE reconoce a PADS.",
+      "panels": [
+        {
+          "id": "06-26",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE reconoce a PADS.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Qué haces aquí?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3550",
+      "sourceSeconds": 355,
+      "image": {
+        "webp": "media/fotogramas/e6-3550-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS inmoviliza a CUE.",
+      "panels": [
+        {
+          "id": "06-27",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS inmoviliza a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Pero ¿qué haces? ¡Suéltame!"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Debo llevarte con Ilse."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3600",
+      "sourceSeconds": 360,
+      "image": {
+        "webp": "media/fotogramas/e6-3600-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE pide ayuda a PLAY.",
+      "panels": [
+        {
+          "id": "06-28",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE pide ayuda a PLAY.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¡PLAY, ayúdame!"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3640",
+      "sourceSeconds": 364,
+      "image": {
+        "webp": "media/fotogramas/e6-3640-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY abandona la pelea.",
+      "panels": [
+        {
+          "id": "06-29",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY abandona la pelea.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "Yo me voy de aquí."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3700",
+      "sourceSeconds": 370,
+      "image": {
+        "webp": "media/fotogramas/e6-3700-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH se interpone.",
+      "panels": [
+        {
+          "id": "06-30",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH se interpone.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¿Dónde estabas?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3770",
+      "sourceSeconds": 377,
+      "image": {
+        "webp": "media/fotogramas/e6-3770-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS le contesta.",
+      "panels": [
+        {
+          "id": "06-31",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS le contesta.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Haciéndome invencible."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3860",
+      "sourceSeconds": 386,
+      "image": {
+        "webp": "media/fotogramas/e6-3860-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE vuelve al combate.",
+      "panels": [
+        {
+          "id": "06-32",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE vuelve al combate.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Voy a ayudar a ECO."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3960",
+      "sourceSeconds": 396,
+      "image": {
+        "webp": "media/fotogramas/e6-3960-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH intenta hablar con PADS.",
+      "panels": [
+        {
+          "id": "06-33",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH intenta hablar con PADS.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "Baja, hablemos. Tú no eres la misma de siempre."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4010",
+      "sourceSeconds": 401,
+      "image": {
+        "webp": "media/fotogramas/e6-4010-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS ataca.",
+      "panels": [
+        {
+          "id": "06-34",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS ataca.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Me aburre hablar."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4110",
+      "sourceSeconds": 411,
+      "image": {
+        "webp": "media/fotogramas/e6-4110-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH se protege.",
+      "panels": [
+        {
+          "id": "06-35",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH se protege.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "No quiero pelear contigo, PADS."
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Entonces será más fácil."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4200",
+      "sourceSeconds": 420,
+      "image": {
+        "webp": "media/fotogramas/e6-4200-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS derriba a SCRATCH.",
+      "panels": [
+        {
+          "id": "06-36",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS derriba a SCRATCH.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4260",
+      "sourceSeconds": 426,
+      "image": {
+        "webp": "media/fotogramas/e6-4260-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO y CUE concentran la tierra.",
+      "panels": [
+        {
+          "id": "06-37",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO y CUE concentran la tierra.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Recuerda el entrenamiento. Concéntrate."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4310",
+      "sourceSeconds": 431,
+      "image": {
+        "webp": "media/fotogramas/e6-4310-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE responde a ECO.",
+      "panels": [
+        {
+          "id": "06-38",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE responde a ECO.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Necesito tu ayuda. Utiliza el elemento tierra."
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Lo intentaré."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4480",
+      "sourceSeconds": 448,
+      "image": {
+        "webp": "media/fotogramas/e6-4480-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE y ECO unen sus ataques.",
+      "panels": [
+        {
+          "id": "06-39",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE y ECO unen sus ataques.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4580",
+      "sourceSeconds": 458,
+      "image": {
+        "webp": "media/fotogramas/e6-4580-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH rescata a PADS.",
+      "panels": [
+        {
+          "id": "06-40",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH rescata a PADS.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4720",
+      "sourceSeconds": 472,
+      "image": {
+        "webp": "media/fotogramas/e6-4720-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER responde tras el impacto.",
+      "panels": [
+        {
+          "id": "06-41",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER responde tras el impacto.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CROSS FADER",
+              "text": "¡No entiendes nada sobre el poder!"
             }
           ]
         }
@@ -63,22 +1109,26 @@
     },
     {
       "id": "secuencia-3",
-      "alt": "CUE reconoce la manera en que le hablaba FADER.",
-      "image": null,
+      "sourceSeconds": 478,
+      "image": {
+        "webp": "media/fotogramas/e6-4780-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE reconoce la voz.",
       "panels": [
         {
-          "id": "06-03",
+          "id": "06-42",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE reconoce la manera en que le hablaba FADER.",
+          "description": "CUE reconoce la voz.",
           "lines": [
             {
-              "speaker": "CUE",
               "kind": "dialogue",
-              "text": "¿Mocoso…?",
-              "status": "propuesto"
+              "speaker": "CUE",
+              "text": "¿Esa voz? ¡Sigue vivo! ¡Vamos por él!"
             }
           ]
         }
@@ -87,22 +1137,26 @@
     },
     {
       "id": "secuencia-4",
-      "alt": "ECO se pone al lado de CUE.",
-      "image": null,
+      "sourceSeconds": 483,
+      "image": {
+        "webp": "media/fotogramas/e6-4830-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO detiene a CUE.",
       "panels": [
         {
-          "id": "06-04",
+          "id": "06-43",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO se pone al lado de CUE.",
+          "description": "ECO detiene a CUE.",
           "lines": [
             {
-              "speaker": "ECO",
               "kind": "dialogue",
-              "text": "Es hora de que terminemos con esto, QUIÚ.",
-              "status": "propuesto"
+              "speaker": "ECO",
+              "text": "No, CUE. Ya es suficiente por hoy."
             }
           ]
         }
@@ -111,22 +1165,64 @@
     },
     {
       "id": "secuencia-5",
-      "alt": "ECO concentra tierra en una esfera ámbar. CUE forma otra turquesa.",
-      "image": null,
+      "sourceSeconds": 488,
+      "image": {
+        "webp": "media/fotogramas/e6-4880-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Los dos buscan a PLAY.",
       "panels": [
         {
-          "id": "06-05",
+          "id": "06-44",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO concentra tierra en una esfera ámbar. CUE forma otra turquesa.",
+          "description": "Los dos buscan a PLAY.",
           "lines": [
             {
-              "speaker": "CUE",
               "kind": "dialogue",
-              "text": "Sí… Con las últimas fuerzas que nos quedan.",
-              "status": "propuesto"
+              "speaker": "ECO",
+              "text": "¿Dónde está PLAY?"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "No lo sé. Se fue asustado."
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "CUE, no te lo dije, pero tengo un mal presentimiento sobre él."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-4960",
+      "sourceSeconds": 496,
+      "image": {
+        "webp": "media/fotogramas/e6-4960-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE defiende a PLAY.",
+      "panels": [
+        {
+          "id": "06-46",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE defiende a PLAY.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "ECO, PLAY es mi mejor amigo. Tranquilo, voy a hablar con él."
             }
           ]
         }
@@ -135,22 +1231,115 @@
     },
     {
       "id": "secuencia-6",
-      "alt": "Ambas esferas se fusionan. El impacto quiebra la máscara de CROSS FADER.",
-      "image": null,
+      "sourceSeconds": 502,
+      "image": {
+        "webp": "media/fotogramas/e6-5020-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE pregunta por SCRATCH.",
       "panels": [
         {
-          "id": "06-06",
+          "id": "06-47",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Ambas esferas se fusionan. El impacto quiebra la máscara de CROSS FADER.",
+          "description": "CUE pregunta por SCRATCH.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Vi a SCRATCH en segunda fase sin tener los auriculares puestos. ¿Cómo es posible?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-5070",
+      "sourceSeconds": 507,
+      "image": {
+        "webp": "media/fotogramas/e6-5070-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO explica las frecuencias.",
+      "panels": [
+        {
+          "id": "06-48",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO explica las frecuencias.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¡Ahora, QUIÚ!",
-              "status": "propuesto"
+              "text": "Los auriculares son un medio para canalizar las frecuencias, CUE. Pero no son la única forma de entrar en otra fase."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-5170",
+      "sourceSeconds": 517,
+      "image": {
+        "webp": "media/fotogramas/e6-5170-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse intercepta a PLAY.",
+      "panels": [
+        {
+          "id": "06-49",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse intercepta a PLAY.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "¿Por qué huyes, PLAY?"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "¿Tú? ¿Qué haces aquí?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-5240",
+      "sourceSeconds": 524,
+      "image": {
+        "webp": "media/fotogramas/e6-5240-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse se acerca a PLAY.",
+      "panels": [
+        {
+          "id": "06-50",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse se acerca a PLAY.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "He visto lo que ha ocurrido. Debe ser frustrante sentirse tan inferior."
             }
           ]
         }
@@ -159,22 +1348,26 @@
     },
     {
       "id": "secuencia-7",
-      "alt": "Debajo de la máscara está FADER. El combate termina con su muerte.",
-      "image": null,
+      "sourceSeconds": 531,
+      "image": {
+        "webp": "media/fotogramas/e6-5310-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse hace una oferta.",
       "panels": [
         {
-          "id": "06-07",
+          "id": "06-51",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Debajo de la máscara está FADER. El combate termina con su muerte.",
+          "description": "Ilse hace una oferta.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "¿FADER…?",
-              "status": "propuesto"
+              "speaker": "ILSE",
+              "text": "¿Y si te dijera que puedes ser mucho más poderoso que él?"
             }
           ]
         }

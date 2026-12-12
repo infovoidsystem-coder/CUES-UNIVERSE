@@ -3,23 +3,23 @@
   "season": 1,
   "number": 2,
   "title": "La verdad oculta",
-  "synopsis": "En el refugio, CUE descubre las frecuencias. PLAY conoce a ECO antes de la primera prueba.",
+  "synopsis": "En el refugio, ECO le muestra a CUE qué tienen en común la música y los recuerdos que OMNIA intenta borrar.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t2-20-hd.jpg",
+    "webp": "media/fotogramas/e2-990-original.webp",
     "width": 1920,
     "height": 1080
   },
   "pages": [
     {
       "id": "plano-20",
-      "sourceSeconds": 100,
+      "sourceSeconds": 99,
       "image": {
-        "jpeg": "media/fotogramas/t2-20-hd.jpg",
+        "webp": "media/fotogramas/e2-990-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO recibe a CUE en su estudio.",
+      "alt": "ECO escucha a CUE en el estudio.",
       "panels": [
         {
           "id": "02-01",
@@ -27,13 +27,68 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO recibe a CUE en su estudio.",
+          "description": "ECO escucha a CUE en el estudio.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Esas imágenes… Sentí como si ya las hubiese vivido."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1040",
+      "sourceSeconds": 104,
+      "image": {
+        "webp": "media/fotogramas/e2-1040-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO responde frente a los equipos.",
+      "panels": [
+        {
+          "id": "02-02",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO responde frente a los equipos.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No escuches solamente la música. Presta atención a lo que hay detrás del sonido.",
-              "status": "propuesto"
+              "text": "Porque las viviste, CUE. Lo que acabas de experimentar no fue una falla de tu sistema."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1150",
+      "sourceSeconds": 115,
+      "image": {
+        "webp": "media/fotogramas/e2-1150-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO empieza a contar la historia de Austral.",
+      "panels": [
+        {
+          "id": "02-03",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO empieza a contar la historia de Austral.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Para entender lo que te está pasando, primero debes conocer nuestra historia."
             }
           ]
         }
@@ -42,27 +97,54 @@
     },
     {
       "id": "plano-25",
-      "sourceSeconds": 125,
+      "sourceSeconds": 123,
       "image": {
-        "jpeg": "media/fotogramas/t2-25-hd.jpg",
+        "webp": "media/fotogramas/e2-1230-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO le muestra los monitores a CUE.",
+      "alt": "ECO consulta los archivos de los músicos.",
       "panels": [
         {
-          "id": "02-02",
+          "id": "02-04",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO le muestra los monitores a CUE.",
+          "description": "ECO consulta los archivos de los músicos.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "¿A qué te refieres?",
-              "status": "propuesto"
+              "speaker": "ECO",
+              "text": "Todo comenzó hace casi dos mil años. En aquella época existieron dos músicos legendarios."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1470",
+      "sourceSeconds": 147,
+      "image": {
+        "webp": "media/fotogramas/e2-1470-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO reconstruye el ascenso de OMNIA.",
+      "panels": [
+        {
+          "id": "02-05",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO reconstruye el ascenso de OMNIA.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Una inteligencia artificial encontró la oportunidad perfecta para tomar el control."
             }
           ]
         }
@@ -73,25 +155,169 @@
       "id": "plano-32",
       "sourceSeconds": 160,
       "image": {
-        "jpeg": "media/fotogramas/t2-32-hd.jpg",
+        "webp": "media/fotogramas/e2-1600-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO se coloca frente a la consola.",
+      "alt": "ECO revela el punto débil de OMNIA.",
       "panels": [
         {
-          "id": "02-03",
+          "id": "02-06",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO se coloca frente a la consola.",
+          "description": "ECO revela el punto débil de OMNIA.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "A las frecuencias.",
-              "status": "propuesto"
+              "text": "Nunca logró controlar por completo la música."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1680",
+      "sourceSeconds": 168,
+      "image": {
+        "webp": "media/fotogramas/e2-1680-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO explica la desconexión de la red.",
+      "panels": [
+        {
+          "id": "02-07",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO explica la desconexión de la red.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Descubrí que ciertas frecuencias podían romper nuestra conexión con la red."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1790",
+      "sourceSeconds": 179,
+      "image": {
+        "webp": "media/fotogramas/e2-1790-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE mira a ECO.",
+      "panels": [
+        {
+          "id": "02-08",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE mira a ECO.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Pero entonces, ¿por qué me buscan a mí?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1880",
+      "sourceSeconds": 188,
+      "image": {
+        "webp": "media/fotogramas/e2-1880-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO le ofrece enseñarle.",
+      "panels": [
+        {
+          "id": "02-09",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO le ofrece enseñarle.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Hay muchas cosas que todavía no conoces, CUE. Pero con el tiempo puedo enseñártelas."
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¿Alguna vez te preguntaste por qué la mayoría de las personas usa auriculares?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2020",
+      "sourceSeconds": 202,
+      "image": {
+        "webp": "media/fotogramas/e2-2020-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE intenta responder.",
+      "panels": [
+        {
+          "id": "02-11",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE intenta responder.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "No estoy seguro. Supongo que para aislarse o para no escuchar tanto ruido."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2240",
+      "sourceSeconds": 224,
+      "image": {
+        "webp": "media/fotogramas/e2-2240-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE observa la demostración.",
+      "panels": [
+        {
+          "id": "02-12",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE observa la demostración.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?"
             }
           ]
         }
@@ -100,26 +326,87 @@
     },
     {
       "id": "plano-47",
-      "sourceSeconds": 235,
+      "sourceSeconds": 228,
       "image": {
-        "jpeg": "media/fotogramas/t2-47-hd.jpg",
+        "webp": "media/fotogramas/e2-2280-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE se acerca al equipo.",
+      "alt": "ECO detiene a CUE.",
       "panels": [
         {
-          "id": "02-04",
+          "id": "02-13",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE se acerca al equipo.",
+          "description": "ECO detiene a CUE.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "CUE se acerca al equipo.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "No tan rápido, niño."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2460",
+      "sourceSeconds": 246,
+      "image": {
+        "webp": "media/fotogramas/e2-2460-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO indica cómo preparar las bandejas.",
+      "panels": [
+        {
+          "id": "02-14",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO indica cómo preparar las bandejas.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Primero debes recordar lo que es mezclar con bandejas. Ponte los auriculares."
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Trata de sincronizar los ritmos de ambas bandejas. Eso se llama beatmatch."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2610",
+      "sourceSeconds": 261,
+      "image": {
+        "webp": "media/fotogramas/e2-2610-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE intenta mezclar.",
+      "panels": [
+        {
+          "id": "02-16",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE intenta mezclar.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Pero qué es un beatmatch?"
             }
           ]
         }
@@ -130,25 +417,24 @@
       "id": "plano-54",
       "sourceSeconds": 270,
       "image": {
-        "jpeg": "media/fotogramas/t2-54-hd.jpg",
+        "webp": "media/fotogramas/e2-2700-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "Una frecuencia responde a CUE.",
+      "alt": "CUE empieza a recordar.",
       "panels": [
         {
-          "id": "02-05",
+          "id": "02-17",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Una frecuencia responde a CUE.",
+          "description": "CUE empieza a recordar.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "ECO",
-              "text": "No lo fuerces. Concéntrate.",
-              "status": "propuesto"
+              "speaker": "CUE",
+              "text": "Espera, estoy empezando a recordar."
             }
           ]
         }
@@ -157,32 +443,26 @@
     },
     {
       "id": "plano-56",
-      "sourceSeconds": 280,
+      "sourceSeconds": 286,
       "image": {
-        "jpeg": "media/fotogramas/t2-56-hd.jpg",
+        "webp": "media/fotogramas/e2-2860-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "Los elementos se manifiestan alrededor de CUE.",
+      "alt": "La energía rodea a CUE.",
       "panels": [
         {
-          "id": "02-06",
+          "id": "02-18",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Los elementos se manifiestan alrededor de CUE.",
+          "description": "La energía rodea a CUE.",
           "lines": [
-            {
-              "kind": "narration",
-              "text": "Los elementos se manifiestan alrededor de CUE.",
-              "status": "propuesto"
-            },
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué es esto?",
-              "status": "propuesto"
+              "text": "¿Qué es esta energía que siento?"
             }
           ]
         }
@@ -191,27 +471,110 @@
     },
     {
       "id": "plano-59",
-      "sourceSeconds": 295,
+      "sourceSeconds": 293,
       "image": {
-        "jpeg": "media/fotogramas/t2-59-hd.jpg",
+        "webp": "media/fotogramas/e2-2930-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO observa la reacción de su discípulo.",
+      "alt": "ECO observa los elementos.",
       "panels": [
         {
-          "id": "02-07",
+          "id": "02-19",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO observa la reacción de su discípulo.",
+          "description": "ECO observa los elementos.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Te conectaste con los cuatro elementos. Yo solo pude con dos."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3130",
+      "sourceSeconds": 313,
+      "image": {
+        "webp": "media/fotogramas/e2-3130-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY llama desde afuera.",
+      "panels": [
+        {
+          "id": "02-20",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY llama desde afuera.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY · desde afuera",
+              "text": "¡CUE! Soy yo. Ábreme, sé que estás ahí."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3170",
+      "sourceSeconds": 317,
+      "image": {
+        "webp": "media/fotogramas/e2-3170-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE reconoce la voz.",
+      "panels": [
+        {
+          "id": "02-21",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE reconoce la voz.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Quiero aprender.",
-              "status": "propuesto"
+              "text": "Tranquilo, ECO. Es PLAY, mi mejor amigo."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3200",
+      "sourceSeconds": 320,
+      "image": {
+        "webp": "media/fotogramas/e2-3200-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO se prepara para abrir.",
+      "panels": [
+        {
+          "id": "02-22",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO se prepara para abrir.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Quítate los auriculares, CUE."
             }
           ]
         }
@@ -220,27 +583,82 @@
     },
     {
       "id": "plano-66",
-      "sourceSeconds": 330,
+      "sourceSeconds": 335,
       "image": {
-        "jpeg": "media/fotogramas/t2-66-hd.jpg",
+        "webp": "media/fotogramas/e2-3350-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PLAY encuentra a CUE y ECO.",
+      "alt": "PLAY encuentra a su amigo.",
       "panels": [
         {
-          "id": "02-08",
+          "id": "02-23",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY encuentra a CUE y ECO.",
+          "description": "PLAY encuentra a su amigo.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "¿Qué onda, amigo? ¿Por qué te fuiste de la ciudad? ¿Y quién es este sujeto?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3410",
+      "sourceSeconds": 341,
+      "image": {
+        "webp": "media/fotogramas/e2-3410-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE recibe a PLAY.",
+      "panels": [
+        {
+          "id": "02-24",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE recibe a PLAY.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "ECO, él es PLAY.",
-              "status": "propuesto"
+              "text": "Hola, PLAY. ¿Cómo me encontraste?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3480",
+      "sourceSeconds": 348,
+      "image": {
+        "webp": "media/fotogramas/e2-3480-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE presenta a ECO.",
+      "panels": [
+        {
+          "id": "02-25",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE presenta a ECO.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Te presento a ECO. Él me ayudó a escapar porque OMNIA me perseguía."
             }
           ]
         }
@@ -249,33 +667,26 @@
     },
     {
       "id": "plano-74",
-      "sourceSeconds": 370,
+      "sourceSeconds": 358,
       "image": {
-        "jpeg": "media/fotogramas/t2-74-hd.jpg",
+        "webp": "media/fotogramas/e2-3580-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PLAY y ECO se dan la mano.",
+      "alt": "PLAY agradece a ECO.",
       "panels": [
         {
-          "id": "02-09",
+          "id": "02-26",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY y ECO se dan la mano.",
+          "description": "PLAY agradece a ECO.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Mucho gusto.",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "speaker": "ECO",
-              "text": "Igualmente.",
-              "status": "propuesto"
+              "text": "Gracias por ayudar a mi amigo."
             }
           ]
         }
@@ -284,33 +695,26 @@
     },
     {
       "id": "plano-77",
-      "sourceSeconds": 385,
+      "sourceSeconds": 372,
       "image": {
-        "jpeg": "media/fotogramas/t2-77-hd.jpg",
+        "webp": "media/fotogramas/e2-3720-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO prepara una prueba.",
+      "alt": "PLAY se despide.",
       "panels": [
         {
-          "id": "02-10",
+          "id": "02-27",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO prepara una prueba.",
+          "description": "PLAY se despide.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "ECO",
-              "text": "Muéstrame lo que puedes hacer.",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "De acuerdo.",
-              "status": "propuesto"
+              "speaker": "PLAY",
+              "text": "Bueno, tengo que volver a la ciudad. Nos vemos después, amigo."
             }
           ]
         }
@@ -319,26 +723,26 @@
     },
     {
       "id": "plano-81",
-      "sourceSeconds": 405,
+      "sourceSeconds": 389,
       "image": {
-        "jpeg": "media/fotogramas/t2-81-hd.jpg",
+        "webp": "media/fotogramas/e2-3890-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "La frecuencia de ECO ilumina el lugar.",
+      "alt": "ECO prepara a CUE para la prueba.",
       "panels": [
         {
-          "id": "02-11",
+          "id": "02-28",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "La frecuencia de ECO ilumina el lugar.",
+          "description": "ECO prepara a CUE para la prueba.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "La frecuencia de ECO ilumina el lugar.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Colócate los auriculares."
             }
           ]
         }
@@ -347,28 +751,22 @@
     },
     {
       "id": "plano-84",
-      "sourceSeconds": 420,
+      "sourceSeconds": 416,
       "image": {
-        "jpeg": "media/fotogramas/t2-84-hd.jpg",
+        "webp": "media/fotogramas/e2-4160-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE levanta la mirada.",
+      "alt": "CUE cae de rodillas durante la prueba.",
       "panels": [
         {
-          "id": "02-12",
+          "id": "02-29",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE levanta la mirada.",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "CUE levanta la mirada.",
-              "status": "propuesto"
-            }
-          ]
+          "description": "CUE cae de rodillas durante la prueba.",
+          "lines": []
         }
       ],
       "audio": []

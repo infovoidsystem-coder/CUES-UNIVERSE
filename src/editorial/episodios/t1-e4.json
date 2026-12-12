@@ -3,23 +3,23 @@
   "season": 1,
   "number": 4,
   "title": "El primer elemento",
-  "synopsis": "El ataque de SCRATCH lleva a ECO al taller de PLAY. Mientras CUE aprende a trabajar la tierra, Ilse pone en marcha su plan para FADER.",
+  "synopsis": "PLAY pone a prueba su dispositivo para salvar a ECO. Ilse visita a FADER y PADS llega al taller con una advertencia.",
   "status": "vista-previa",
   "cover": {
-    "jpeg": "media/fotogramas/t4-20-hd.jpg",
+    "webp": "media/fotogramas/e4-970-original.webp",
     "width": 1920,
     "height": 1080
   },
   "pages": [
     {
       "id": "plano-20",
-      "sourceSeconds": 100,
+      "sourceSeconds": 97,
       "image": {
-        "jpeg": "media/fotogramas/t4-20-hd.jpg",
+        "webp": "media/fotogramas/e4-970-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "SCRATCH lanza sus vinilos.",
+      "alt": "SCRATCH lanza los vinilos.",
       "panels": [
         {
           "id": "04-01",
@@ -27,23 +27,17 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "SCRATCH lanza sus vinilos.",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "SCRATCH lanza sus vinilos.",
-              "status": "propuesto"
-            }
-          ]
+          "description": "SCRATCH lanza los vinilos.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
       "id": "plano-21",
-      "sourceSeconds": 105,
+      "sourceSeconds": 106,
       "image": {
-        "jpeg": "media/fotogramas/t4-21-hd.jpg",
+        "webp": "media/fotogramas/e4-1060-original.webp",
         "width": 1920,
         "height": 1080
       },
@@ -56,26 +50,20 @@
           "width": 90,
           "height": 15,
           "description": "ECO intercepta los discos.",
-          "lines": [
-            {
-              "kind": "narration",
-              "text": "ECO intercepta los discos.",
-              "status": "propuesto"
-            }
-          ]
+          "lines": []
         }
       ],
       "audio": []
     },
     {
       "id": "plano-23",
-      "sourceSeconds": 115,
+      "sourceSeconds": 112,
       "image": {
-        "jpeg": "media/fotogramas/t4-23-hd.jpg",
+        "webp": "media/fotogramas/e4-1120-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "SCRATCH descarga fuego.",
+      "alt": "El fuego de SCRATCH alcanza a ECO.",
       "panels": [
         {
           "id": "04-03",
@@ -83,34 +71,21 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "SCRATCH descarga fuego.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "¡Detente! ¡Lo vas a matar!",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "speaker": "SCRATCH",
-              "text": "¡Él sabe lo que hizo!",
-              "status": "propuesto"
-            }
-          ]
+          "description": "El fuego de SCRATCH alcanza a ECO.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
       "id": "plano-25",
-      "sourceSeconds": 125,
+      "sourceSeconds": 126,
       "image": {
-        "jpeg": "media/fotogramas/t4-25-hd.jpg",
+        "webp": "media/fotogramas/e4-1260-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PADS interviene para frenar a SCRATCH.",
+      "alt": "PADS detiene el enfrentamiento.",
       "panels": [
         {
           "id": "04-04",
@@ -118,13 +93,12 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS interviene para frenar a SCRATCH.",
+          "description": "PADS detiene el enfrentamiento.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "¡Scratch, basta!",
-              "status": "propuesto"
+              "text": "¡Suficiente! Debemos irnos."
             }
           ]
         }
@@ -133,9 +107,9 @@
     },
     {
       "id": "plano-27",
-      "sourceSeconds": 135,
+      "sourceSeconds": 142,
       "image": {
-        "jpeg": "media/fotogramas/t4-27-hd.jpg",
+        "webp": "media/fotogramas/e4-1420-original.webp",
         "width": 1920,
         "height": 1080
       },
@@ -152,8 +126,7 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Tenemos que hablar de uno de tus operadores.",
-              "status": "propuesto"
+              "text": "Tengo una propuesta para usted."
             }
           ]
         }
@@ -162,13 +135,13 @@
     },
     {
       "id": "plano-29",
-      "sourceSeconds": 145,
+      "sourceSeconds": 151,
       "image": {
-        "jpeg": "media/fotogramas/t4-29-hd.jpg",
+        "webp": "media/fotogramas/e4-1510-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "FADER escucha a Ilse.",
+      "alt": "FADER se vuelve hacia Ilse.",
       "panels": [
         {
           "id": "04-06",
@@ -176,13 +149,40 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "FADER escucha a Ilse.",
+          "description": "FADER se vuelve hacia Ilse.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¿De quién?",
-              "status": "propuesto"
+              "text": "¿Quién se cree que es?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1550",
+      "sourceSeconds": 155,
+      "image": {
+        "webp": "media/fotogramas/e4-1550-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse mira el equipo de sonido.",
+      "panels": [
+        {
+          "id": "04-07",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse mira el equipo de sonido.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "He oído hablar de su trabajo. Dicen que conoce cada frecuencia de esta ciudad."
             }
           ]
         }
@@ -191,33 +191,87 @@
     },
     {
       "id": "plano-32",
-      "sourceSeconds": 160,
+      "sourceSeconds": 158,
       "image": {
-        "jpeg": "media/fotogramas/t4-32-hd.jpg",
+        "webp": "media/fotogramas/e4-1580-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "Ilse señala la imagen en el monitor.",
+      "alt": "FADER interroga a Ilse.",
       "panels": [
         {
-          "id": "04-07",
+          "id": "04-08",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Ilse señala la imagen en el monitor.",
+          "description": "FADER interroga a Ilse.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "FADER",
+              "text": "¿Y qué quiere OMNIA de un técnico de sonido?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1620",
+      "sourceSeconds": 162,
+      "image": {
+        "webp": "media/fotogramas/e4-1620-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse le muestra a CUE en la pantalla.",
+      "panels": [
+        {
+          "id": "04-09",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse le muestra a CUE en la pantalla.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "De CUE.",
-              "status": "propuesto"
+              "text": "Necesitamos a CUE. Me imagino que lo conoces."
             },
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¿Qué pasa con ese mocoso?",
-              "status": "propuesto"
+              "text": "¿Que si lo conozco? Ese mocoso trabaja para mí. ¿Qué quieren de él?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1730",
+      "sourceSeconds": 173,
+      "image": {
+        "webp": "media/fotogramas/e4-1730-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Ilse revela su preocupación.",
+      "panels": [
+        {
+          "id": "04-11",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Ilse revela su preocupación.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Está desarrollando habilidades que podrían convertirse en un problema para OMNIA."
             }
           ]
         }
@@ -226,27 +280,59 @@
     },
     {
       "id": "plano-38",
-      "sourceSeconds": 190,
+      "sourceSeconds": 188,
       "image": {
-        "jpeg": "media/fotogramas/t4-38-hd.jpg",
+        "webp": "media/fotogramas/e4-1880-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE sostiene a ECO herido.",
+      "alt": "CUE llega al taller con ECO herido.",
       "panels": [
         {
-          "id": "04-08",
+          "id": "04-12",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE sostiene a ECO herido.",
+          "description": "CUE llega al taller con ECO herido.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "Tengo un dispositivo experimental de regeneración, pero todavía no lo probé."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-1930",
+      "sourceSeconds": 193,
+      "image": {
+        "webp": "media/fotogramas/e4-1930-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE sostiene a ECO.",
+      "panels": [
+        {
+          "id": "04-13",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE sostiene a ECO.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "PLAY, necesito tu ayuda.",
-              "status": "propuesto"
+              "text": "Entonces, ¡pruébalo, por favor!"
+            },
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "Está bien, pero necesito que te apartes."
             }
           ]
         }
@@ -255,27 +341,48 @@
     },
     {
       "id": "plano-41",
-      "sourceSeconds": 205,
+      "sourceSeconds": 204,
       "image": {
-        "jpeg": "media/fotogramas/t4-41-hd.jpg",
+        "webp": "media/fotogramas/e4-2040-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PLAY atiende a ECO en su taller.",
+      "alt": "El dispositivo de PLAY se activa.",
       "panels": [
         {
-          "id": "04-09",
+          "id": "04-14",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY atiende a ECO en su taller.",
+          "description": "El dispositivo de PLAY se activa.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-44",
+      "sourceSeconds": 216,
+      "image": {
+        "webp": "media/fotogramas/e4-2160-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO detiene la mano de PLAY.",
+      "panels": [
+        {
+          "id": "04-15",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO detiene la mano de PLAY.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "PLAY",
-              "text": "Tráelo aquí. Voy a intentar estabilizarlo.",
-              "status": "propuesto"
+              "speaker": "ECO",
+              "text": "Yo lo hago, gracias."
             }
           ]
         }
@@ -283,28 +390,60 @@
       "audio": []
     },
     {
-      "id": "plano-44",
-      "sourceSeconds": 220,
+      "id": "toma-2240",
+      "sourceSeconds": 224,
       "image": {
-        "jpeg": "media/fotogramas/t4-44-hd.jpg",
+        "webp": "media/fotogramas/e4-2240-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PLAY se acerca a ECO durante su recuperación.",
+      "alt": "CUE ve a ECO recuperado.",
       "panels": [
         {
-          "id": "04-10",
+          "id": "04-16",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY se acerca a ECO durante su recuperación.",
+          "description": "CUE ve a ECO recuperado.",
           "lines": [
             {
               "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¡Buen trabajo, amigo! ¡Funcionó!"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2330",
+      "sourceSeconds": 233,
+      "image": {
+        "webp": "media/fotogramas/e4-2330-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE le pregunta a ECO por el ataque.",
+      "panels": [
+        {
+          "id": "04-17",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE le pregunta a ECO por el ataque.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "ECO, ¿qué fue lo que pasó anoche con SCRATCH?"
+            },
+            {
+              "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Yo lo hago, gracias.",
-              "status": "propuesto"
+              "text": "SCRATCH fue mi primer discípulo."
             }
           ]
         }
@@ -313,39 +452,64 @@
     },
     {
       "id": "plano-48",
-      "sourceSeconds": 240,
+      "sourceSeconds": 242,
       "image": {
-        "jpeg": "media/fotogramas/t4-48-hd.jpg",
+        "webp": "media/fotogramas/e4-2420-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO habla a solas con CUE.",
+      "alt": "ECO habla de sus motivos.",
       "panels": [
         {
-          "id": "04-11",
+          "id": "04-18",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO habla a solas con CUE.",
+          "description": "ECO habla de sus motivos.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Por qué Scratch te odia tanto?",
-              "status": "propuesto"
+              "text": "Entonces, ¿por qué te odia tanto?"
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Fue mi primer discípulo.",
-              "status": "propuesto"
+              "text": "Me culpa por la muerte de sus padres."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2490",
+      "sourceSeconds": 249,
+      "image": {
+        "webp": "media/fotogramas/e4-2490-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE espera una respuesta.",
+      "panels": [
+        {
+          "id": "04-19",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE espera una respuesta.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Y tiene razón?"
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Aquella noche intenté protegerlo… pero él nunca lo entendió.",
-              "status": "propuesto"
+              "text": "Aquella noche intenté protegerlo, pero él nunca lo entendió."
             }
           ]
         }
@@ -354,26 +518,54 @@
     },
     {
       "id": "plano-51",
-      "sourceSeconds": 255,
+      "sourceSeconds": 257,
       "image": {
-        "jpeg": "media/fotogramas/t4-51-hd.jpg",
+        "webp": "media/fotogramas/e4-2570-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PADS aparece en la puerta.",
+      "alt": "CUE abre la puerta a PADS.",
       "panels": [
         {
-          "id": "04-12",
+          "id": "04-20",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS aparece en la puerta.",
+          "description": "CUE abre la puerta a PADS.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "PADS aparece en la puerta.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Qué haces tú aquí?"
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2640",
+      "sourceSeconds": 264,
+      "image": {
+        "webp": "media/fotogramas/e4-2640-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS pide entrar.",
+      "panels": [
+        {
+          "id": "04-21",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS pide entrar.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PADS",
+              "text": "Escucha, no tenemos mucho tiempo. Necesito hablar con él."
             }
           ]
         }
@@ -382,39 +574,87 @@
     },
     {
       "id": "plano-54",
-      "sourceSeconds": 270,
+      "sourceSeconds": 271,
       "image": {
-        "jpeg": "media/fotogramas/t4-54-hd.jpg",
+        "webp": "media/fotogramas/e4-2710-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PADS visita a ECO.",
+      "alt": "PADS se disculpa con ECO.",
       "panels": [
         {
-          "id": "04-13",
+          "id": "04-22",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PADS visita a ECO.",
+          "description": "PADS se disculpa con ECO.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Vine a disculparme por lo que ocurrió con Scratch.",
-              "status": "propuesto"
+              "text": "Lo siento, ECO. No pude controlar a SCRATCH anoche."
             },
             {
               "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "¿Él sabe que estás aquí?",
-              "status": "propuesto"
-            },
+              "speaker": "ECO",
+              "text": "No te preocupes, PADS. No es tu culpa."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2790",
+      "sourceSeconds": 279,
+      "image": {
+        "webp": "media/fotogramas/e4-2790-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PADS le advierte sobre Ilse.",
+      "panels": [
+        {
+          "id": "04-23",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PADS le advierte sobre Ilse.",
+          "lines": [
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "No.",
-              "status": "propuesto"
+              "text": "Me enteré de que ayer Ilse estuvo recorriendo la ciudad y eso me preocupa."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-2850",
+      "sourceSeconds": 285,
+      "image": {
+        "webp": "media/fotogramas/e4-2850-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO se dirige a CUE.",
+      "panels": [
+        {
+          "id": "04-24",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO se dirige a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "CUE, debes aprender a dominar el elemento tierra. ¡Vamos!"
             }
           ]
         }
@@ -423,32 +663,31 @@
     },
     {
       "id": "plano-58",
-      "sourceSeconds": 290,
+      "sourceSeconds": 291,
       "image": {
-        "jpeg": "media/fotogramas/t4-58-hd.jpg",
+        "webp": "media/fotogramas/e4-2910-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "Ilse regresa junto a FADER.",
+      "alt": "Los guardias sujetan a FADER.",
       "panels": [
         {
-          "id": "04-14",
+          "id": "04-25",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "Ilse regresa junto a FADER.",
+          "description": "Los guardias sujetan a FADER.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "Ilse regresa junto a FADER.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "FADER",
+              "text": "¡Espera! ¿Qué vas a hacer conmigo?"
             },
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Puedo ofrecerte una forma de cambiar las cosas.",
-              "status": "propuesto"
+              "text": "Ya lo verás."
             }
           ]
         }
@@ -457,26 +696,48 @@
     },
     {
       "id": "plano-60",
-      "sourceSeconds": 300,
+      "sourceSeconds": 301,
       "image": {
-        "jpeg": "media/fotogramas/t4-60-hd.jpg",
+        "webp": "media/fotogramas/e4-3010-original.webp",
         "width": 1920,
         "height": 1080
       },
       "alt": "Las frecuencias rojas envuelven a FADER.",
       "panels": [
         {
-          "id": "04-15",
+          "id": "04-26",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
           "description": "Las frecuencias rojas envuelven a FADER.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "plano-61",
+      "sourceSeconds": 309,
+      "image": {
+        "webp": "media/fotogramas/e4-3090-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO y CUE en el bosque.",
+      "panels": [
+        {
+          "id": "04-27",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO y CUE en el bosque.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "Las frecuencias rojas envuelven a FADER.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "La tierra tiene su propia frecuencia. No intentes dominarla. Primero tienes que sentirla."
             }
           ]
         }
@@ -484,27 +745,27 @@
       "audio": []
     },
     {
-      "id": "plano-61",
-      "sourceSeconds": 305,
+      "id": "toma-3150",
+      "sourceSeconds": 315,
       "image": {
-        "jpeg": "media/fotogramas/t4-61-hd.jpg",
+        "webp": "media/fotogramas/e4-3150-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO y CUE entrenan en el bosque.",
+      "alt": "CUE mira el suelo.",
       "panels": [
         {
-          "id": "04-16",
+          "id": "04-28",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO y CUE entrenan en el bosque.",
+          "description": "CUE mira el suelo.",
           "lines": [
             {
-              "kind": "narration",
-              "text": "ECO y CUE entrenan en el bosque.",
-              "status": "propuesto"
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "¿Y cómo encuentro esa frecuencia?"
             }
           ]
         }
@@ -513,27 +774,54 @@
     },
     {
       "id": "plano-65",
-      "sourceSeconds": 325,
+      "sourceSeconds": 320,
       "image": {
-        "jpeg": "media/fotogramas/t4-65-hd.jpg",
+        "webp": "media/fotogramas/e4-3200-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO concentra la energía terrestre.",
+      "alt": "ECO muestra la vibración de la tierra.",
       "panels": [
         {
-          "id": "04-17",
+          "id": "04-29",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO concentra la energía terrestre.",
+          "description": "ECO muestra la vibración de la tierra.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No se trata de cuánta fuerza puedas liberar, sino de cómo controlas esa fuerza.",
-              "status": "propuesto"
+              "text": "Escucha su vibración. Observa bien, CUE."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3380",
+      "sourceSeconds": 338,
+      "image": {
+        "webp": "media/fotogramas/e4-3380-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO guía a CUE.",
+      "panels": [
+        {
+          "id": "04-30",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO guía a CUE.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "Por ahora, usa tus auriculares. Te ayudarán a encontrar la frecuencia."
             }
           ]
         }
@@ -542,62 +830,48 @@
     },
     {
       "id": "plano-70",
-      "sourceSeconds": 350,
+      "sourceSeconds": 353,
       "image": {
-        "jpeg": "media/fotogramas/t4-70-hd.jpg",
+        "webp": "media/fotogramas/e4-3530-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE dirige su energía hacia el árbol.",
+      "alt": "CUE repara el árbol con energía turquesa.",
       "panels": [
         {
-          "id": "04-18",
+          "id": "04-31",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE dirige su energía hacia el árbol.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "¿También puedo reconstruir lo que destruí?",
-              "status": "propuesto"
-            },
-            {
-              "kind": "dialogue",
-              "speaker": "ECO",
-              "text": "Inténtalo.",
-              "status": "propuesto"
-            }
-          ]
+          "description": "CUE repara el árbol con energía turquesa.",
+          "lines": []
         }
       ],
       "audio": []
     },
     {
       "id": "plano-73",
-      "sourceSeconds": 365,
+      "sourceSeconds": 364,
       "image": {
-        "jpeg": "media/fotogramas/t4-73-hd.jpg",
+        "webp": "media/fotogramas/e4-3640-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "ECO observa el resultado.",
+      "alt": "ECO examina la roca reconstruida.",
       "panels": [
         {
-          "id": "04-19",
+          "id": "04-32",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "ECO observa el resultado.",
+          "description": "ECO examina la roca reconstruida.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "A eso me refiero…",
-              "status": "propuesto"
+              "text": "A eso me refiero."
             }
           ]
         }
@@ -606,29 +880,44 @@
     },
     {
       "id": "plano-75",
-      "sourceSeconds": 375,
+      "sourceSeconds": 371,
       "image": {
-        "jpeg": "media/fotogramas/t4-75-hd.jpg",
+        "webp": "media/fotogramas/e4-3710-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CROSS FADER emerge ante Ilse.",
+      "alt": "Ilse activa el prototipo.",
       "panels": [
         {
-          "id": "04-20",
+          "id": "04-33",
           "x": 5,
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CROSS FADER emerge ante Ilse.",
-          "lines": [
-            {
-              "kind": "dialogue",
-              "speaker": "ILSE",
-              "text": "Ahora eres… Cross Fader.",
-              "status": "propuesto"
-            }
-          ]
+          "description": "Ilse activa el prototipo.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "toma-3800",
+      "sourceSeconds": 380,
+      "image": {
+        "webp": "media/fotogramas/e4-3800-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CROSS FADER levanta la mirada.",
+      "panels": [
+        {
+          "id": "04-34",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CROSS FADER levanta la mirada.",
+          "lines": []
         }
       ],
       "audio": []
