@@ -32,7 +32,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No te ataqué para lastimarte, CUE. Quería que despertaras tu verdadero potencial."
+              "text": "No te ataqué para lastimarte, CUE. Quería que despertaras tu verdadero potencial.",
+              "speakerX": null
             }
           ]
         }
@@ -60,7 +61,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Mi energía te ayudó a sostener la segunda fase, pero ese poder ya estaba dentro tuyo."
+              "text": "Mi energía te ayudó a sostener la segunda fase, pero ese poder ya estaba dentro tuyo.",
+              "speakerX": null
             }
           ]
         }
@@ -88,7 +90,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Alcanzar una frecuencia y dominarla son dos cosas muy distintas, CUE."
+              "text": "Alcanzar una frecuencia y dominarla son dos cosas muy distintas, CUE.",
+              "speakerX": null
             }
           ]
         }
@@ -160,7 +163,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No se trata de tener más poder, sino de aprender a controlarlo."
+              "text": "No se trata de tener más poder, sino de aprender a controlarlo.",
+              "speakerX": 81
             }
           ]
         }
@@ -188,7 +192,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Yo dominé dos elementos y llegué hasta aquí. Pero hay una tercera fase y tú podrías alcanzarla."
+              "text": "Yo dominé dos elementos y llegué hasta aquí. Pero hay una tercera fase y tú podrías alcanzarla.",
+              "speakerX": 70
             }
           ]
         }
@@ -216,7 +221,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Uy, se me hizo medio tarde. FADER se va a enojar."
+              "text": "Uy, se me hizo medio tarde. FADER se va a enojar.",
+              "speakerX": 56
             }
           ]
         }
@@ -244,7 +250,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¡Espera, por favor!"
+              "text": "¡Espera, por favor!",
+              "speakerX": 37
             }
           ]
         }
@@ -272,7 +279,8 @@
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¡Nuevamente tarde, CUE! El sonido ya está conectado para el evento. Ayúdame con esto, rápido."
+              "text": "¡Nuevamente tarde, CUE! El sonido ya está conectado para el evento. Ayúdame con esto, rápido.",
+              "speakerX": 68
             }
           ]
         }
@@ -300,7 +308,8 @@
             {
               "kind": "dialogue",
               "speaker": "Presentador",
-              "text": "¡Con ustedes, SCRATCH!"
+              "text": "¡Con ustedes, SCRATCH!",
+              "speakerX": null
             }
           ]
         }
@@ -350,12 +359,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¡Hola, amigo! ¿En qué andas?"
+              "text": "¡Hola, amigo! ¿En qué andas?",
+              "speakerX": 26
             },
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Hola, CUE. Justo estaba terminando una actualización de OMNIA."
+              "text": "Hola, CUE. Justo estaba terminando una actualización de OMNIA.",
+              "speakerX": 70
             }
           ]
         }
@@ -383,7 +394,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Oye, PLAY. Tengo la sensación de que antes hacíamos música juntos. ¿No te pasa?"
+              "text": "Oye, PLAY. Tengo la sensación de que antes hacíamos música juntos. ¿No te pasa?",
+              "speakerX": 20
             }
           ]
         }
@@ -411,7 +423,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "No, lo debes haber soñado, amigo. Aunque si fuimos músicos, seguro sonábamos bien."
+              "text": "No, lo debes haber soñado, amigo. Aunque si fuimos músicos, seguro sonábamos bien.",
+              "speakerX": 70
             }
           ]
         }
@@ -439,7 +452,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Y qué había colgado en esa pared?"
+              "text": "¿Y qué había colgado en esa pared?",
+              "speakerX": 18
             }
           ]
         }
@@ -467,7 +481,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Ni idea. Cuando me mudé aquí, la gente de OMNIA los estaba quitando."
+              "text": "Ni idea. Cuando me mudé aquí, la gente de OMNIA los estaba quitando.",
+              "speakerX": 80
             }
           ]
         }
@@ -495,7 +510,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Y nunca te preguntaste por qué OMNIA los quitó?"
+              "text": "¿Y nunca te preguntaste por qué OMNIA los quitó?",
+              "speakerX": 30
             }
           ]
         }
@@ -523,7 +539,8 @@
             {
               "kind": "dialogue",
               "speaker": "OMNIA",
-              "text": "Se ha detectado una anomalía en el sujeto CUE."
+              "text": "Se ha detectado una anomalía en el sujeto CUE.",
+              "speakerX": 78
             }
           ]
         }
@@ -551,7 +568,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "No puede ser. Después de tantos años, ¿cómo es posible que esté recuperando sus recuerdos?"
+              "text": "No puede ser. Después de tantos años, ¿cómo es posible que esté recuperando sus recuerdos?",
+              "speakerX": 34
             }
           ]
         }
@@ -579,12 +597,14 @@
             {
               "kind": "dialogue",
               "speaker": "OMNIA",
-              "text": "Debes ocuparte de eso, Ilse."
+              "text": "Debes ocuparte de eso, Ilse.",
+              "speakerX": 83
             },
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Lo haré. Creo que ya sé a quién reclutar para este asunto."
+              "text": "Lo haré. Creo que ya sé a quién reclutar para este asunto.",
+              "speakerX": 29
             }
           ]
         }
@@ -612,7 +632,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Quiénes son ustedes?"
+              "text": "¿Quiénes son ustedes?",
+              "speakerX": 48
             }
           ]
         }
@@ -640,7 +661,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Espera, ya te recuerdo. Tú eres el DJ que tocó esta tarde, ¿no?"
+              "text": "Espera, ya te recuerdo. Tú eres el DJ que tocó esta tarde, ¿no?",
+              "speakerX": 48
             }
           ]
         }
@@ -668,7 +690,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "SCRATCH, tenemos compañía."
+              "text": "SCRATCH, tenemos compañía.",
+              "speakerX": 19
             }
           ]
         }
@@ -696,7 +719,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Esperen, ¿adónde van?"
+              "text": "Esperen, ¿adónde van?",
+              "speakerX": 68
             }
           ]
         }
@@ -724,7 +748,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "Vaya, ECO. ¿A él también lo engañaste?"
+              "text": "Vaya, ECO. ¿A él también lo engañaste?",
+              "speakerX": 54
             }
           ]
         }
@@ -752,12 +777,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Ustedes no entienden lo que está pasando."
+              "text": "Ustedes no entienden lo que está pasando.",
+              "speakerX": 42
             },
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¡Cállate! ¿Acaso ya le contaste lo que nos hiciste?"
+              "text": "¡Cállate! ¿Acaso ya le contaste lo que nos hiciste?",
+              "speakerX": 65
             }
           ]
         }
@@ -785,12 +812,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Lo que ocurrió aquella noche no fue como ustedes lo recuerdan."
+              "text": "Lo que ocurrió aquella noche no fue como ustedes lo recuerdan.",
+              "speakerX": 39
             },
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¡No te atrevas a hablar de esa noche!"
+              "text": "¡No te atrevas a hablar de esa noche!",
+              "speakerX": 64
             }
           ]
         }
@@ -818,7 +847,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "OMNIA no solo controla lo que ven. También puede controlar lo que recuerdan."
+              "text": "OMNIA no solo controla lo que ven. También puede controlar lo que recuerdan.",
+              "speakerX": 63
             }
           ]
         }
@@ -846,12 +876,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Entonces nos hicieron olvidar algo?"
+              "text": "¿Entonces nos hicieron olvidar algo?",
+              "speakerX": 87
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Mucho más de lo que imaginas."
+              "text": "Mucho más de lo que imaginas.",
+              "speakerX": 38
             }
           ]
         }
@@ -879,7 +911,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "Lo resolveremos ahora. Prepárate."
+              "text": "Lo resolveremos ahora. Prepárate.",
+              "speakerX": 48
             }
           ]
         }

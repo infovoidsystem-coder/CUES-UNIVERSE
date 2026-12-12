@@ -54,7 +54,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Me llaman CUE y, como pueden ver, estoy metido en un pequeño problema."
+              "text": "Me llaman CUE y, como pueden ver, estoy metido en un pequeño problema.",
+              "speakerX": 56
             }
           ]
         }
@@ -104,7 +105,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Con qué poco nos conformamos."
+              "text": "Con qué poco nos conformamos.",
+              "speakerX": 39
             }
           ]
         }
@@ -132,7 +134,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Probemos."
+              "text": "Probemos.",
+              "speakerX": 39
             }
           ]
         }
@@ -160,7 +163,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿En serio la gente disfrutaba sentir todo esto?"
+              "text": "¿En serio la gente disfrutaba sentir todo esto?",
+              "speakerX": 63
             }
           ]
         }
@@ -188,7 +192,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué pasó?"
+              "text": "¿Qué pasó?",
+              "speakerX": 46
             }
           ]
         }
@@ -216,7 +221,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No hay tiempo. Tienes que venir conmigo. Te están buscando."
+              "text": "No hay tiempo. Tienes que venir conmigo. Te están buscando.",
+              "speakerX": 34
             }
           ]
         }
@@ -266,7 +272,8 @@
             {
               "kind": "dialogue",
               "speaker": "Guardia de OMNIA",
-              "text": "Los necesitamos vivos para llevarlos ante Ilse Varga."
+              "text": "Los necesitamos vivos para llevarlos ante Ilse Varga.",
+              "speakerX": 47
             }
           ]
         }
@@ -294,7 +301,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Oye, ¿quién demonios eres tú? ¿Por qué me están buscando?"
+              "text": "Oye, ¿quién demonios eres tú? ¿Por qué me están buscando?",
+              "speakerX": 32
             }
           ]
         }
@@ -322,7 +330,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Ya habrá tiempo para explicaciones. Vamos, que ya falta poco para perderlos."
+              "text": "Ya habrá tiempo para explicaciones. Vamos, que ya falta poco para perderlos.",
+              "speakerX": 62
             }
           ]
         }
@@ -372,7 +381,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué es este lugar? ¿Dónde estamos?"
+              "text": "¿Qué es este lugar? ¿Dónde estamos?",
+              "speakerX": 25
             }
           ]
         }
@@ -400,7 +410,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "En casa."
+              "text": "En casa.",
+              "speakerX": 79
             }
           ]
         }
@@ -428,12 +439,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Le tienes miedo a las alturas?"
+              "text": "¿Le tienes miedo a las alturas?",
+              "speakerX": 72
             },
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Eh… depende."
+              "text": "Eh… depende.",
+              "speakerX": 24
             }
           ]
         }
@@ -461,7 +474,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Vamos, acompáñame. Hay mucho que debes conocer."
+              "text": "Vamos, acompáñame. Hay mucho que debes conocer.",
+              "speakerX": 84
             }
           ]
         }
@@ -489,7 +503,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Bienvenido a mi refugio."
+              "text": "Bienvenido a mi refugio.",
+              "speakerX": 75
             }
           ]
         }
@@ -517,7 +532,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Ah, por cierto. Mi nombre es ECO."
+              "text": "Ah, por cierto. Mi nombre es ECO.",
+              "speakerX": 70
             }
           ]
         }
@@ -545,7 +561,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Tranquilo. Este es el comienzo."
+              "text": "Tranquilo. Este es el comienzo.",
+              "speakerX": 58
             }
           ]
         }

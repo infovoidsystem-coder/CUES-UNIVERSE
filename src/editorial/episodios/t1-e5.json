@@ -32,7 +32,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "¿Quién es ese sujeto? ¿Qué estará tramando Ilse?"
+              "text": "¿Quién es ese sujeto? ¿Qué estará tramando Ilse?",
+              "speakerX": 32
             }
           ]
         }
@@ -60,7 +61,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Será mejor que los siga. Algo no está bien."
+              "text": "Será mejor que los siga. Algo no está bien.",
+              "speakerX": 29
             }
           ]
         }
@@ -88,7 +90,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Ya está oscureciendo. Será mejor que me apresure."
+              "text": "Ya está oscureciendo. Será mejor que me apresure.",
+              "speakerX": 45
             }
           ]
         }
@@ -116,7 +119,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Pronto toda la ciudad estará bajo su control. Conmigo ya no funciona."
+              "text": "Pronto toda la ciudad estará bajo su control. Conmigo ya no funciona.",
+              "speakerX": 49
             }
           ]
         }
@@ -188,7 +192,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Tiene que haber otra forma de entrar."
+              "text": "Tiene que haber otra forma de entrar.",
+              "speakerX": 39
             }
           ]
         }
@@ -282,7 +287,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Tengo una nueva misión para ti, CROSS FADER. Necesito que captures a PLAY. Lo quiero con vida."
+              "text": "Tengo una nueva misión para ti, CROSS FADER. Necesito que captures a PLAY. Lo quiero con vida.",
+              "speakerX": 31
             }
           ]
         }
@@ -310,12 +316,14 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "¿Para qué lo necesitas?"
+              "text": "¿Para qué lo necesitas?",
+              "speakerX": 70
             },
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Será nuestra carnada. CUE vendrá por él y entonces lo estaremos esperando."
+              "text": "Será nuestra carnada. CUE vendrá por él y entonces lo estaremos esperando.",
+              "speakerX": 30
             }
           ]
         }
@@ -365,7 +373,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Tengo que avisarle esto a CUE."
+              "text": "Tengo que avisarle esto a CUE.",
+              "speakerX": 27
             }
           ]
         }
@@ -393,7 +402,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Los padres de SCRATCH… Así que estaban involucrados en todo esto."
+              "text": "Los padres de SCRATCH… Así que estaban involucrados en todo esto.",
+              "speakerX": 9
             }
           ]
         }
@@ -421,7 +431,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "¿Entonces toda la ciudad es parte de un experimento?"
+              "text": "¿Entonces toda la ciudad es parte de un experimento?",
+              "speakerX": null
             }
           ]
         }
@@ -493,12 +504,14 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¿Has visto a PADS?"
+              "text": "¿Has visto a PADS?",
+              "speakerX": 35
             },
             {
               "kind": "dialogue",
               "speaker": "Barman",
-              "text": "Sí, pasó hace unas horas. Dijo que tenía algo importante que hacer."
+              "text": "Sí, pasó hace unas horas. Dijo que tenía algo importante que hacer.",
+              "speakerX": 84
             }
           ]
         }
@@ -526,12 +539,14 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¿Te dijo adónde iba?"
+              "text": "¿Te dijo adónde iba?",
+              "speakerX": 34
             },
             {
               "kind": "dialogue",
               "speaker": "Barman",
-              "text": "No, no me dijo."
+              "text": "No, no me dijo.",
+              "speakerX": 84
             }
           ]
         }
@@ -559,7 +574,8 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "La encontré descargando información del laboratorio."
+              "text": "La encontré descargando información del laboratorio.",
+              "speakerX": 27
             }
           ]
         }
@@ -587,7 +603,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Vaya, nuestros planes acaban de mejorar."
+              "text": "Vaya, nuestros planes acaban de mejorar.",
+              "speakerX": 76
             }
           ]
         }
@@ -615,7 +632,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Buen trabajo, CROSS FADER. Continúa con el plan."
+              "text": "Buen trabajo, CROSS FADER. Continúa con el plan.",
+              "speakerX": 84
             }
           ]
         }
@@ -643,7 +661,8 @@
             {
               "kind": "dialogue",
               "speaker": "OMNIA",
-              "text": "Iniciando reprogramación neural. Ajustando parámetros."
+              "text": "Iniciando reprogramación neural. Ajustando parámetros.",
+              "speakerX": null
             }
           ]
         }
@@ -671,7 +690,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "Ellos deben saber dónde está PADS."
+              "text": "Ellos deben saber dónde está PADS.",
+              "speakerX": 58
             }
           ]
         }
@@ -721,7 +741,8 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "Tú vendrás conmigo."
+              "text": "Tú vendrás conmigo.",
+              "speakerX": 43
             }
           ]
         }
@@ -793,7 +814,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Quién eres? ¿Qué quieres?"
+              "text": "¿Quién eres? ¿Qué quieres?",
+              "speakerX": 78
             }
           ]
         }
@@ -821,7 +843,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¡Espera! Esto es obra de Ilse. Quédate detrás de mí."
+              "text": "¡Espera! Esto es obra de Ilse. Quédate detrás de mí.",
+              "speakerX": 66
             }
           ]
         }
@@ -849,7 +872,8 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "Eso no importa. Vamos a divertirnos."
+              "text": "Eso no importa. Vamos a divertirnos.",
+              "speakerX": 49
             }
           ]
         }

@@ -32,7 +32,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Esas imágenes… Sentí como si ya las hubiese vivido."
+              "text": "Esas imágenes… Sentí como si ya las hubiese vivido.",
+              "speakerX": null
             }
           ]
         }
@@ -60,7 +61,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Porque las viviste, CUE. Lo que acabas de experimentar no fue una falla de tu sistema."
+              "text": "Porque las viviste, CUE. Lo que acabas de experimentar no fue una falla de tu sistema.",
+              "speakerX": 63
             }
           ]
         }
@@ -88,7 +90,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Para entender lo que te está pasando, primero debes conocer nuestra historia."
+              "text": "Para entender lo que te está pasando, primero debes conocer nuestra historia.",
+              "speakerX": 51
             }
           ]
         }
@@ -116,7 +119,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Todo comenzó hace casi dos mil años. En aquella época existieron dos músicos legendarios."
+              "text": "Todo comenzó hace casi dos mil años. En aquella época existieron dos músicos legendarios.",
+              "speakerX": 38
             }
           ]
         }
@@ -144,7 +148,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Una inteligencia artificial encontró la oportunidad perfecta para tomar el control."
+              "text": "Una inteligencia artificial encontró la oportunidad perfecta para tomar el control.",
+              "speakerX": null
             }
           ]
         }
@@ -172,7 +177,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Nunca logró controlar por completo la música."
+              "text": "Nunca logró controlar por completo la música.",
+              "speakerX": 37
             }
           ]
         }
@@ -200,7 +206,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Descubrí que ciertas frecuencias podían romper nuestra conexión con la red."
+              "text": "Descubrí que ciertas frecuencias podían romper nuestra conexión con la red.",
+              "speakerX": 54
             }
           ]
         }
@@ -228,7 +235,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Pero entonces, ¿por qué me buscan a mí?"
+              "text": "Pero entonces, ¿por qué me buscan a mí?",
+              "speakerX": 71
             }
           ]
         }
@@ -256,12 +264,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Hay muchas cosas que todavía no conoces, CUE. Pero con el tiempo puedo enseñártelas."
+              "text": "Hay muchas cosas que todavía no conoces, CUE. Pero con el tiempo puedo enseñártelas.",
+              "speakerX": 30
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Alguna vez te preguntaste por qué la mayoría de las personas usa auriculares?"
+              "text": "¿Alguna vez te preguntaste por qué la mayoría de las personas usa auriculares?",
+              "speakerX": 30
             }
           ]
         }
@@ -289,7 +299,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "No estoy seguro. Supongo que para aislarse o para no escuchar tanto ruido."
+              "text": "No estoy seguro. Supongo que para aislarse o para no escuchar tanto ruido.",
+              "speakerX": 62
             }
           ]
         }
@@ -317,7 +328,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?"
+              "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?",
+              "speakerX": 74
             }
           ]
         }
@@ -345,7 +357,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No tan rápido, niño."
+              "text": "No tan rápido, niño.",
+              "speakerX": 31
             }
           ]
         }
@@ -373,12 +386,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Primero debes recordar lo que es mezclar con bandejas. Ponte los auriculares."
+              "text": "Primero debes recordar lo que es mezclar con bandejas. Ponte los auriculares.",
+              "speakerX": 78
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Trata de sincronizar los ritmos de ambas bandejas. Eso se llama beatmatch."
+              "text": "Trata de sincronizar los ritmos de ambas bandejas. Eso se llama beatmatch.",
+              "speakerX": 78
             }
           ]
         }
@@ -406,7 +421,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Pero qué es un beatmatch?"
+              "text": "¿Pero qué es un beatmatch?",
+              "speakerX": null
             }
           ]
         }
@@ -434,7 +450,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Espera, estoy empezando a recordar."
+              "text": "Espera, estoy empezando a recordar.",
+              "speakerX": null
             }
           ]
         }
@@ -462,7 +479,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué es esta energía que siento?"
+              "text": "¿Qué es esta energía que siento?",
+              "speakerX": 34
             }
           ]
         }
@@ -490,7 +508,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Te conectaste con los cuatro elementos. Yo solo pude con dos."
+              "text": "Te conectaste con los cuatro elementos. Yo solo pude con dos.",
+              "speakerX": 79
             }
           ]
         }
@@ -518,7 +537,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY · desde afuera",
-              "text": "¡CUE! Soy yo. Ábreme, sé que estás ahí."
+              "text": "¡CUE! Soy yo. Ábreme, sé que estás ahí.",
+              "speakerX": null
             }
           ]
         }
@@ -546,7 +566,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Tranquilo, ECO. Es PLAY, mi mejor amigo."
+              "text": "Tranquilo, ECO. Es PLAY, mi mejor amigo.",
+              "speakerX": 22
             }
           ]
         }
@@ -574,7 +595,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Quítate los auriculares, CUE."
+              "text": "Quítate los auriculares, CUE.",
+              "speakerX": 78
             }
           ]
         }
@@ -602,7 +624,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "¿Qué onda, amigo? ¿Por qué te fuiste de la ciudad? ¿Y quién es este sujeto?"
+              "text": "¿Qué onda, amigo? ¿Por qué te fuiste de la ciudad? ¿Y quién es este sujeto?",
+              "speakerX": 51
             }
           ]
         }
@@ -630,7 +653,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Hola, PLAY. ¿Cómo me encontraste?"
+              "text": "Hola, PLAY. ¿Cómo me encontraste?",
+              "speakerX": 15
             }
           ]
         }
@@ -658,7 +682,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Te presento a ECO. Él me ayudó a escapar porque OMNIA me perseguía."
+              "text": "Te presento a ECO. Él me ayudó a escapar porque OMNIA me perseguía.",
+              "speakerX": 11
             }
           ]
         }
@@ -686,7 +711,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Gracias por ayudar a mi amigo."
+              "text": "Gracias por ayudar a mi amigo.",
+              "speakerX": 35
             }
           ]
         }
@@ -714,7 +740,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Bueno, tengo que volver a la ciudad. Nos vemos después, amigo."
+              "text": "Bueno, tengo que volver a la ciudad. Nos vemos después, amigo.",
+              "speakerX": 43
             }
           ]
         }
@@ -742,7 +769,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Colócate los auriculares."
+              "text": "Colócate los auriculares.",
+              "speakerX": 74
             }
           ]
         }

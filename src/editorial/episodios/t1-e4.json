@@ -98,7 +98,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "¡Suficiente! Debemos irnos."
+              "text": "¡Suficiente! Debemos irnos.",
+              "speakerX": 59
             }
           ]
         }
@@ -126,7 +127,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Tengo una propuesta para usted."
+              "text": "Tengo una propuesta para usted.",
+              "speakerX": 36
             }
           ]
         }
@@ -154,7 +156,8 @@
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¿Quién se cree que es?"
+              "text": "¿Quién se cree que es?",
+              "speakerX": 23
             }
           ]
         }
@@ -182,7 +185,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "He oído hablar de su trabajo. Dicen que conoce cada frecuencia de esta ciudad."
+              "text": "He oído hablar de su trabajo. Dicen que conoce cada frecuencia de esta ciudad.",
+              "speakerX": 44
             }
           ]
         }
@@ -210,7 +214,8 @@
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¿Y qué quiere OMNIA de un técnico de sonido?"
+              "text": "¿Y qué quiere OMNIA de un técnico de sonido?",
+              "speakerX": 50
             }
           ]
         }
@@ -238,12 +243,14 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Necesitamos a CUE. Me imagino que lo conoces."
+              "text": "Necesitamos a CUE. Me imagino que lo conoces.",
+              "speakerX": 79
             },
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¿Que si lo conozco? Ese mocoso trabaja para mí. ¿Qué quieren de él?"
+              "text": "¿Que si lo conozco? Ese mocoso trabaja para mí. ¿Qué quieren de él?",
+              "speakerX": 52
             }
           ]
         }
@@ -271,7 +278,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Está desarrollando habilidades que podrían convertirse en un problema para OMNIA."
+              "text": "Está desarrollando habilidades que podrían convertirse en un problema para OMNIA.",
+              "speakerX": 75
             }
           ]
         }
@@ -299,7 +307,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Tengo un dispositivo experimental de regeneración, pero todavía no lo probé."
+              "text": "Tengo un dispositivo experimental de regeneración, pero todavía no lo probé.",
+              "speakerX": 23
             }
           ]
         }
@@ -327,12 +336,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Entonces, ¡pruébalo, por favor!"
+              "text": "Entonces, ¡pruébalo, por favor!",
+              "speakerX": 23
             },
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Está bien, pero necesito que te apartes."
+              "text": "Está bien, pero necesito que te apartes.",
+              "speakerX": 84
             }
           ]
         }
@@ -382,7 +393,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Yo lo hago, gracias."
+              "text": "Yo lo hago, gracias.",
+              "speakerX": 23
             }
           ]
         }
@@ -410,7 +422,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¡Buen trabajo, amigo! ¡Funcionó!"
+              "text": "¡Buen trabajo, amigo! ¡Funcionó!",
+              "speakerX": 30
             }
           ]
         }
@@ -438,12 +451,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "ECO, ¿qué fue lo que pasó anoche con SCRATCH?"
+              "text": "ECO, ¿qué fue lo que pasó anoche con SCRATCH?",
+              "speakerX": 35
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "SCRATCH fue mi primer discípulo."
+              "text": "SCRATCH fue mi primer discípulo.",
+              "speakerX": 69
             }
           ]
         }
@@ -471,12 +486,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Entonces, ¿por qué te odia tanto?"
+              "text": "Entonces, ¿por qué te odia tanto?",
+              "speakerX": 21
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Me culpa por la muerte de sus padres."
+              "text": "Me culpa por la muerte de sus padres.",
+              "speakerX": 70
             }
           ]
         }
@@ -504,12 +521,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Y tiene razón?"
+              "text": "¿Y tiene razón?",
+              "speakerX": 15
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Aquella noche intenté protegerlo, pero él nunca lo entendió."
+              "text": "Aquella noche intenté protegerlo, pero él nunca lo entendió.",
+              "speakerX": 67
             }
           ]
         }
@@ -537,7 +556,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué haces tú aquí?"
+              "text": "¿Qué haces tú aquí?",
+              "speakerX": 30
             }
           ]
         }
@@ -565,7 +585,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Escucha, no tenemos mucho tiempo. Necesito hablar con él."
+              "text": "Escucha, no tenemos mucho tiempo. Necesito hablar con él.",
+              "speakerX": 62
             }
           ]
         }
@@ -593,12 +614,14 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Lo siento, ECO. No pude controlar a SCRATCH anoche."
+              "text": "Lo siento, ECO. No pude controlar a SCRATCH anoche.",
+              "speakerX": 20
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No te preocupes, PADS. No es tu culpa."
+              "text": "No te preocupes, PADS. No es tu culpa.",
+              "speakerX": 55
             }
           ]
         }
@@ -626,7 +649,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Me enteré de que ayer Ilse estuvo recorriendo la ciudad y eso me preocupa."
+              "text": "Me enteré de que ayer Ilse estuvo recorriendo la ciudad y eso me preocupa.",
+              "speakerX": 19
             }
           ]
         }
@@ -654,7 +678,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "CUE, debes aprender a dominar el elemento tierra. ¡Vamos!"
+              "text": "CUE, debes aprender a dominar el elemento tierra. ¡Vamos!",
+              "speakerX": 54
             }
           ]
         }
@@ -682,12 +707,14 @@
             {
               "kind": "dialogue",
               "speaker": "FADER",
-              "text": "¡Espera! ¿Qué vas a hacer conmigo?"
+              "text": "¡Espera! ¿Qué vas a hacer conmigo?",
+              "speakerX": 42
             },
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Ya lo verás."
+              "text": "Ya lo verás.",
+              "speakerX": 87
             }
           ]
         }
@@ -737,7 +764,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "La tierra tiene su propia frecuencia. No intentes dominarla. Primero tienes que sentirla."
+              "text": "La tierra tiene su propia frecuencia. No intentes dominarla. Primero tienes que sentirla.",
+              "speakerX": 75
             }
           ]
         }
@@ -765,7 +793,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Y cómo encuentro esa frecuencia?"
+              "text": "¿Y cómo encuentro esa frecuencia?",
+              "speakerX": 44
             }
           ]
         }
@@ -793,7 +822,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Escucha su vibración. Observa bien, CUE."
+              "text": "Escucha su vibración. Observa bien, CUE.",
+              "speakerX": 78
             }
           ]
         }
@@ -821,7 +851,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Por ahora, usa tus auriculares. Te ayudarán a encontrar la frecuencia."
+              "text": "Por ahora, usa tus auriculares. Te ayudarán a encontrar la frecuencia.",
+              "speakerX": 38
             }
           ]
         }
@@ -871,7 +902,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "A eso me refiero."
+              "text": "A eso me refiero.",
+              "speakerX": 60
             }
           ]
         }

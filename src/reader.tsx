@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState} from 'react'
-import type {Dispatch, SetStateAction} from 'react'
+import type {CSSProperties, Dispatch, SetStateAction} from 'react'
 import {Link, useSearchParams, useNavigate, useParams} from 'react-router-dom'
 import {available, episodes, media} from './content'
 import type {Episode, Page} from './content'
@@ -22,7 +22,13 @@ function ReadingPage({page, eager}: {page: Page; eager: boolean}) {
       const spoken = panel.lines.filter(line => line.kind === 'dialogue' || line.kind === 'broadcast')
       if (!spoken.length) return null
       return <div key={panel.id} className={overlay ? 'panel overlay' : 'panel'} style={overlay ? {left: panel.x + '%', top: panel.y + '%', width: panel.width + '%', minHeight: panel.height + '%'} : undefined}>
-        {spoken.map((line, i) => <p key={i} className={line.kind}>{line.speaker && <strong>{line.speaker}</strong>}{line.text}</p>)}
+        {spoken.map((line, i) => {
+          const x = line.speakerX
+          const position = x == null ? undefined : {'--speaker-x': x + 'cqi'} as CSSProperties
+          return <p key={i} className={line.kind} data-voice={x === null ? 'offscreen' : x === undefined ? undefined : 'visible'} style={position}>
+            {line.speaker && <strong>{line.speaker}</strong>}{line.text}
+          </p>
+        })}
       </div>
     })}
   </figure>

@@ -118,5 +118,24 @@ button:disabled{opacity:.45;cursor:default}
 .stream.vertical .page-holder:last-child { min-height: 100%; }
 .stream.horizontal.fit-page { touch-action: pan-y pinch-zoom; }
 .reader .script-page .panel .dialogue { margin: 0; }
-.reader .script-page .panel .dialogue + .dialogue { justify-self: end; }
-.reader .script-page .panel .dialogue + .dialogue::after { display: none; }
+
+/* Anchor each balloon to the speaker's horizontal position in this shot. */
+.reader .script-page { container-type: inline-size; }
+.reader .script-page .panel {
+  --inset: clamp(.85rem, 4vw, 2rem);
+  padding-inline: var(--inset);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.script-page .panel [data-voice="visible"] {
+  --anchor: calc(var(--speaker-x) - var(--inset));
+  --space: calc(100cqi - 2 * var(--inset));
+  --shift: clamp(0px, var(--anchor) - 50%, var(--space) - 100%);
+  justify-self: start;
+  transform: translateX(var(--shift));
+}
+.script-page .panel [data-voice="visible"]::after {
+  left: clamp(1em, var(--anchor) - var(--shift) - .27em, 100% - 1.54em);
+}
+.script-page .panel [data-voice="offscreen"] { justify-self: center; }
+.script-page .panel [data-voice="offscreen"]::after { display: none; }

@@ -120,7 +120,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Jugando a las escondidas?"
+              "text": "¿Jugando a las escondidas?",
+              "speakerX": 83
             }
           ]
         }
@@ -148,12 +149,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Dónde están tus auriculares?"
+              "text": "¿Dónde están tus auriculares?",
+              "speakerX": 64
             },
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¡Mi mochila!"
+              "text": "¡Mi mochila!",
+              "speakerX": 13
             }
           ]
         }
@@ -181,7 +184,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Buscabas esto?"
+              "text": "¿Buscabas esto?",
+              "speakerX": 70
             }
           ]
         }
@@ -209,7 +213,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Gracias, ECO. No sé qué haría sin ti."
+              "text": "Gracias, ECO. No sé qué haría sin ti.",
+              "speakerX": 25
             }
           ]
         }
@@ -237,7 +242,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Para empezar, dejar de llamar tanto la atención."
+              "text": "Para empezar, dejar de llamar tanto la atención.",
+              "speakerX": null
             }
           ]
         }
@@ -265,7 +271,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Por qué me persiguen con tanta insistencia esta vez?"
+              "text": "¿Por qué me persiguen con tanta insistencia esta vez?",
+              "speakerX": 30
             }
           ]
         }
@@ -293,7 +300,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Tus ojos, CUE. No es seguro que andes por Austral con esa apariencia."
+              "text": "Tus ojos, CUE. No es seguro que andes por Austral con esa apariencia.",
+              "speakerX": 71
             }
           ]
         }
@@ -321,7 +329,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Simula que sigues conectado a OMNIA. Así podrás pasar desapercibido."
+              "text": "Simula que sigues conectado a OMNIA. Así podrás pasar desapercibido.",
+              "speakerX": null
             }
           ]
         }
@@ -349,7 +358,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Quiero que me traigas a CUE. CROSS FADER se encargará de distraerlo."
+              "text": "Quiero que me traigas a CUE. CROSS FADER se encargará de distraerlo.",
+              "speakerX": 30
             }
           ]
         }
@@ -487,7 +497,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "¿Por qué CUE obtuvo esa fuerza? ¿De dónde la sacó?"
+              "text": "¿Por qué CUE obtuvo esa fuerza? ¿De dónde la sacó?",
+              "speakerX": 48
             }
           ]
         }
@@ -515,7 +526,8 @@
             {
               "kind": "dialogue",
               "speaker": "OMNIA",
-              "text": "Energía oscura detectada. Origen emocional, envidia."
+              "text": "Energía oscura detectada. Origen emocional, envidia.",
+              "speakerX": null
             }
           ]
         }
@@ -543,7 +555,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "Interesante. Localiza su origen."
+              "text": "Interesante. Localiza su origen.",
+              "speakerX": 36
             }
           ]
         }
@@ -571,7 +584,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Ahora prueba con esto."
+              "text": "Ahora prueba con esto.",
+              "speakerX": 21
             }
           ]
         }
@@ -599,7 +613,8 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "Tienen que hacer más que eso para vencerme."
+              "text": "Tienen que hacer más que eso para vencerme.",
+              "speakerX": 62
             }
           ]
         }
@@ -627,7 +642,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "Los iría a ayudar, pero no es mi batalla."
+              "text": "Los iría a ayudar, pero no es mi batalla.",
+              "speakerX": 46
             }
           ]
         }
@@ -655,7 +671,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Vamos, CUE. Déjame ayudarte."
+              "text": "Vamos, CUE. Déjame ayudarte.",
+              "speakerX": 47
             }
           ]
         }
@@ -683,7 +700,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Qué haces aquí?"
+              "text": "¿Qué haces aquí?",
+              "speakerX": 32
             }
           ]
         }
@@ -711,12 +729,14 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Pero ¿qué haces? ¡Suéltame!"
+              "text": "Pero ¿qué haces? ¡Suéltame!",
+              "speakerX": 49
             },
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Debo llevarte con Ilse."
+              "text": "Debo llevarte con Ilse.",
+              "speakerX": 21
             }
           ]
         }
@@ -744,7 +764,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¡PLAY, ayúdame!"
+              "text": "¡PLAY, ayúdame!",
+              "speakerX": 40
             }
           ]
         }
@@ -772,7 +793,8 @@
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Yo me voy de aquí."
+              "text": "Yo me voy de aquí.",
+              "speakerX": 34
             }
           ]
         }
@@ -800,7 +822,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "¿Dónde estabas?"
+              "text": "¿Dónde estabas?",
+              "speakerX": 31
             }
           ]
         }
@@ -828,7 +851,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Haciéndome invencible."
+              "text": "Haciéndome invencible.",
+              "speakerX": 53
             }
           ]
         }
@@ -856,7 +880,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Voy a ayudar a ECO."
+              "text": "Voy a ayudar a ECO.",
+              "speakerX": 59
             }
           ]
         }
@@ -884,7 +909,8 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "Baja, hablemos. Tú no eres la misma de siempre."
+              "text": "Baja, hablemos. Tú no eres la misma de siempre.",
+              "speakerX": 21
             }
           ]
         }
@@ -912,7 +938,8 @@
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Me aburre hablar."
+              "text": "Me aburre hablar.",
+              "speakerX": 68
             }
           ]
         }
@@ -940,12 +967,14 @@
             {
               "kind": "dialogue",
               "speaker": "SCRATCH",
-              "text": "No quiero pelear contigo, PADS."
+              "text": "No quiero pelear contigo, PADS.",
+              "speakerX": 37
             },
             {
               "kind": "dialogue",
               "speaker": "PADS",
-              "text": "Entonces será más fácil."
+              "text": "Entonces será más fácil.",
+              "speakerX": 85
             }
           ]
         }
@@ -995,7 +1024,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Recuerda el entrenamiento. Concéntrate."
+              "text": "Recuerda el entrenamiento. Concéntrate.",
+              "speakerX": 9
             }
           ]
         }
@@ -1023,12 +1053,14 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Necesito tu ayuda. Utiliza el elemento tierra."
+              "text": "Necesito tu ayuda. Utiliza el elemento tierra.",
+              "speakerX": 23
             },
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Lo intentaré."
+              "text": "Lo intentaré.",
+              "speakerX": 82
             }
           ]
         }
@@ -1100,7 +1132,8 @@
             {
               "kind": "dialogue",
               "speaker": "CROSS FADER",
-              "text": "¡No entiendes nada sobre el poder!"
+              "text": "¡No entiendes nada sobre el poder!",
+              "speakerX": 65
             }
           ]
         }
@@ -1128,7 +1161,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "¿Esa voz? ¡Sigue vivo! ¡Vamos por él!"
+              "text": "¿Esa voz? ¡Sigue vivo! ¡Vamos por él!",
+              "speakerX": 25
             }
           ]
         }
@@ -1156,7 +1190,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "No, CUE. Ya es suficiente por hoy."
+              "text": "No, CUE. Ya es suficiente por hoy.",
+              "speakerX": 71
             }
           ]
         }
@@ -1184,17 +1219,20 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "¿Dónde está PLAY?"
+              "text": "¿Dónde está PLAY?",
+              "speakerX": 76
             },
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "No lo sé. Se fue asustado."
+              "text": "No lo sé. Se fue asustado.",
+              "speakerX": 26
             },
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "CUE, no te lo dije, pero tengo un mal presentimiento sobre él."
+              "text": "CUE, no te lo dije, pero tengo un mal presentimiento sobre él.",
+              "speakerX": 76
             }
           ]
         }
@@ -1222,7 +1260,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "ECO, PLAY es mi mejor amigo. Tranquilo, voy a hablar con él."
+              "text": "ECO, PLAY es mi mejor amigo. Tranquilo, voy a hablar con él.",
+              "speakerX": 34
             }
           ]
         }
@@ -1250,7 +1289,8 @@
             {
               "kind": "dialogue",
               "speaker": "CUE",
-              "text": "Vi a SCRATCH en segunda fase sin tener los auriculares puestos. ¿Cómo es posible?"
+              "text": "Vi a SCRATCH en segunda fase sin tener los auriculares puestos. ¿Cómo es posible?",
+              "speakerX": 33
             }
           ]
         }
@@ -1278,7 +1318,8 @@
             {
               "kind": "dialogue",
               "speaker": "ECO",
-              "text": "Los auriculares son un medio para canalizar las frecuencias, CUE. Pero no son la única forma de entrar en otra fase."
+              "text": "Los auriculares son un medio para canalizar las frecuencias, CUE. Pero no son la única forma de entrar en otra fase.",
+              "speakerX": 71
             }
           ]
         }
@@ -1306,12 +1347,14 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "¿Por qué huyes, PLAY?"
+              "text": "¿Por qué huyes, PLAY?",
+              "speakerX": 76
             },
             {
               "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "¿Tú? ¿Qué haces aquí?"
+              "text": "¿Tú? ¿Qué haces aquí?",
+              "speakerX": 32
             }
           ]
         }
@@ -1339,7 +1382,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "He visto lo que ha ocurrido. Debe ser frustrante sentirse tan inferior."
+              "text": "He visto lo que ha ocurrido. Debe ser frustrante sentirse tan inferior.",
+              "speakerX": 74
             }
           ]
         }
@@ -1367,7 +1411,8 @@
             {
               "kind": "dialogue",
               "speaker": "ILSE",
-              "text": "¿Y si te dijera que puedes ser mucho más poderoso que él?"
+              "text": "¿Y si te dijera que puedes ser mucho más poderoso que él?",
+              "speakerX": 61
             }
           ]
         }
