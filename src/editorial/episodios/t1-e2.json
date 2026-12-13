@@ -315,8 +315,12 @@
     {
       "id": "toma-2240",
       "sourceSeconds": 224,
-      "image": null,
-      "alt": "CUE observa la demostración.",
+      "image": {
+        "webp": "media/fotogramas/e2-2215-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE mira sus manos con asombro.",
       "panels": [
         {
           "id": "02-12",
@@ -330,19 +334,24 @@
               "kind": "dialogue",
               "speaker": "CUE",
               "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?",
-              "speakerX": null
+              "speakerX": 57
             }
           ]
         }
       ],
       "audio": [],
-      "startsSpread": true
+      "startsSpread": true,
+      "notes": "Fotograma de apoyo del segundo 221.5."
     },
     {
       "id": "plano-47",
       "sourceSeconds": 228,
-      "image": null,
-      "alt": "ECO detiene a CUE.",
+      "image": {
+        "webp": "media/fotogramas/e2-2065-original.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO se inclina hacia CUE, que lo mira desde su asiento.",
       "panels": [
         {
           "id": "02-13",
@@ -356,12 +365,13 @@
               "kind": "dialogue",
               "speaker": "ECO",
               "text": "No tan rápido, niño.",
-              "speakerX": null
+              "speakerX": 34
             }
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "notes": "Fotograma de apoyo del segundo 206.5."
     },
     {
       "id": "toma-2460",
