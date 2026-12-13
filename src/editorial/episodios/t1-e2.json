@@ -315,11 +315,7 @@
     {
       "id": "toma-2240",
       "sourceSeconds": 224,
-      "image": {
-        "webp": "media/fotogramas/e2-2240-original.webp",
-        "width": 1920,
-        "height": 1080
-      },
+      "image": null,
       "alt": "CUE observa la demostración.",
       "panels": [
         {
@@ -334,7 +330,7 @@
               "kind": "dialogue",
               "speaker": "CUE",
               "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?",
-              "speakerX": 74
+              "speakerX": null
             }
           ]
         }
@@ -345,11 +341,7 @@
     {
       "id": "plano-47",
       "sourceSeconds": 228,
-      "image": {
-        "webp": "media/fotogramas/e2-2280-original.webp",
-        "width": 1920,
-        "height": 1080
-      },
+      "image": null,
       "alt": "ECO detiene a CUE.",
       "panels": [
         {
@@ -364,7 +356,7 @@
               "kind": "dialogue",
               "speaker": "ECO",
               "text": "No tan rápido, niño.",
-              "speakerX": 31
+              "speakerX": null
             }
           ]
         }
