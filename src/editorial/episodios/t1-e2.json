@@ -6,7 +6,7 @@
   "synopsis": "En el refugio, ECO le muestra a CUE qué tienen en común la música y los recuerdos que OMNIA intenta borrar.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e2-990-original.webp",
+    "webp": "media/fotogramas/e2-1680-original.webp",
     "width": 1920,
     "height": 1080
   },
@@ -38,7 +38,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-1040",
@@ -96,7 +97,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-25",
@@ -154,7 +156,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-32",
@@ -212,7 +215,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-1790",
@@ -276,7 +280,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2020",
@@ -334,7 +339,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-47",
@@ -398,7 +404,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2610",
@@ -456,7 +463,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-56",
@@ -514,7 +522,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3130",
@@ -543,7 +552,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3170",
@@ -630,7 +640,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3410",
@@ -688,7 +699,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-74",
@@ -746,7 +758,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-81",
@@ -775,7 +788,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-84",

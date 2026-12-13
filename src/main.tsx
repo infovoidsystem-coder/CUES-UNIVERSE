@@ -12,13 +12,13 @@ const episodeName = (episode: Episode) => episode.title ?? 'Título pendiente'
 const readerLink = (id: string) => '/leer/' + id
 
 function EpisodeCard({episode}: {episode: Episode}) {
-  return <article className="episode">
+  return <article className="episode episode-link">
     {episode.cover ? <Artwork art={episode.cover} alt={'Portada de ' + episodeName(episode)}/> : <div className="cover"><span>Portada pendiente</span></div>}
     <div className="episode-body">
-      <small>Episodio {episode.number} · {episode.status.replaceAll('-', ' ')}</small>
+      <small>Episodio {String(episode.number).padStart(2, '0')} · {episode.pages.length} viñetas</small>
       <h3>{episodeName(episode)}</h3>
       {episode.synopsis && <p>{episode.synopsis}</p>}
-      {available(episode) && <Link to={readerLink(episode.id)}>Leer episodio →</Link>}
+      {available(episode) && <Link aria-label={'Leer ' + episodeName(episode)} to={readerLink(episode.id)}>Leer episodio →</Link>}
     </div>
   </article>
 }
@@ -32,23 +32,30 @@ function SeasonLinks() {
   </Link>)}</div>
 }
 function Home({last}: {last?: string}) {
-  const released = episodes.filter(e => e.status === 'publicado' && available(e)).at(-1)
-  const preview = episodes.find(available)
+  const issue = episodes.filter(e => e.season === 1 && available(e))
+  const resume = episodes.find(e => e.id === last && available(e))
   return <>
-    <section className="hero">
-      <div className="hero-copy">
-        <small>CUE’S UNIVERSE <span aria-hidden="true">/</span> MANGA DIGITAL</small>
-        <h1>AUSTRAL<span>.</span></h1>
-        <p>En una ciudad donde OMNIA controla la memoria y la percepción, CUE descubre en la música una forma de recuperar su autonomía.</p>
-        <div className="actions">
-          <Link className="primary" to={seasonStart(1)}>Empezar temporada 1</Link>
-          {last && <Link className="outline" to={readerLink(last) + '?continuar=1'}>Continuar leyendo</Link>}
-          <Link className="outline" to="/biblioteca">Explorar biblioteca</Link>
+    <section className="issue-cover">
+      <div className="cover-art" />
+      <div className="issue-inner">
+        <div className="edition"><span>Temporada 01 &nbsp; / &nbsp; Tierra</span><span>Vol. 01</span></div>
+        <div className="cover-copy">
+          <div className="kicker">Cue’s Universe</div>
+          <h1>AUSTRAL</h1>
+          <p>OMNIA controla los recuerdos de toda una ciudad. En la música, CUE encuentra una forma de romper la conexión.</p>
+          <div className="actions">
+            <Link className="primary" to={seasonStart(1)}>Leer desde el inicio <span>→</span></Link>
+            {resume && <Link className="outline" to={readerLink(resume.id) + '?continuar=1'}>Continuar · Ep. {resume.number}</Link>}
+          </div>
         </div>
+        <div className="byline">Por Santiago Silberstein</div>
       </div>
     </section>
+    <section className="layout contents">
+      <div className="section-heading"><h2>Sumario</h2><Link to="/biblioteca">Ver biblioteca ↗</Link></div>
+      <div className="grid">{issue.map(e => <EpisodeCard key={e.id} episode={e}/>)}</div>
+    </section>
     <section className="layout"><h2>Temporadas</h2><SeasonLinks/></section>
-    {(released ?? preview) && <section className="layout"><h2>{released ? 'Último episodio' : 'Vista previa editorial'}</h2><div className="grid"><EpisodeCard episode={(released ?? preview)!}/></div></section>}
   </>
 }
 function Library() {
@@ -90,7 +97,7 @@ function App() {
   const [progress, setProgress] = useState(load)
   useEffect(() => save(progress), [progress])
   return <HashRouter>
-    <header className="top"><Link to="/" className="brand">A<span>.</span> AUSTRAL</Link>
+    <header className="top"><Link to="/" className="brand"><span className="mark" aria-hidden="true"/> AUSTRAL</Link>
       <nav aria-label="Navegación principal">{[['/','Inicio'],['/biblioteca','Biblioteca'],['/personajes','Personajes'],['/universo','Universo'],['/acerca','Acerca de']].map(([url,label]) => <NavLink end={url === '/'} to={url} key={url}>{label}</NavLink>)}</nav>
     </header>
     <main><Routes>

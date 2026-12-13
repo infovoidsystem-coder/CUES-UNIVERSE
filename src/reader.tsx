@@ -3,7 +3,7 @@ import type {CSSProperties, Dispatch, SetStateAction} from 'react'
 import {Link, useSearchParams, useNavigate, useParams} from 'react-router-dom'
 import {available, episodes, media} from './content'
 import type {Episode, Page} from './content'
-import type {Progress} from './progress'
+import type {Mode, Progress} from './progress'
 import {Artwork} from './artwork'
 
 type Props = {progress: Progress; update: Dispatch<SetStateAction<Progress>>}
@@ -33,6 +33,16 @@ function ReadingPage({page, eager}: {page: Page; eager: boolean}) {
     })}
   </figure>
 }
+function magazinePages(pages: Page[]) {
+  const spreads: number[][] = []
+  pages.forEach((page, index) => {
+    const previous = spreads.at(-1)
+    if (!previous || page.startsSpread || previous.length === 2) spreads.push([index])
+    else previous.push(index)
+  })
+  return spreads
+}
+
 function Chapter({episode, progress, update}: Props & {episode: Episode}) {
   const navigate = useNavigate()
   const [params] = useSearchParams()
@@ -45,7 +55,11 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
   currentIndex.current = index
   const touch = useRef<{x: number; y: number} | null>(null)
   const vertical = progress.mode === 'vertical'
-  const last = episode.pages.length - 1
+  const magazine = progress.mode === 'revista'
+  const groups = magazine ? magazinePages(episode.pages) : episode.pages.map((_, i) => [i])
+  const groupIndex = groups.findIndex(group => group.includes(index))
+  const last = groups.length - 1
+  const visible = groups[groupIndex]
   const page = episode.pages[index]
   const nextEpisode = episodes.find(item => item.season === episode.season && item.number === episode.number + 1 && available(item))
   useEffect(() => {
@@ -78,9 +92,9 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
   }, [vertical, episode])
   useEffect(() => {
     if (!vertical) stream.current?.scrollTo(0, 0)
-  }, [index, vertical])
+  }, [index, vertical, magazine])
   function move(offset: number) {
-    const next = Math.min(last, Math.max(0, currentIndex.current + offset))
+    const next = groups[Math.min(last, Math.max(0, groupIndex + offset))][0]
     if (vertical && stream.current) {
       const target = stream.current.querySelector<HTMLElement>('[data-page="' + next + '"]')
       if (target) stream.current.scrollTop = target.offsetTop
@@ -107,12 +121,19 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
         </select>
       </label>
       <div className="controls">
-        <button onClick={() => {setZoom(1); update(old => ({...old, mode: vertical ? 'horizontal' : 'vertical'}))}}>{vertical ? 'Cambiar a horizontal' : 'Cambiar a vertical'}</button>
+        <select aria-label="Formato de lectura" value={progress.mode} onChange={event => {
+          const mode = event.target.value as Mode
+          setZoom(1)
+          update(old => ({...old, mode}))
+        }}>
+          <option value="revista">Revista</option>
+          <option value="horizontal">Viñeta individual</option>
+          <option value="vertical">Vertical</option>
+        </select>
         <button disabled={zoom <= 1} onClick={() => setZoom(value => Math.max(1, value - .25))} aria-label="Alejar">−</button>
         <button disabled={zoom >= 2} onClick={() => setZoom(value => Math.min(2, value + .25))} aria-label="Acercar">+</button>
         {document.fullscreenEnabled && <button onClick={fullScreen}>Pantalla completa</button>}
       </div>
-      {episode.status === 'vista-previa' && <small>Edición en desarrollo · Páginas ilustradas y guion de manga</small>}
       {notice && <small role="status">{notice}</small>}
     </header>
     <div className={'stream ' + (vertical ? 'vertical' : zoom === 1 ? 'horizontal fit-page' : 'horizontal')} ref={stream}
@@ -127,15 +148,22 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
         const dy = event.changedTouches[0].clientY - start.y
         if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1)
       }}>
-      {(vertical ? episode.pages : [page]).map((item,i) => <div className="page-holder" style={{width: (zoom * 100) + '%'}} key={item.id} data-page={vertical ? i : index}><ReadingPage page={item} eager={item.id === page.id}/></div>)}
+      {magazine ? <article className="spread" key={groupIndex} style={{width: zoom * 100 + '%'}}>
+        <div className="folio"><span>AUSTRAL &nbsp; / &nbsp; {episode.title}</span><b>{String(groupIndex + 1).padStart(2, '0')}</b></div>
+        <div className="spread-art">
+          {visible.map(i => <ReadingPage key={episode.pages[i].id} page={episode.pages[i]} eager/>)}
+        </div>
+      </article> : (vertical ? episode.pages : [page]).map((item,i) => <div className="page-holder" style={{width: (zoom * 100) + '%'}} key={item.id} data-page={vertical ? i : index}><ReadingPage page={item} eager={item.id === page.id}/></div>)}
     </div>
     <footer className="reader-footer">
-      <button disabled={!index} onClick={() => move(-1)}>← Anterior</button>
-      <select aria-label="Ir a escena" value={index} onChange={event => move(Number(event.target.value) - currentIndex.current)}>{episode.pages.map((scene, i) => <option key={scene.id} value={i}>Escena {i + 1} / {episode.pages.length}</option>)}</select>
-      {index === last && nextEpisode
+      <button disabled={!groupIndex} onClick={() => move(-1)}>← Anterior</button>
+      <select aria-label={magazine ? 'Ir a página' : 'Ir a escena'} value={groupIndex} onChange={event => move(Number(event.target.value) - groupIndex)}>
+        {groups.map(([first], i) => <option key={episode.pages[first].id} value={i}>{magazine ? 'Pág.' : 'Escena'} {i + 1} / {groups.length}</option>)}
+      </select>
+      {groupIndex === last && nextEpisode
         ? <Link className="outline" to={'/leer/' + nextEpisode.id}>Episodio {nextEpisode.number} →</Link>
-        : <button disabled={index === last} onClick={() => move(1)}>Siguiente →</button>}
-      {index === last && episode.status === 'publicado' && <button disabled={progress.completed.includes(episode.id)} onClick={() => update(old => ({...old, completed: [...old.completed, episode.id]}))}>{progress.completed.includes(episode.id) ? 'Completado' : 'Marcar como leído'}</button>}
+        : <button disabled={groupIndex === last} onClick={() => move(1)}>Siguiente →</button>}
+      {groupIndex === last && episode.status === 'publicado' && <button disabled={progress.completed.includes(episode.id)} onClick={() => update(old => ({...old, completed: [...old.completed, episode.id]}))}>{progress.completed.includes(episode.id) ? 'Completado' : 'Marcar como leído'}</button>}
     </footer>
   </section>
 }

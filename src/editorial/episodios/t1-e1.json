@@ -6,7 +6,7 @@
   "synopsis": "En plena persecución, CUE recuerda la noche en que un desconocido lo sacó de su casa.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e1-1300-original.webp",
+    "webp": "media/fotogramas/e1-1380-original.webp",
     "width": 1920,
     "height": 1080
   },
@@ -31,7 +31,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-27",
@@ -82,7 +83,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-36",
@@ -111,7 +113,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-44",
@@ -140,7 +143,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2320",
@@ -198,7 +202,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-50",
@@ -249,7 +254,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-55",
@@ -307,7 +313,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2900",
@@ -358,7 +365,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-63",
@@ -451,7 +459,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3480",
@@ -509,7 +518,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3830",
@@ -567,7 +577,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     }
   ],
   "video": "https://youtu.be/dYooVwWD1AU"

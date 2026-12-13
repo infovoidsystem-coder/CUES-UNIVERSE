@@ -6,7 +6,7 @@
   "synopsis": "Después de la prueba, CUE vuelve a su trabajo y le pregunta a PLAY si alguna vez hicieron música juntos.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e3-980-original.webp",
+    "webp": "media/fotogramas/e3-4180-original.webp",
     "width": 1920,
     "height": 1080
   },
@@ -38,7 +38,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-1030",
@@ -96,7 +97,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-24",
@@ -140,7 +142,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-31",
@@ -198,7 +201,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-40",
@@ -227,7 +231,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2060",
@@ -285,7 +290,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2360",
@@ -314,7 +320,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-50",
@@ -371,7 +378,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2700",
@@ -400,7 +408,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-55",
@@ -458,7 +467,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-58",
@@ -516,7 +526,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3050",
@@ -545,7 +556,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3120",
@@ -609,7 +621,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-67",
@@ -638,7 +651,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3450",
@@ -696,7 +710,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3660",
@@ -754,7 +769,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-76",
@@ -824,7 +840,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-79",
@@ -888,7 +905,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-4090",
@@ -939,7 +957,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     }
   ],
   "video": "https://youtu.be/YiTU6v4brb4"

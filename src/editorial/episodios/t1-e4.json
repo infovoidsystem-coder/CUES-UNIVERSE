@@ -6,7 +6,7 @@
   "synopsis": "PLAY pone a prueba su dispositivo para salvar a ECO. Ilse visita a FADER y PADS llega al taller con una advertencia.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e4-970-original.webp",
+    "webp": "media/fotogramas/e4-3150-original.webp",
     "width": 1920,
     "height": 1080
   },
@@ -31,7 +31,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-21",
@@ -75,7 +76,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-25",
@@ -133,7 +135,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-29",
@@ -191,7 +194,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-32",
@@ -255,7 +259,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-1730",
@@ -313,7 +318,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-1930",
@@ -370,7 +376,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-44",
@@ -428,7 +435,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2330",
@@ -498,7 +506,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2490",
@@ -562,7 +571,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2640",
@@ -626,7 +636,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2790",
@@ -684,7 +695,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-58",
@@ -719,7 +731,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-60",
@@ -770,7 +783,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3150",
@@ -828,7 +842,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3380",
@@ -879,7 +894,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "plano-73",
@@ -930,7 +946,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3800",
