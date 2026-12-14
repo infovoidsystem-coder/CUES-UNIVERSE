@@ -346,11 +346,11 @@
       "id": "plano-47",
       "sourceSeconds": 228,
       "image": {
-        "webp": "media/fotogramas/e2-natural.webp",
-        "width": 1672,
+        "webp": "media/fotogramas/e2-pausa.webp",
+        "width": 1671,
         "height": 941
       },
-      "alt": "ECO levanta la mano para que CUE espere.",
+      "alt": "ECO baja la mano sobre la consola y le pide a CUE que espere.",
       "panels": [
         {
           "id": "02-13",
