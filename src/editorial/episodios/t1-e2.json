@@ -544,9 +544,9 @@
       "id": "plano-59",
       "sourceSeconds": 293,
       "image": {
-        "webp": "media/fotogramas/e2-2930-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-estudio-293-3d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "ECO observa los elementos.",
       "panels": [
@@ -574,9 +574,9 @@
       "id": "toma-3130",
       "sourceSeconds": 313,
       "image": {
-        "webp": "media/fotogramas/e2-3130-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-estudio-313-3d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "PLAY llama desde afuera.",
       "panels": [
@@ -604,9 +604,9 @@
       "id": "toma-3170",
       "sourceSeconds": 317,
       "image": {
-        "webp": "media/fotogramas/e2-3170-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-estudio-317-3d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "CUE reconoce la voz.",
       "panels": [
@@ -633,9 +633,9 @@
       "id": "toma-3200",
       "sourceSeconds": 320,
       "image": {
-        "webp": "media/fotogramas/e2-3200-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-estudio-320-3d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "ECO se prepara para abrir.",
       "panels": [
