@@ -349,9 +349,9 @@
       "id": "plano-61",
       "sourceSeconds": 309,
       "image": {
-        "webp": "media/fotogramas/e1-3090-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e1-refugio-12-2d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "Los dos atraviesan el bosque.",
       "panels": [
@@ -372,9 +372,9 @@
       "id": "plano-63",
       "sourceSeconds": 322,
       "image": {
-        "webp": "media/fotogramas/e1-3220-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e1-refugio-13-2d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "CUE descubre la entrada al refugio.",
       "panels": [
@@ -401,9 +401,9 @@
       "id": "toma-3250",
       "sourceSeconds": 325,
       "image": {
-        "webp": "media/fotogramas/e1-3250-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e1-refugio-14-2d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "ECO abre el refugio.",
       "panels": [
@@ -430,9 +430,9 @@
       "id": "plano-67",
       "sourceSeconds": 339,
       "image": {
-        "webp": "media/fotogramas/e1-3390-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e1-refugio-15-2d.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "ECO junto a la bajada.",
       "panels": [
@@ -466,11 +466,11 @@
       "id": "toma-3480",
       "sourceSeconds": 348,
       "image": {
-        "webp": "media/fotogramas/e1-3480-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e1-refugio-16-2d.webp",
+        "width": 1672,
+        "height": 941
       },
-      "alt": "ECO desciende.",
+      "alt": "ECO invita a CUE a acompañarlo junto al pozo.",
       "panels": [
         {
           "id": "01-17",
@@ -484,7 +484,7 @@
               "kind": "dialogue",
               "speaker": "ECO",
               "text": "Vamos, acompáñame. Hay mucho que debes conocer.",
-              "speakerX": 84
+              "speakerX": 73
             }
           ]
         }
