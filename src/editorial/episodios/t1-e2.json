@@ -346,7 +346,7 @@
       "id": "plano-47",
       "sourceSeconds": 228,
       "image": {
-        "webp": "media/fotogramas/e2-eco-1-2d.webp",
+        "webp": "media/fotogramas/e2-natural.webp",
         "width": 1672,
         "height": 941
       },
@@ -375,9 +375,9 @@
       "id": "toma-2460",
       "sourceSeconds": 246,
       "image": {
-        "webp": "media/fotogramas/e2-2460-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-b2460.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "ECO indica cómo preparar las bandejas.",
       "panels": [
@@ -411,9 +411,9 @@
       "id": "toma-2610",
       "sourceSeconds": 261,
       "image": {
-        "webp": "media/fotogramas/e2-2610-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e2-b2610.webp",
+        "width": 1672,
+        "height": 941
       },
       "alt": "CUE intenta mezclar.",
       "panels": [
@@ -792,6 +792,73 @@
       "startsSpread": true
     },
     {
+      "id": "prueba-399",
+      "sourceSeconds": 399.5,
+      "image": {
+        "webp": "media/fotogramas/e2-399.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO despliega los cables mientras CUE se ajusta los auriculares.",
+      "panels": [
+        {
+          "id": "02-prueba-399",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO despliega los cables mientras CUE se ajusta los auriculares.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "prueba-409",
+      "sourceSeconds": 409.5,
+      "image": {
+        "webp": "media/fotogramas/e2-409.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "Los cables sujetan a CUE en el aire mientras ECO concentra energía ámbar.",
+      "panels": [
+        {
+          "id": "02-prueba-409",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "Los cables sujetan a CUE en el aire mientras ECO concentra energía ámbar.",
+          "lines": []
+        }
+      ],
+      "audio": [],
+      "startsSpread": true
+    },
+    {
+      "id": "prueba-413",
+      "sourceSeconds": 413.5,
+      "image": {
+        "webp": "media/fotogramas/e2-413.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE golpea la pared durante la prueba.",
+      "panels": [
+        {
+          "id": "02-prueba-413",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE golpea la pared durante la prueba.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "plano-84",
       "sourceSeconds": 416,
       "image": {
@@ -811,7 +878,8 @@
           "lines": []
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     }
   ],
   "video": "https://youtu.be/U-oqqQNndBo"
