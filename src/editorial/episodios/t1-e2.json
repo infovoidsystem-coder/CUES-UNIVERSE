@@ -313,14 +313,59 @@
       "audio": []
     },
     {
+      "id": "fase-213",
+      "sourceSeconds": 213.5,
+      "image": {
+        "webp": "media/fotogramas/fase213.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO despliega sus cables y forma anillos ámbar frente a CUE.",
+      "panels": [
+        {
+          "id": "02-fase-213",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "ECO despliega sus cables y forma anillos ámbar frente a CUE.",
+          "lines": []
+        }
+      ],
+      "audio": [],
+      "startsSpread": true
+    },
+    {
+      "id": "fase-216",
+      "sourceSeconds": 216.5,
+      "image": {
+        "webp": "media/fotogramas/fase216.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE se mira las manos mientras ECO mantiene activos los anillos.",
+      "panels": [
+        {
+          "id": "02-fase-216",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE se mira las manos mientras ECO mantiene activos los anillos.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "toma-2240",
       "sourceSeconds": 224,
       "image": {
-        "webp": "media/fotogramas/e2-eco-0-2d.webp",
-        "width": 1672,
-        "height": 941
+        "webp": "media/fotogramas/fase220.webp",
+        "width": 1920,
+        "height": 1080
       },
-      "alt": "CUE observa los anillos de luz ámbar que ECO proyecta sobre las bandejas.",
+      "alt": "Partículas de luz recorren los brazos de CUE mientras examina sus manos.",
       "panels": [
         {
           "id": "02-12",
@@ -334,7 +379,7 @@
               "kind": "dialogue",
               "speaker": "CUE",
               "text": "¿Cómo haces eso? ¿Yo también puedo hacerlo?",
-              "speakerX": 85
+              "speakerX": 57
             }
           ]
         }
