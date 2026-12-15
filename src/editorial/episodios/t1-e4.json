@@ -974,7 +974,14 @@
           "width": 90,
           "height": 15,
           "description": "Ilse activa el prototipo.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ILSE",
+              "text": "Ahora eres CROSS FADER.",
+              "speakerX": 84
+            }
+          ]
         }
       ],
       "audio": [],
