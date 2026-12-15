@@ -132,6 +132,28 @@
       "startsSpread": true
     },
     {
+      "id": "cue-ascenso",
+      "sourceSeconds": 162.1,
+      "image": {
+        "webp": "media/fotogramas/e6-ascenso.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE toma la mano de ECO para levantarse.",
+      "panels": [
+        {
+          "id": "06-ascenso",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE toma la mano de ECO para levantarse.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "toma-1650",
       "sourceSeconds": 165,
       "image": {
@@ -154,12 +176,36 @@
               "speaker": "ECO",
               "text": "¿Dónde están tus auriculares?",
               "speakerX": 64
-            },
+            }
+          ]
+        }
+      ],
+      "audio": [],
+      "startsSpread": true
+    },
+    {
+      "id": "cue-reacciona",
+      "sourceSeconds": 167.65,
+      "image": {
+        "webp": "media/fotogramas/e6-reacciona.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE se toca las correas y se da cuenta de que le falta la mochila.",
+      "panels": [
+        {
+          "id": "06-reacciona",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE se toca las correas y se da cuenta de que le falta la mochila.",
+          "lines": [
             {
               "kind": "dialogue",
               "speaker": "CUE",
               "text": "¡Mi mochila!",
-              "speakerX": 13
+              "speakerX": 50
             }
           ]
         }
@@ -342,6 +388,28 @@
       ],
       "audio": [],
       "startsSpread": true
+    },
+    {
+      "id": "cue-ojos-omnia",
+      "sourceSeconds": 205.75,
+      "image": {
+        "webp": "media/fotogramas/e6-ojos-omnia.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "CUE abre los ojos, ahora blancos y sin pupilas, para simular que sigue conectado a OMNIA.",
+      "panels": [
+        {
+          "id": "06-ojos-omnia",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE abre los ojos, ahora blancos y sin pupilas, para simular que sigue conectado a OMNIA.",
+          "lines": []
+        }
+      ],
+      "audio": []
     },
     {
       "id": "toma-2210",
