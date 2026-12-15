@@ -630,6 +630,49 @@
       "audio": []
     },
     {
+      "id": "play-pasillo",
+      "image": {
+        "webp": "media/fotogramas/e2-play-pasillo-2d.webp",
+        "width": 1672,
+        "height": 941
+      },
+      "alt": "CUE y ECO se encaminan juntos hacia la salida del refugio.",
+      "panels": [
+        {
+          "id": "02-play-pasillo",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE y ECO se encaminan juntos hacia la salida del refugio.",
+          "lines": []
+        }
+      ],
+      "audio": [],
+      "startsSpread": true
+    },
+    {
+      "id": "play-puerta",
+      "image": {
+        "webp": "media/fotogramas/e2-play-puerta-2d.webp",
+        "width": 1672,
+        "height": 941
+      },
+      "alt": "CUE acompaña a ECO mientras se dispone a abrirle la puerta a PLAY.",
+      "panels": [
+        {
+          "id": "02-play-puerta",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "CUE acompaña a ECO mientras se dispone a abrirle la puerta a PLAY.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "toma-3200",
       "sourceSeconds": 320,
       "image": {

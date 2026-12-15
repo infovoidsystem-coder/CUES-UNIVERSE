@@ -117,7 +117,14 @@
           "width": 90,
           "height": 15,
           "description": "CUE lanza su ataque.",
-          "lines": []
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Eso lo veremos.",
+              "speakerX": 42
+            }
+          ]
         }
       ],
       "audio": []
