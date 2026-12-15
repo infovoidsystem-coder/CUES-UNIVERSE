@@ -311,9 +311,9 @@
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "PLAY",
-              "text": "Tengo un dispositivo experimental de regeneración, pero todavía no lo probé.",
-              "speakerX": 23
+              "speaker": "CUE",
+              "text": "Necesito tu ayuda.",
+              "speakerX": 56
             }
           ]
         }
@@ -323,13 +323,13 @@
     },
     {
       "id": "toma-1930",
-      "sourceSeconds": 193,
+      "sourceSeconds": 204,
       "image": {
-        "webp": "media/fotogramas/e4-1930-original.webp",
+        "webp": "media/fotogramas/e4-2040-original.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE sostiene a ECO.",
+      "alt": "PLAY presenta el dispositivo de regeneración junto a ECO herido.",
       "panels": [
         {
           "id": "04-13",
@@ -337,19 +337,13 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE sostiene a ECO.",
+          "description": "PLAY presenta el dispositivo de regeneración junto a ECO herido.",
           "lines": [
             {
               "kind": "dialogue",
-              "speaker": "CUE",
-              "text": "Entonces, ¡pruébalo, por favor!",
-              "speakerX": 23
-            },
-            {
-              "kind": "dialogue",
               "speaker": "PLAY",
-              "text": "Está bien, pero necesito que te apartes.",
-              "speakerX": 84
+              "text": "Tengo un dispositivo experimental de regeneración, pero todavía no lo probé.",
+              "speakerX": 73
             }
           ]
         }
@@ -358,13 +352,13 @@
     },
     {
       "id": "plano-41",
-      "sourceSeconds": 204,
+      "sourceSeconds": 201.6,
       "image": {
-        "webp": "media/fotogramas/e4-2040-original.webp",
-        "width": 1920,
-        "height": 1080
+        "webp": "media/fotogramas/e4-regeneracion-2016.webp",
+        "width": 3840,
+        "height": 2160
       },
-      "alt": "El dispositivo de PLAY se activa.",
+      "alt": "CUE le suplica a PLAY que pruebe el dispositivo.",
       "panels": [
         {
           "id": "04-14",
@@ -372,12 +366,48 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "El dispositivo de PLAY se activa.",
-          "lines": []
+          "description": "CUE le suplica a PLAY que pruebe el dispositivo.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "CUE",
+              "text": "Entonces, ¡pruébalo, por favor!",
+              "speakerX": 54
+            }
+          ]
         }
       ],
       "audio": [],
       "startsSpread": true
+    },
+    {
+      "id": "play-pide-espacio",
+      "sourceSeconds": 203.5,
+      "panels": [
+        {
+          "id": "04-play-pide-espacio",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "text": "Está bien, pero necesito que te apartes.",
+              "speakerX": 71
+            }
+          ],
+          "description": "PLAY mira a CUE y le pide que se aparte antes de intervenir."
+        }
+      ],
+      "audio": [],
+      "image": {
+        "webp": "media/fotogramas/e4-regeneracion-2035.webp",
+        "width": 3840,
+        "height": 2160
+      },
+      "alt": "PLAY mira a CUE y le pide que se aparte antes de intervenir."
     },
     {
       "id": "plano-44",
@@ -406,7 +436,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-2240",
