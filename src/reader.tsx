@@ -113,7 +113,9 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
     if (event.key === 'ArrowLeft') move(-1)
     if (event.key === 'ArrowRight') move(1)
   }}>
-    <header className="reader-bar"><Link to={'/biblioteca/' + episode.season}>← Biblioteca</Link><label className="episode-picker">
+    <header className="reader-bar">
+      <Link className="return-home" to="/">← Volver al inicio</Link>
+      <Link to={'/biblioteca/' + episode.season}>← Biblioteca</Link><label className="episode-picker">
         <span>Elegir episodio</span>
         <select value={episode.id} onChange={event => navigate('/leer/' + event.target.value)}>
           {episodes.filter(item => item.season === episode.season && available(item)).map(item =>

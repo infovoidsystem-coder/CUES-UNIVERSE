@@ -33,23 +33,28 @@ function SeasonLinks() {
   </Link>)}</div>
 }
 function Home({last}: {last?: string}) {
+  useEffect(() => { window.scrollTo(0, 0) }, [])
   const issue = episodes.filter(e => e.season === 1 && available(e))
   const resume = episodes.find(e => e.id === last && available(e))
   return <>
-    <section className="issue-cover">
-      <div className="cover-art" />
-      <div className="issue-inner">
-        <div className="edition"><span>Temporada 01 &nbsp; / &nbsp; Tierra</span><span>Vol. 01</span></div>
-        <div className="cover-copy">
-          <div className="kicker">Cue’s Universe</div>
-          <h1>AUSTRAL</h1>
-          <p>OMNIA controla los recuerdos de toda una ciudad. En la música, CUE encuentra una forma de romper la conexión.</p>
-          <div className="actions">
-            <Link className="primary" to={seasonStart(1)}>Leer desde el inicio <span>→</span></Link>
-            {resume && <Link className="outline" to={readerLink(resume.id) + '?continuar=1'}>Continuar · Ep. {resume.number}</Link>}
-          </div>
-        </div>
-        <div className="byline">Por Santiago Silberstein</div>
+    <section className="layout austral-portal" aria-labelledby="austral-title">
+      <div className="portal-heading">
+        <div className="kicker">Cue's Universe</div>
+        <h1 id="austral-title">AUSTRAL</h1>
+      </div>
+      <div className="portal-choices">
+        <a className="portal-card" href="https://infovoidsystem-coder.github.io/AUSTRAL---SOUNDTRACK-/">
+          <img src={media('media/portada-soundtrack.jpg')} alt="" width="1440" height="810"/>
+          <span className="portal-card-copy"><strong>Soundtrack</strong><span>Escuchar la música <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <Link className="portal-card" to={seasonStart(1)}>
+          <img src={media('media/fotogramas/e1-1380-original.webp')} alt="" width="1920" height="1080"/>
+          <span className="portal-card-copy"><strong>Manga</strong><span>Leer desde el inicio <span aria-hidden="true">→</span></span></span>
+        </Link>
+      </div>
+      <div className="portal-meta">
+        <p>Por Santiago Silberstein</p>
+        {resume && <Link className="outline" to={readerLink(resume.id) + '?continuar=1'}>Continuar · Ep. {resume.number}</Link>}
       </div>
     </section>
     <section className="layout contents">
