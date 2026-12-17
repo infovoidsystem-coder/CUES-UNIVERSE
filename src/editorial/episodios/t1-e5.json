@@ -6,11 +6,14 @@
   "synopsis": "PADS sigue a Ilse hasta el laboratorio de OMNIA. Mientras SCRATCH la busca, PLAY cae en una trampa.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e5-1050-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e5-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Follow the Signal", "file": "media/soundtrack/follow-the-signal.mp3"},
+  "soundtrack": {
+    "title": "Follow the Signal",
+    "file": "media/soundtrack/follow-the-signal.mp3"
+  },
   "pages": [
     {
       "id": "secuencia-1",

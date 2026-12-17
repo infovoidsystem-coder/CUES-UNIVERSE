@@ -6,11 +6,14 @@
   "synopsis": "Después de la prueba, CUE vuelve a su trabajo y le pregunta a PLAY si alguna vez hicieron música juntos.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e3-4180-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e3-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Ciudad sin memoria", "file": "media/soundtrack/ciudad-sin-memoria.mp3"},
+  "soundtrack": {
+    "title": "Ciudad sin memoria",
+    "file": "media/soundtrack/ciudad-sin-memoria.mp3"
+  },
   "pages": [
     {
       "id": "plano-20",

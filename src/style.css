@@ -167,7 +167,7 @@ nav a:hover,.brand:hover,.actions a:hover,.episode a:hover { text-decoration:non
 .episode { background:transparent; border:0; border-radius:0; }
 .episode-link { position:relative; border-bottom:1px solid var(--line); }
 .episode-link picture { display:block; overflow:hidden; }
-.episode-link picture img { display:block; aspect-ratio:16/9; transition:transform .35s; }
+.episode-link picture img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; transition:transform .35s; }
 .episode-link:hover img { transform:scale(1.035); }
 .episode-link a::after { content:''; position:absolute; inset:0; }
 .episode-link:focus-within { outline:2px solid var(--accent); outline-offset:5px; }

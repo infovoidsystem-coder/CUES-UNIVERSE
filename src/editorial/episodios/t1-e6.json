@@ -6,11 +6,14 @@
   "synopsis": "La persecución lleva a CUE de vuelta a ECO. Afuera, Ilse tiene una misión para PADS.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e6-4720-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e6-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Despertar", "file": "media/soundtrack/despertar.mp3"},
+  "soundtrack": {
+    "title": "Despertar",
+    "file": "media/soundtrack/despertar.mp3"
+  },
   "pages": [
     {
       "id": "toma-1020",

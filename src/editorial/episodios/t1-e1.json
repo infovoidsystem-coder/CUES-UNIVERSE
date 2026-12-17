@@ -6,11 +6,14 @@
   "synopsis": "En plena persecución, CUE recuerda la noche en que un desconocido lo sacó de su casa.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e1-1380-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e1-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Echoes in the Light", "file": "media/soundtrack/echoes-in-the-light.mp3"},
+  "soundtrack": {
+    "title": "Echoes in the Light",
+    "file": "media/soundtrack/echoes-in-the-light.mp3"
+  },
   "pages": [
     {
       "id": "toma-1300",

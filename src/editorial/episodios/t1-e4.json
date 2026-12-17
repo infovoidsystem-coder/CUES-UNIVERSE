@@ -6,11 +6,14 @@
   "synopsis": "PLAY pone a prueba su dispositivo para salvar a ECO. Ilse visita a FADER y PADS llega al taller con una advertencia.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e4-3150-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e4-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Shadow Protocol", "file": "media/soundtrack/shadow-protocol.mp3"},
+  "soundtrack": {
+    "title": "Shadow Protocol",
+    "file": "media/soundtrack/shadow-protocol.mp3"
+  },
   "pages": [
     {
       "id": "plano-20",

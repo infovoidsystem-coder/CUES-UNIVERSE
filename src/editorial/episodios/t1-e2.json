@@ -6,11 +6,14 @@
   "synopsis": "En el refugio, ECO le muestra a CUE qué tienen en común la música y los recuerdos que OMNIA intenta borrar.",
   "status": "vista-previa",
   "cover": {
-    "webp": "media/fotogramas/e2-1680-original.webp",
-    "width": 1920,
-    "height": 1080
+    "webp": "media/portadas/t1-e2-youtube.webp",
+    "width": 1280,
+    "height": 720
   },
-  "soundtrack": {"title": "Blues Techno Fusion", "file": "media/soundtrack/blues-techno-fusion.mp3"},
+  "soundtrack": {
+    "title": "Blues Techno Fusion",
+    "file": "media/soundtrack/blues-techno-fusion.mp3"
+  },
   "pages": [
     {
       "id": "plano-20",
