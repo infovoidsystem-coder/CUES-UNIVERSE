@@ -266,3 +266,31 @@ nav a:hover,.brand:hover,.actions a:hover,.episode a:hover { text-decoration:non
   max-width: 29rem;
   height: 2.25rem;
 }
+
+/* Navigation between the two AUSTRAL sites. */
+.top .austral-sections, .reader-bar .austral-sections {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .2rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  white-space: nowrap;
+}
+.austral-sections a, .austral-sections [aria-current] {
+  padding: .3rem .55rem;
+  border-radius: .28rem;
+  font-size: .82rem;
+  font-weight: 700;
+}
+.austral-sections a { color: var(--accent); }
+.austral-sections [aria-current] { color: #081417; background: var(--accent); }
+@media (min-width: 651px) {
+  .top { flex-wrap: wrap; }
+  .top .manga-navigation { margin-left: auto; }
+}
+@media (max-width: 650px) {
+  .top .austral-sections { justify-self: center; }
+  .reader-bar .austral-sections { order: -1; }
+}
+#root:has(.reader) > .top { display: none; }

@@ -1,3 +1,4 @@
+import {AustralSections} from './AustralSections'
 import {createRoot} from 'react-dom/client'
 import {HashRouter, Link, NavLink, Route, Routes, useParams} from 'react-router-dom'
 import {useEffect, useState} from 'react'
@@ -98,7 +99,8 @@ function App() {
   useEffect(() => save(progress), [progress])
   return <HashRouter>
     <header className="top"><Link to="/" className="brand"><span className="mark" aria-hidden="true"/> AUSTRAL</Link>
-      <nav aria-label="Navegación principal">{[['/','Inicio'],['/biblioteca','Biblioteca'],['/personajes','Personajes'],['/universo','Universo'],['/acerca','Acerca de']].map(([url,label]) => <NavLink end={url === '/'} to={url} key={url}>{label}</NavLink>)}</nav>
+      <AustralSections/>
+      <nav className="manga-navigation" aria-label="Navegación principal">{[['/','Inicio'],['/biblioteca','Biblioteca'],['/personajes','Personajes'],['/universo','Universo'],['/acerca','Acerca de']].map(([url,label]) => <NavLink end={url === '/'} to={url} key={url}>{label}</NavLink>)}</nav>
     </header>
     <main><Routes>
       <Route path="/" element={<Home last={progress.last?.episode}/>}/>

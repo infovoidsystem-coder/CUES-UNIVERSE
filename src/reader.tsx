@@ -1,3 +1,4 @@
+import {AustralSections} from './AustralSections'
 import {useEffect, useRef, useState} from 'react'
 import type {CSSProperties, Dispatch, SetStateAction} from 'react'
 import {Link, useSearchParams, useNavigate, useParams} from 'react-router-dom'
@@ -134,6 +135,7 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
         <button disabled={zoom >= 2} onClick={() => setZoom(value => Math.min(2, value + .25))} aria-label="Acercar">+</button>
         {document.fullscreenEnabled && <button onClick={fullScreen}>Pantalla completa</button>}
       </div>
+      <AustralSections/>
       {episode.soundtrack && <div className="reader-soundtrack">
         <div className="soundtrack-label"><span>Soundtrack</span><strong>{episode.soundtrack.title}</strong></div>
         <audio controls loop preload="none" src={media(episode.soundtrack.file)}
