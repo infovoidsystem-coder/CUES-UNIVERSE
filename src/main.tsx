@@ -48,7 +48,7 @@ function Home({last}: {last?: string}) {
           <span className="portal-card-copy"><strong>Soundtrack</strong><span>Escuchar la música <span aria-hidden="true">↗</span></span></span>
         </a>
         <Link className="portal-card" to={seasonStart(1)}>
-          <img src={media('media/fotogramas/e1-1380-original.webp')} alt="" width="1920" height="1080"/>
+          <img src={media('media/portada-manga.webp')} alt="" width="1586" height="992"/>
           <span className="portal-card-copy"><strong>Manga</strong><span>Leer desde el inicio <span aria-hidden="true">→</span></span></span>
         </Link>
       </div>
