@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Echoes in the Light", "file": "media/soundtrack/echoes-in-the-light.mp3"},
   "pages": [
     {
       "id": "toma-1300",

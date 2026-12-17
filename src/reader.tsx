@@ -108,7 +108,7 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
     } catch { setNotice('La pantalla completa no está disponible en este dispositivo.') }
   }
   return <section className="reader" ref={reader} tabIndex={0} onKeyDown={event => {
-    if (event.target instanceof HTMLSelectElement || vertical || event.repeat) return
+    if (event.target instanceof HTMLSelectElement || event.target instanceof HTMLMediaElement || vertical || event.repeat) return
     if (event.key === 'ArrowLeft') move(-1)
     if (event.key === 'ArrowRight') move(1)
   }}>
@@ -134,6 +134,11 @@ function Chapter({episode, progress, update}: Props & {episode: Episode}) {
         <button disabled={zoom >= 2} onClick={() => setZoom(value => Math.min(2, value + .25))} aria-label="Acercar">+</button>
         {document.fullscreenEnabled && <button onClick={fullScreen}>Pantalla completa</button>}
       </div>
+      {episode.soundtrack && <div className="reader-soundtrack">
+        <div className="soundtrack-label"><span>Soundtrack</span><strong>{episode.soundtrack.title}</strong></div>
+        <audio controls loop preload="none" src={media(episode.soundtrack.file)}
+          aria-label={`Soundtrack de ${episode.title ?? 'AUSTRAL'}`} />
+      </div>}
       {notice && <small role="status">{notice}</small>}
     </header>
     <div className={'stream ' + (vertical ? 'vertical' : zoom === 1 ? 'horizontal fit-page' : 'horizontal')} ref={stream}

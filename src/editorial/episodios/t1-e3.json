@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Ciudad sin memoria", "file": "media/soundtrack/ciudad-sin-memoria.mp3"},
   "pages": [
     {
       "id": "plano-20",

@@ -23,6 +23,10 @@ for (const episode of episodes) {
   check(typeof episode.title === 'string' || status === 'en-producción', id + ': falta título')
   check(status !== 'publicado' || Boolean(episode.cover), id + ': falta portada')
   art(episode.cover, id)
+  if (episode.soundtrack) {
+    const {title, file} = episode.soundtrack
+    check(typeof title === 'string' && title.trim() && media(file) && file.endsWith('.mp3'), id + ': soundtrack inválido')
+  }
   const pageIds = new Set()
   for (const page of pages) {
     check(typeof page.id === 'string' && page.id && !pageIds.has(page.id), id + ': página duplicada o sin ID')

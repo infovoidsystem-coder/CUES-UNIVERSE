@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Blues Techno Fusion", "file": "media/soundtrack/blues-techno-fusion.mp3"},
   "pages": [
     {
       "id": "plano-20",
@@ -820,6 +821,28 @@
       "audio": []
     },
     {
+      "id": "apreton",
+      "sourceSeconds": 366.7,
+      "image": {
+        "webp": "media/fotogramas/e2-apreton.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY y ECO se estrechan la mano mientras CUE los mira.",
+      "panels": [
+        {
+          "id": "02-apreton",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY y ECO se estrechan la mano mientras CUE los mira.",
+          "lines": []
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "plano-77",
       "sourceSeconds": 372,
       "image": {
@@ -848,6 +871,28 @@
       ],
       "audio": [],
       "startsSpread": true
+    },
+    {
+      "id": "play-sale",
+      "sourceSeconds": 378.25,
+      "image": {
+        "webp": "media/fotogramas/e2-play-sale.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY se aleja por el bosque mientras CUE y ECO se quedan junto a la puerta.",
+      "panels": [
+        {
+          "id": "02-play-sale",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY se aleja por el bosque mientras CUE y ECO se quedan junto a la puerta.",
+          "lines": []
+        }
+      ],
+      "audio": []
     },
     {
       "id": "plano-81",

@@ -241,3 +241,28 @@ nav a:hover,.brand:hover,.actions a:hover,.episode a:hover { text-decoration:non
   .spread-art .script-page .dialogue { font-size:1rem; padding:.5em .85em; }
 }
 @media(prefers-reduced-motion:reduce) { .episode-link:hover img { transform:none; } }
+
+.reader-soundtrack {
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem 1rem;
+  padding-top: .4rem;
+  border-top: 1px solid var(--line);
+}
+.soundtrack-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .65rem;
+  font-size: .85rem;
+}
+.soundtrack-label span { color: var(--accent); }
+.reader-soundtrack audio {
+  flex: 1 1 15rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 29rem;
+  height: 2.25rem;
+}

@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Despertar", "file": "media/soundtrack/despertar.mp3"},
   "pages": [
     {
       "id": "toma-1020",

@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Follow the Signal", "file": "media/soundtrack/follow-the-signal.mp3"},
   "pages": [
     {
       "id": "secuencia-1",

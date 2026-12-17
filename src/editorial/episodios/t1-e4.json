@@ -10,6 +10,7 @@
     "width": 1920,
     "height": 1080
   },
+  "soundtrack": {"title": "Shadow Protocol", "file": "media/soundtrack/shadow-protocol.mp3"},
   "pages": [
     {
       "id": "plano-20",
@@ -464,6 +465,58 @@
               "speakerX": 30
             }
           ]
+        }
+      ],
+      "audio": [],
+      "startsSpread": true
+    },
+    {
+      "id": "play-avisa",
+      "sourceSeconds": 227.8,
+      "image": {
+        "webp": "media/fotogramas/e4-play-avisa.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY avisa que va a revisar el equipo.",
+      "panels": [
+        {
+          "id": "04-play-avisa",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY avisa que va a revisar el equipo.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "PLAY",
+              "speakerX": 82,
+              "text": "Voy a revisar el equipo. Los dejo un momento."
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
+      "id": "play-se-aleja",
+      "sourceSeconds": 230.25,
+      "image": {
+        "webp": "media/fotogramas/e4-play-se-aleja.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY se aleja hacia los monitores mientras CUE se queda al lado de ECO.",
+      "panels": [
+        {
+          "id": "04-play-se-aleja",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "PLAY se aleja hacia los monitores mientras CUE se queda al lado de ECO.",
+          "lines": []
         }
       ],
       "audio": [],
