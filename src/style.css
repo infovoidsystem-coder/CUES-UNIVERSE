@@ -327,3 +327,20 @@ nav a:hover,.brand:hover,.actions a:hover,.episode a:hover { text-decoration:non
   .reader-bar > .return-home { order: -2; }
 }
 .portal-card { width: 100%; min-width: 0; }
+
+.reader .season-end {
+  min-height: clamp(12rem, 42vh, 26rem);
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 65%, #12282c, #080b0d 72%);
+  border: 1px solid var(--line);
+  text-align: center;
+  padding: 1rem;
+}
+.season-end-copy { display: grid; gap: .7rem; justify-items: center; }
+.season-end-copy strong {
+  font: 900 clamp(3.25rem, 12vw, 8rem)/.9 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: .06em;
+  color: #f5f7f6;
+}
+.season-end-copy span { color: var(--accent); letter-spacing: .17em; text-transform: uppercase; font-size: clamp(.65rem, 2.5vw, 1rem); font-weight: 800; }

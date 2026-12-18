@@ -15,6 +15,12 @@ export function Reader(props: Props) {
   return <Chapter key={episode.id} episode={episode} {...props}/>
 }
 function ReadingPage({page, eager}: {page: Page; eager: boolean}) {
+  if (page.endCard) return <figure className="page script-page season-end">
+    <figcaption className="season-end-copy">
+      <strong>AUSTRAL</strong>
+      <span>{page.endCard}</span>
+    </figcaption>
+  </figure>
   const illustratedSequence = Boolean(page.image && page.panels.some(panel => panel.description))
   const overlay = Boolean(page.image) && !illustratedSequence
   return <figure className={overlay ? "page" : "page script-page"}>

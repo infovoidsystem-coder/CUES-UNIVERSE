@@ -861,13 +861,13 @@
     },
     {
       "id": "toma-3640",
-      "sourceSeconds": 364,
+      "sourceSeconds": 362.65,
       "image": {
-        "webp": "media/fotogramas/e6-3640-original.webp",
+        "webp": "media/fotogramas/e6-play-se-despide.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "PLAY abandona la pelea.",
+      "alt": "PLAY anuncia que se va mientras la pelea continúa detrás de él.",
       "panels": [
         {
           "id": "06-29",
@@ -875,19 +875,41 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "PLAY abandona la pelea.",
+          "description": "PLAY anuncia que se va mientras la pelea continúa detrás de él.",
           "lines": [
             {
               "kind": "dialogue",
               "speaker": "PLAY",
               "text": "Yo me voy de aquí.",
-              "speakerX": 34
+              "speakerX": 47
             }
           ]
         }
       ],
       "audio": [],
       "startsSpread": true
+    },
+    {
+      "id": "play-huye",
+      "panels": [
+        {
+          "id": "06-play-huye",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "lines": [],
+          "description": "PLAY corre de espaldas y se aleja por la calle."
+        }
+      ],
+      "audio": [],
+      "sourceSeconds": 366.85,
+      "image": {
+        "webp": "media/fotogramas/e6-play-huye.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "PLAY corre de espaldas y se aleja por la calle."
     },
     {
       "id": "toma-3700",
@@ -916,7 +938,8 @@
           ]
         }
       ],
-      "audio": []
+      "audio": [],
+      "startsSpread": true
     },
     {
       "id": "toma-3770",
@@ -1160,14 +1183,37 @@
       "audio": []
     },
     {
-      "id": "toma-4480",
-      "sourceSeconds": 448,
+      "id": "lanzamiento-roca",
+      "panels": [
+        {
+          "id": "06-lanzamiento-roca",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "lines": [],
+          "description": "CUE y ECO lanzan juntos una roca con energía turquesa y ámbar contra la barrera de CROSS FADER."
+        }
+      ],
+      "audio": [],
+      "startsSpread": true,
+      "sourceSeconds": 435.25,
       "image": {
-        "webp": "media/fotogramas/e6-4480-original.webp",
+        "webp": "media/fotogramas/e6-lanzamiento-roca.webp",
         "width": 1920,
         "height": 1080
       },
-      "alt": "CUE y ECO unen sus ataques.",
+      "alt": "CUE y ECO lanzan juntos una roca con energía turquesa y ámbar contra la barrera de CROSS FADER."
+    },
+    {
+      "id": "toma-4480",
+      "sourceSeconds": 450.45,
+      "image": {
+        "webp": "media/fotogramas/e6-patada-cue.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "ECO sujeta a CROSS FADER con sus cables y CUE lo alcanza con una patada turquesa.",
       "panels": [
         {
           "id": "06-39",
@@ -1175,12 +1221,18 @@
           "y": 5,
           "width": 90,
           "height": 15,
-          "description": "CUE y ECO unen sus ataques.",
-          "lines": []
+          "description": "ECO sujeta a CROSS FADER con sus cables y CUE lo alcanza con una patada turquesa.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "ECO",
+              "text": "¡Ahora, CUE!",
+              "speakerX": 7
+            }
+          ]
         }
       ],
-      "audio": [],
-      "startsSpread": true
+      "audio": []
     },
     {
       "id": "toma-4580",
@@ -1517,6 +1569,15 @@
       ],
       "audio": [],
       "startsSpread": true
+    },
+    {
+      "id": "fin-temporada-1",
+      "startsSpread": true,
+      "image": null,
+      "alt": "AUSTRAL. Fin de la temporada 1.",
+      "endCard": "Fin de la temporada 1",
+      "panels": [],
+      "audio": []
     }
   ]
 }

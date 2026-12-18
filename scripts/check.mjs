@@ -32,7 +32,10 @@ for (const episode of episodes) {
     check(typeof page.id === 'string' && page.id && !pageIds.has(page.id), id + ': página duplicada o sin ID')
     pageIds.add(page.id)
     check(Boolean(page.alt?.trim()), id + ': falta texto alternativo')
-    check(status !== 'publicado' || Boolean(page.image), id + ': faltan ilustraciones')
+    if (page.endCard !== undefined) {
+      check(typeof page.endCard === 'string' && page.endCard.trim() && page.startsSpread && page === pages.at(-1) && page.image === null && page.panels.length === 0, id + ': cartel final inválido')
+    }
+    check(status !== 'publicado' || Boolean(page.image || page.endCard), id + ': faltan ilustraciones')
     art(page.image, id + '/' + page.id)
     for (const panel of page.panels) {
       check([panel.x,panel.y,panel.width,panel.height].every(n => Number.isFinite(n) && n >= 0 && n <= 100), id + ': posición de viñeta inválida')
