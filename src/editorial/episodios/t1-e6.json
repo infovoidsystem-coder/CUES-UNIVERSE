@@ -1257,6 +1257,35 @@
       "audio": []
     },
     {
+      "id": "scratch-reproche",
+      "sourceSeconds": 463.65,
+      "image": {
+        "webp": "media/fotogramas/e6-scratch-reproche.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "alt": "SCRATCH sostiene a PADS y culpa a CUE y ECO por lo que le pasó.",
+      "panels": [
+        {
+          "id": "06-scratch-reproche",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "description": "SCRATCH sostiene a PADS y culpa a CUE y ECO por lo que le pasó.",
+          "lines": [
+            {
+              "kind": "dialogue",
+              "speaker": "SCRATCH",
+              "text": "¡Todo es por culpa de ustedes!",
+              "speakerX": 31
+            }
+          ]
+        }
+      ],
+      "audio": []
+    },
+    {
       "id": "toma-4720",
       "sourceSeconds": 472,
       "image": {
